@@ -2,9 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bkam-eg.github.io/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
   <url><loc>https://bkam-eg.github.io/c/mobiles.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/c/laptops.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/c/kitchen-appliances.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/c/monitors.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/playstation.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/c/laptops.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/c/tablets.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/c/kitchen-appliances.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/headphones.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/tvs.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/smart-watches.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
@@ -12,31 +14,43 @@
   <url><loc>https://bkam-eg.github.io/c/computer.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/home-appliances.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/housewares.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/c/tablets.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/c/monitors.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/c/baby.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-s25-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a37.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/vivo-y500.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a57.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/oppo-reno-16f.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/apple-iphone-17-pro-max.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/sony-dualsense.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/apple-iphone-17.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/apple-iphone-16.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a56.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/xiaomi-redmi-note-17-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/apple-airpods-4.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/realme-c85-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/infinix-note-edge.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/infinix-hot-70.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/sony-dualsense.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/apple-iphone-17-pro-max.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/realme-15-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a17.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a27.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/apple-iphone-17.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/apple-iphone-16.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-s25-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a56.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/xiaomi-redmi-note-15-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/xiaomi-redmi-note-17-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/apple-airpods-4.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/realme-16-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-s26-fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-watch-9.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a07s.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a16.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/xiaomi-redmi-note-15-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/realme-15-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a18.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/oppo-reno-15.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-tab-a11-plus.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/sony-playstation-5-slim.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-s26-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a36.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-airpods-pro-3.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-buds-3-fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/realme-16-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/infinix-note-50s.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/infinix-note-60-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/infinix-hot-60.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-tab-s11-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-watch-series-12.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-watch-8.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-watch-8-classic.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
@@ -45,40 +59,27 @@
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-buds-3-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/jbl-tune-520bt.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-ipad-2025.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-tab-s11-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/apple-ipad.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-tab-s10-fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-tab-s11.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-tab-a11-plus.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/xiaomi-redmi-pad-2.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-watch-series-11.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-watch-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/huawei-band-11.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/sony-playstation-5-slim-digital.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/sony-playstation-5-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/sony-playstation-5-slim-digital.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-z-fold-8.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/laut-huex-protect-for-airpods.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/laut-aero-protect-for-airpods.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/laut-holo-for-airpods-4.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/oppo-reno-16-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/realme-14-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/golden-mask-compatible.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/infinix-note-60-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/infinix-hot-60.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-ipad-2025-11th-gen.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/xiaomi-pad-8.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/vivo-y500.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a17.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a27.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-s26-fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/oppo-reno-15.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a37.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a18.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/infinix-note-50s.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/apple-ipad.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/xiaomi-redmi-pad-2.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/oppo-reno-16-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-magic-keyboard-for-ipad.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/uniq-ryze-360-for-ipad.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/uniq-camden-click-for-ipad.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-z-fold-8.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-s26-ultra.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://bkam-eg.github.io/m/xiaomi-pad-8.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/sony-playstation-5-slim-standard.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-buds-4-pro.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/apple-airpods-max-2.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
@@ -96,37 +97,39 @@
   <url><loc>https://bkam-eg.github.io/m/samsung-galaxy-a26.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/m/generic-galaxy-buds-3-fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobiles-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/mobiles-vivo.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobiles-oppo.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/mobiles-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/laptops-asus.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/mobiles-realme.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobiles-honor.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-fresh.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/mobiles-infinix.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/monitors-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/playstation-sony.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/mobiles-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobiles-xiaomi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/laptops-asus.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/tablets-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-fresh.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/headphones-logitech.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/headphones-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/tvs-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/tvs-xiaomi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/laptops-lenovo.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/mobiles-realme.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/mobiles-infinix.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-philips.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-de'longhi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/smart-watches-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/headphones-logitech.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/headphones-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobile-accessories-anker.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobile-accessories-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/computer-logitech.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/tvs-haier.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/tvs-lg.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/laptops-lenovo.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/laptops-hp.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-sharp.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-tefal.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-xiaomi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/headphones-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/tvs-lg.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-carrier.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/mobiles-vivo.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/tablets-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/tablets-xiaomi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/monitors-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/monitors-lenovo.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/monitors-dell.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/kitchen-appliances-kieslect.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
@@ -136,14 +139,13 @@
   <url><loc>https://bkam-eg.github.io/b/headphones-laut.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/headphones-jbl.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/tvs-tcl.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/laptops-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-fresh.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/tablets-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/tablets-samsung.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/monitors-xiaomi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/smart-watches-xiaomi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/housewares-happy home.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/laptops-apple.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://bkam-eg.github.io/b/tablets-uniq.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/monitors-view sonic.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/monitors-dahua.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-bosch.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
@@ -154,38 +156,66 @@
   <url><loc>https://bkam-eg.github.io/b/home-appliances-toshiba.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-zanussi.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/home-appliances-lg.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/b/tablets-uniq.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/headphones-skinarma.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobiles-skinarma.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobiles-apple..html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://bkam-eg.github.io/b/mobile-accessories-joyroom.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-dual-sim-titanium-black-12gb-d4304a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a37-256-gb-8-5g-dual-sim-21055b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-6gb-dual-sim-930718.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-y11d-6-74-inch-128gb-6gb-dual-sim-2d9392.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a57-256-gb-8-5g-dual-sim-9a9d7e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/oppo-reno-16f-256-gb-8-5g-dual-sim-0c9007.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/oppo-reno-16f-256-gb-12-5g-dual-sim-4e62ce.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256-gb-cosmic-orange-c0672d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/realme-c85-pro-8gb-ram-256gb-parrot-purple-db9c66.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/honor-x9e-pro-256-gb-8-5g-dual-sim-130ca0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-note-edge-256-gb-8-5g-dual-sim-e1078b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-infinix-hot-70-dual-sim-128gb-6gb-ram-08c033.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-samsung-s3-s27f320gau-27-inch-ips-fhd-120hz-91fdf9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-monitor-odyssey-g5-g55c-qhd-27-inch-165hz-7ba9c2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-for-playstation-5-white-12d8c6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256-gb-esim-only-2e7394.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256-gb-12-5g-842079.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a57-256-gb-12-5g-dual-sim-d90069.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-256-gb-8-4g-dual-41ef47.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/asus-upgraded-version-tuf-gaming-f16-fx608jmi-tu657w-laptop-78c044.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/asus-tuf-gaming-f16-fx607vjr-tu165w-laptop-intel-core-cab917.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/honor-x9e-pro-256-gb-8-5g-dual-sim-130ca0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15f-256-gb-8-5g-dual-sim-6f7ea3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/realme-15-pro-256-gb-12-5g-dual-sim-dc0364.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-infinix-note-60-smartphone-dual-sim-256gb-storage-9fe90b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-y21-6-74-inch-128gb-4gb-dual-sim-db086b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a17-6-7-inch-128gb-6gb-dual-1358de.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a27-5g-8gb-ram-128gb-black-81b900.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-samsung-odyssey-g5-2k-qhd-hdr10-va-panel-c5b2d4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-27-inch-fhd-essential-s30gd-led-100hz-monitor-d657b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-x-large-air-fryer-7l-1800w-faf-m1800b-6d5b0e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-for-playstation-5-white-12d8c6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-ps5-controller-grey-camouflage-e9cf88.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-pink-3f218e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-256gb-nano-sim-esim-mist-blue-36bad1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128gb-black-5g-middle-east-version-a1a185.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128gb-white-5g-middle-east-version-b1b50c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-512-gb-12-5g-dual-058b7d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-512-gb-12-5g-dual-0c6612.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-512-gb-12-5g-dual-dee9ae.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a56-5g-dual-sim-awesome-graphite-8gb-ad9895.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-15-pro-dual-sim-black-12gb-016f74.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-pro-5g-dual-sim-8gb-d031ba.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-pro-dual-sim-5g-black-d0317a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/logitech-pro-x-superlight-2-wireless-gaming-mouse-white-7ff425.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-airpods-4-earbuds-white-f82ea6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-airpods-4-earbuds-with-active-noise-cancellation-white-96a744.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-crystal-uhd-smart-tv-u8000h-with-87243c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-tv-32-inch-hd-smart-led-with-ab69b1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-43-inch-smart-tv-fhd-led-built-in-e5fed6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/lenovo-laptop-ideapad-slim-3-15irh10-core-i5-13420h-04fb3e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-asus-tuf-gaming-a15-fa506ncg-hn857w-laptop-with-68a897.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/asus-tuf-gaming-a15-fa506ncg-hn857w-laptop-amd-ryzen-051c6e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/realme-c85-pro-256-gb-8-4g-lte-dual-83a1d0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/realme-c85-pro-8gb-ram-256gb-parrot-purple-db9c66.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-note-edge-256-gb-8-5g-dual-sim-e1078b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-infinix-hot-70-dual-sim-128gb-6gb-ram-08c033.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/realme-16-pro-256-gb-12-5g-dual-sim-3261bc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-8gb-dual-sim-b33872.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a08-4gb-128gb-dark-blue-87a4dc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a07-4gb-64gb-black-5a690a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-fe-5g-8gb-ram-256gb-blueberry-8df7a8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a27-5g-8gb-ram-256gb-black-bcbd77.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-fe-5g-8gb-ram-512gb-blueberry-ba139f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-27-inch-fhd-monitor-75-hertz-5-millisecond-3ac33b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g5-g50d-ls27dg502euxen-27-inch-qhd-fast-59e012.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/philips-airfryer-xl-2000w-led-touch-screen-display-6-45f6eb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tornado-air-fryer-4-liters-1550w-black-silver-thf-f8738d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/philips-countertop-blender-with-mill-problend-system-1-liter-e099e5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -193,32 +223,45 @@
   <url><loc>https://bkam-eg.github.io/p/de-longhi-magnifica-start-bean-to-cup-coffee-machine-c31d0f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-watch-9-smart-44mm-silver-54ef95.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a07s-4gb-64gb-green-86180e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-ps5-controller-grey-camouflage-e9cf88.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-for-playstation-5-galactic-purple-2e25d9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-for-playstation-5-midnight-black-53c927.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-for-playstation-5-official-version-3f7c4f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-portal-remote-player-5-337fbd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256-gb-deep-blue-213b7b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-256gb-nano-sim-esim-black-5g-d5933a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128-gb-8-5g-single-sim-524db4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128-gb-8-5g-single-sim-092764.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-256-gb-12-5g-dual-f1a6fd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-256-gb-12-5g-dual-73eb79.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-256-gb-12-5g-dual-eff974.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-12gb-ram-1tb-black-f1d76e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-12gb-ram-1tb-titanium-silver-846597.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a16-128-gb-4-4g-lte-dual-9ddf59.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a16-128-gb-4-4g-lte-dual-f8b859.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-pro-5g-dual-sim-12gb-67133c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-15-pro-256-gb-12-5g-b6ee3b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/logitech-pro-x-superlight-2-wireless-gaming-mouse-white-7ff425.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-pro-max-256-gb-12-bce194.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/logitech-pro-x-2-lightspeed-wireless-gaming-headphones-black-bde3ce.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-airpods-4-anc-local-warranty-fb0dcd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a18-128-gb-4-4g-dual-sim-1a8e79.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-anker-zolo-wall-charger-type-c-25w-fast-4b960e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-wall-charger-1-ports-type-c-45-watt-4efd9a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g102-light-sync-gaming-mouse-with-customizable-b1c97e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/haier-55-inch-4k-uhd-smart-google-tv-with-7406c9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/lg-55-inch-nano-nu850-4k-uhd-smart-tv-0f2a76.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-43-inch-smart-tv-fhd-led-built-in-e5fed6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-slim-3-15iph11-laptop-intel-core-ultra-f17311.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-lenovo-ideapad-slim-3-15iru8-laptop-core-i3-bf4d1b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/lenovo-laptop-ideapad-slim-3-15irh10-intel-core-i7-148f5e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-upgraded-version-victus-laptop-with-15-6-inch-e3ed1b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/asus-upgraded-version-fx607vu-rl165w-tuf-gaming-f16-laptop-bff6c5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-sharp-split-air-conditioner-1-5-hp-cool-22d9de.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-sharp-split-air-conditioner-1-5-hp-cool-5d92dc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-1-5-hp-cooling-super-6bded9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15-256-gb-12-5g-dual-sim-7e9dff.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/realme-15-pro-256-gb-12-5g-dual-sim-164f91.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/realme-15-pro-256-gb-12-5g-dual-sim-dc0364.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-infinix-note-60-smartphone-dual-sim-256gb-storage-9fe90b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/realme-16-pro-256-gb-12-5g-dual-sim-f4cdc1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-hot-60i-128-gb-6-4g-dual-sim-7ae04d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-vivo-y31d-dual-sim-smartphone-128gb-storage-6gb-bb1b78.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-v70-fe-6-83-inch-256gb-12gb-dual-ed123d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-tablet-256-gb-8-5g-e8d32e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a18-4g-128gb-4gb-ram-black-53f352.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a37-5g-12gb-ram-256gb-graygreen-2b7ea1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-32-inch-qhd-flat-gaming-monitor-180-hertz-62924c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-air-fryer-5-liter-1500-watt-digital-black-7f2fb0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-air-fryer-digital-7l-1800-watt-black-aff-99d39f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tefal-air-fryer-1-2-kg-1500-watt-black-69e0c4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -230,43 +273,56 @@
   <url><loc>https://bkam-eg.github.io/p/honor-band-10-smart-1-57-inch-black-2dbb83.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hervy-flamy-single-electric-cooker-1500-watts-thermostat-control-28ec44.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-console-international-version-digital-edition-2e6046.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-for-playstation-5-midnight-black-53c927.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-dualsense-wireless-controller-black-8627dd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256gb-nano-sim-esim-02a664.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256-gb-esim-only-e3ba76.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-512-gb-12-5g-5efd38.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256gb-nano-sim-esim-578f8b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256-gb-silver-5g-85c5e8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-512-gb-12-5g-f76586.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-sage-green-256-gigabyte-nano-esim-99f34a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128-gb-6-5g-single-sim-b28f73.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a36-5g-dual-sim-awesome-black-8gb-67ad5a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128-gb-8-5g-single-sim-092764.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-6-9-inch-256gb-12gb-d31fa6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a56-5g-dual-sim-awesome-graphite-12gb-0aed8c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a36-5g-dual-sim-awesome-white-8gb-828f88.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-pro-dual-sim-5g-satin-f1d26b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-pro-max-5g-dual-sim-049453.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a36-5g-dual-sim-awesome-black-8gb-67ad5a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-15-pro-dual-sim-5g-titanium-682f9e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-airpods-pro-3-wireless-earbuds-bluetooth-headphones-active-b6a246.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-buds3-fe-active-noise-cancellation-grey-54a0c2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-buds3-fe-active-noise-cancellation-black-3f8870.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-buds3-fe-active-noise-cancellation-grey-54a0c2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-power-bank-20-000-87w-total-4e83ec.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-wall-charger-1-ports-type-c-45-watt-aff7d7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g102-light-sync-gaming-mouse-with-customizable-8ac412.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g502-x-wired-mouse-black-c2ec08.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g502-x-wired-gaming-mouse-lightforce-hybrid-80cccd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-mini-led-4k-smart-tv-advanced-afda71.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lg-55-inch-oled-ai-b5-4k-120hz-smart-2eebf7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/lg-55-inch-smart-tv-4k-uhd-qned-mini-cf3e54.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-tv-box-s-3rd-gen-4k-uhd-8abe91.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa2013dx-laptop-with-6-inch-48725a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/asus-tuf-gaming-a15-fa506ncq-hn167w-laptop-amd-ryzen-a6020d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/asus-tuf-gaming-f16-fx608jhi-tu655w-laptop-intel-core-dcaa21.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-sharp-split-air-conditioner-1-5-hp-cool-5d92dc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-sharp-air-conditioner-2-25-hp-cool-super-eae318.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sharp-air-conditioner-2-25-hp-cooling-and-heating-3da4ac.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-sharp-split-air-conditioner-1-5-hp-cool-22d9de.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-sharp-split-air-conditioner-2-25-hp-cool-5548e1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-x-cool-air-conditioner-1-5-hp-cooling-19628a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/carrier-optimax-cooling-only-split-air-conditioner-2-25-67e78e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-carrier-xcool-split-inverter-air-conditioner-2-25-e80ed3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-optimax-split-air-conditioner-1-5-horsepower-only-27b73b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/realme-16-pro-256-gb-12-5g-dual-sim-f4cdc1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/realme-16-pro-256-gb-12-5g-dual-sim-3261bc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/carrier-optimax-split-air-conditioner-1-5-horsepower-cooling-f14627.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-oppo-reno15-f-dual-sim-256gb-12gb-ram-be761d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-13-5g-12gb-ram-256gb-moon-light-f843a4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-256-12gb-5g-dream-purple-g-634481.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/honor-x9d-256-gb-8-5g-dual-sim-sunrise-21a168.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-vivo-y31d-dual-sim-smartphone-128gb-storage-6gb-bb1b78.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/honor-pad-x9a-wi-fi-gray-128gb-8gb-2aecfd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-note-50s-256-gb-8-5g-dual-sim-561244.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-note-60-pro-5g-x6878-12gb-256gb-solar-1e012d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-hot-60-128-gb-6-5g-dual-sim-aeaea2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-hot-60-128-gb-6-5g-dual-sim-b306c5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-4g-dual-sim-8gb-ram-256gb-cce607.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-8gb-dual-sim-401084.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-air-m4-wi-fi-local-warranty-13-e1a70b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-ultra-ai-tablet-gray-5g-ce45b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-tablet-128-gb-6-5g-715a01.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-5g-128-6gb-silver-62a926.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s9-ultra-5g-256-12gb-beige-c590a6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-se-tablet-256-gb-8-graphite-692aa4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-samsung-s3-s27f320gau-27-inch-ips-fhd-120hz-91fdf9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-samsung-24-inch-essential-monitor-s3-ips-full-9c3e5a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g5-g50f-ls27fg502emxeg-27-inch-qhd-fast-3a749c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-monitor-24-inch-ls24f320gauxen-black-inches-c0ec58.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-l24-4c-fhd-144hz-monitor-8d8341.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-viewfinity-s7-s70d-32-4k-uhd-monitor-99-96f9bd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/dell-monitor-24-e2425hm-display-hdmi-vga-3-years-7e03c7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -298,12 +354,21 @@
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-watch-8-classic-46mm-international-black-9223ff.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/huawei-band-11-pro-smart-1-62-inch-black-0c3f95.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/huawei-smart-band-7-graphite-black-a9ed7b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-console-disc-version-with-controller-497ff9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/powera-officially-licensed-twin-charging-station-for-dualsense-controller-cba6e9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-dualsense-edge-wireless-controller-playstation-5-white-black-844354.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/ea-fc-26-standard-edition-ps5-uae-version-playstation-60e339.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-1-terabyte-12-gb-9e0585.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-2-terabyte-12-gb-525159.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-256gb-nano-sim-esim-white-5g-09b129.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a56-256-gb-12-5g-dual-sim-878263.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-iphone-16-128-gb-8-5g-single-sim-adb5a1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-256-gb-12-5g-dual-759242.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-512-gb-12-5g-dual-3eff0a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-6-9-inch-256gb-12gb-44e71f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-12gb-256gb-sky-blue-ada60c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-12gb-512gb-white-4783bc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-12gb-512gb-black-26e550.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-16gb-1tb-black-3b237d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-15-pro-dual-sim-glacier-blue-92c02f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-14-pro-plus-256-gb-12-266fad.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-pro-air-pods-compatible-with-android-iphone-white-93a338.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/laut-pod-for-airpods-4-charcoal-e313d5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -312,45 +377,56 @@
   <url><loc>https://bkam-eg.github.io/p/jbl-tune-520bt-wireless-on-ear-headphones-pure-bass-66557a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-usb-a-c-power-bank-20000-mah-3-0e66c3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-usb-c-wall-charger-25w-ep-t2510nbegww-black-7fa22f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-logitech-g502-x-plus-lightspeed-wireless-rgb-gaming-dd0b4b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g-g502-x-lightspeed-wireless-gaming-mouse-7a4a03.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-logitech-g502-x-plus-wireless-gaming-mouse-black-5f876c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-smart-tv-4k-uhd-qled-built-f9f5aa.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lg-55-inch-smart-tv-4k-uhd-led-built-b1b819.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/lg-55-inch-smart-tv-4k-uhd-qned-mini-cf3e54.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lg-55-inch-smart-tv-4k-uhd-led-built-99f22e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tcl-43-inch-smart-tv-fhd-qled-built-in-906c45.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tcl-65-inch-smart-tv-4k-uhd-mini-led-04bc7e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-slim-3-15irh8-upgraded-version-laptop-with-d2e308.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa2392tx-gaming-laptop-intel-core-2ed430.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-gaming-laptop-intel-core-i7-13620h-00b7fa.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa2104ne-laptop-intel-core-7-240h-e0d386.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa2103ne-laptop-intel-core-5-210h-70e998.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdhh4-13-inch-display-bec252.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdh74-13-inch-display-7c51f6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdha4-13-inch-display-71fb48.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-nofrost-side-by-refrigerator-659-liter-inverter-motor-7b669e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-nofrost-side-by-refrigerator-659-liter-inverter-motor-839fd0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fresh-washing-machine-fantasia-6-kg-twm-600-ea2ed0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-fresh-10-kg-top-loading-panoramic-washing-machine-6c0e48.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-top-load-washing-machine-8-kg-silver-50013520-c0da3c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-front-load-washing-machine-8-kg-black-w8bldc1255pcbl-8a86e1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-washing-machine-front-loading-11-kg-local-warranty-ce303d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-front-load-washing-machine-1400-rpm-9-kg-1a1838.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-washing-machine-with-hygiene-steam-digital-inverter-technology-3eb126.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-1-5-hp-cool-inverter-e19c54.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-front-load-washing-machine-1400-rpm-9-kg-1a1838.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-2-25-horsepower-only-cooling-3c886e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-3-horsepower-only-cooling-white-80e24e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-carrier-1-5-hp-cool-only-air-conditioner-2eb2b6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-carrier-2-25-hp-cool-heat-x-inverter-fe9067.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-carrier-x-cool-1-5-hp-cooling-only-894241.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-carrier-optimax-air-conditioner-2-25-hp-hot-e565bd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/carrier-optimax-split-air-conditioner-1-5-horsepower-cooling-f14627.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/carrier-split-air-conditioner-5-horsepower-cooling-and-heating-b72bda.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/carrier-optimax-split-air-conditioner-1-5-horsepower-only-00f101.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/realme-16-pro-plus-256-gb-12-5g-dual-188b97.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-note-50s-256-gb-8-5g-dual-sim-8a084f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-ai-dual-sim-silver-dancer-16gb-dea8cd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-6gb-dual-sim-5bd861.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-generation-a16-11-inch-wi-ec59fc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-generation-a16-11-inch-wi-787053.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-ultra-ai-tablet-gray-5g-ce45b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-generation-a16-11-inch-5g-9e3713.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-air-tablet-128-gb-8-blue-1c22a1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-wi-fi-128gb-silver-a16-887fad.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-silver-12gb-ram-256gb-fb6761.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-ai-tablet-silver-wifi-12gb-7bb56b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-tablet-128-gb-6-5g-715a01.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-tablet-256-gb-8-5g-e8d32e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-plus-moonstone-gray-12gb-256gb-63e557.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-wifi-gray-6gb-ram-3b572d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-5g-6gb-ram-128gb-aa980f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-ultra-ai-tablet-silver-wifi-d9ed94.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-light-blue-12gb-ram-fda35c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-silver-8gb-ram-128gb-421a40.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-5g-12gb-ram-256gb-black-3ed485.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-5g-8gb-ram-256gb-71279a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-middle-east-version-tablet-128-39a561.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-monitor-24-ls24f330eauxen-s33gf-100hz-va-panel-fhd-2d17fb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-32-uhd-monitor-with-intelligent-eye-care-60hz-1bd632.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-monitor-24-inch-75hz-qhd-ls24a600ucmxeg-black-e02351.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-legion-r32qc-30-monitor-gaming-31-5-qhd-f76c05.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/viewsonic-27-monitor-vp2768a-2k-pantone-validated-100-srgb-071f10.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-gaming-monitor-g27i-2026-27-full-hd-fast-ef629a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -415,19 +491,26 @@
   <url><loc>https://bkam-eg.github.io/p/home-thermos-1l-white-da1012-a6aacb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hervy-flamy-double-electric-cooker-2250w-dual-hobs-thermostat-7e2fd9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/happy-home-stainless-steel-thermal-coffee-carafe-2-liter-e15107.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-console-international-version-disc-with-4f6cba.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-disc-version-slim-console-with-controller-500224.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-international-version-disc-dualsense-wireless-ae72e7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-console-disc-version-with-extra-7486c1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-digital-2023-international-version-8b5454.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-pro-uae-version-console-with-controller-0f2277.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-console-disc-version-with-additional-39d788.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-pro-console-2tb-official-ksa-version-f88ed1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-pro-international-version-console-with-controller-b701c2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-pro-digital-console-dualsense-wireless-controller-106abb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-digital-dualsense-wireless-controller-double-b6e17c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/ea-sports-fc-26-standard-edition-ps5-int-version-c44d4f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-digital-edition-with-ea-sports-fc-965604.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/e-a-fc-26-ps5-e54593.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-disc-slim-console-with-extra-white-1feee2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-iphone-17-pro-max-256gb-nano-sim-esim-578f8b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-ai-dual-sim-titanium-grey-fb860e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a34-256-gb-8-5g-dual-sim-9d6af3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-12gb-512gb-sky-blue-91d8e2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-s25-ultra-5g-dual-sim-esim-local-paid-0d70af.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-5g-12gb-1tb-titanium-gray-86fc9b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-5g-12gb-1tb-titanium-white-d5bb6f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-5g-12gb-ram-256gb-storage-ea094c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-5g-16gb-ram-1tb-storage-3d1988.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-5g-16gb-ram-1tb-storage-5c71b0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-z-fold-8-ultra-12gb-ram-256gb-e93e35.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-new-air-pods-pro-2nd-generation-usa-white-654426.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-airpods-pro-2nd-generation-white-5b5c1c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-airpods-4-earbuds-with-active-noise-cancellation-white-bddf4f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -459,48 +542,50 @@
   <url><loc>https://bkam-eg.github.io/p/jbl-tune-520bt-wireless-on-ear-headphones-white-ed2846.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-zolo-power-bank-20-000mah-22-d95e19.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-zolo-power-bank-20-000mah-30w-2cd021.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/anker-10000-mah-zolo-power-bank-10-000mah-22-44229a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-25000-mah-power-bank-25-000mah-165w-ultra-b749d0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-zolo-power-bank-45w-max-fast-b77eb2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-anker-zolo-power-bank-2025-upgraded-version-45w-979479.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-anker-zolo-power-bank-2025-upgraded-version-45w-818fa0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/anker-prime-wired-power-bank-20000-mah-3-ports-27c737.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-zolo-wired-power-bank-black-a110e-bd1d2a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/anker-prime-wired-power-bank-20000-mah-3-ports-e6db70.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-25w-pd-usb-c-super-fast-charger-black-807299.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-samsung-magnet-wireless-charger-qi2-25w-dark-gray-c94bc6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-25w-super-fast-charging-type-c-charger-usb-4ec334.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/monster-u3501-travel-35w-fast-charger-dual-port-supports-eff262.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/i-conx-ic-03-25w-qc-3-0-fast-0ab092.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/majentik-usb-c-wall-charger-25w-gan-fast-charging-d9f4ff.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-wall-charger-1-ports-type-c-45-watt-b5d7e7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g102-lightsync-rgb-gaming-grade-sensor-computer-99049a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hotline-games-ice-mouse-skates-for-logitech-g102-g203-ff9f55.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g502-x-plus-lightspeed-wireless-rgb-gaming-5f374d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-logitech-g502-lightspeed-wireless-gaming-mouse-hero-25k-32a142.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-43-full-hd-smart-led-tv-hdr-purcolor-832f82.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lg-55-nano-4k-uhd-ai-smart-tv-2026-aee3b9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-43-full-hd-smart-led-tv-hdr-purcolor-832f82.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-smart-tv-4k-uhd-micro-rgb-f2aca0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-smart-tv-4k-uhd-oled-built-b76dfa.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-smart-projector-l1-full-hd-lcd-with-7f32ea.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-tv-stick-4k-2nd-gen-mdz-33-506931.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-smart-projector-l1-full-hd-lcd-with-7f32ea.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-android-tv-mi-box-s-4k-ultra-711e54.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-high-precision-replacement-remote-control-for-xiaomi-smart-c0bcaf.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-tcl-television-43-inch-smart-tv-qled-hdr-56ecec.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-tcl-43-inch-s5k-qled-2k-full-hd-3f31f7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-comprehensive-remote-control-for-tcl-smart-tvs-ideal-8abc66.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-remote-control-compatible-with-tcl-4k-smart-tvs-b0c0bd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-replacement-remote-control-for-tcl-android-smart-tvs-521b7f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-comprehensive-remote-control-for-tcl-smart-tvs-ideal-8abc66.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-tcl-smart-tv-remote-control-without-voice-function-5d79bd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-voice-controlled-remote-compatible-with-tcl-smart-tvs-825586.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-20v-6-75a-135w-slim-tip-ac-adapter-b5b1f5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-lenovo-ideapad-gaming-modern-backpack-white-16-inch-8869ee.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-lap-tech-compatible-lenovo-65w-usb-c-laptop-add8de.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-lenovo-ideapad-slim3-15irh10-laptop-core-i5-13420h-c6518b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/lap-tech-compatible-laptop-battery-for-lenovo-z41-70-0b9cb7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-slim-3i-15iwc11-laptop-intel-core-3-e8dbf3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-5-14iph11-2-in-1-laptop-intel-c9ab34.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa2035ne-gaming-laptop-intel-core-49b412.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-victus-16-r0046ne-gaming-laptop-intel-core-i7-d6f474.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa1036ne-laptop-intel-core-i5-13500h-5d7e00.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-230w-charger-fit-for-asus-rog-zephyrus-s-48a73a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-gaming-laptop-intel-core-i5-cc4b20.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa2025nia-gaming-laptop-intel-core-5859e7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/hp-victus-16-gaming-laptop-intel-core-i7-13700h-7a831b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/asus-upgraded-version-tuf-f16-gaming-laptop-with-16-c90df2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mw0w3-13-inch-display-bb5a40.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mw123-13-inch-display-ef987c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdvh4-15-inch-display-3b615c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdvq4-15-inch-display-ea7b22.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mc6u4-13-inch-display-03c98b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mw1m3-15-inch-display-969c28.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-macbook-air-laptop-m4-chip-with-10-core-ed02cc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-macbook-air-2025-mw103-laptop-m4-chip-with-2f9480.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-macbook-air-laptop-m4-chip-with-10-core-b7f671.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -510,14 +595,14 @@
   <url><loc>https://bkam-eg.github.io/p/sharp-nofrost-top-freezer-refrigerator-450-liter-beige-sj-5c77f6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-nofrost-top-freezer-refrigerator-396-liter-stainless-steel-8205ca.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-nofrost-top-freezer-refrigerator-449-liter-black-sj-52fc6e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sharp-nofrost-top-freezer-refrigerator-558-liter-inverter-motor-3af5ef.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-refrigerator-385-liter-digital-no-frost-black-sj-1acec9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-refrigerator-385-liter-no-frost-black-sj-48c-33971f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-refrigerator-640-liter-no-frost-inverter-digital-silver-01ed3a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-fresh-6kg-top-load-automatic-washing-machine-silver-42d0b0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-fresh-8kg-automatic-inverter-washing-machine-1200-rpm-d094cd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fresh-ftm-14s-top-load-fully-automatic-washing-2ecef4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-smart-8-kg-washing-machine-white-single-tub-4cf8a9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/fresh-duetto-washing-machine-fwt500na-multicolour-3a9c3f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-fresh-washing-machine-star-7-kg-white-08c925.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-fresh-3-kg-children-s-washing-machine-single-ab07eb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-top-load-half-automatic-washing-machine-10-kg-9977df.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-washing-machine-with-hygiene-steam-digital-inverter-technology-0cac2a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-washing-machine-with-hygiene-steam-digital-inverter-technology-e723fa.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -529,39 +614,97 @@
   <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-3-horsepower-only-cooling-white-4ded3b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-carrier-split-air-conditioner-1-5-hp-inverter-5396fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-oppo-reno16-f-dual-sim-twilight-violet-12gb-e09014.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-oppo-reno15-dual-sim-256gb-12gb-ram-5g-6207a1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15-512-gb-12-5g-dual-sim-e304a4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-mobile-reno-15-512gb-12gb-ram-5g-twilight-32fa19.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-pro-5g-12gb-512gb-starlight-black-b7b1cc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-5g-dual-sim-esim-local-warranty-abc18c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-pro-5g-dual-sim-esim-local-3a69b4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-14f-256-gb-12-5g-dual-sim-e499c0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16f-256-8gb-5g-twillight-violet-g-981224.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15-pro-5g-dual-sim-esim-local-fa889c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/realme-14-pro-5g-12gb-ram-256gb-buds-t110-29901f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/realme-14-pro-5g-12gb-ram-256gb-buds-t110-144ea2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/realme-15-pro-5g-game-of-thrones-edition-12gb-995444.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-golden-mask-compatible-with-honor-x9d-camera-lens-1fb951.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-golden-mask-compatible-with-honor-x9d-camera-lens-8c372e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-golden-mask-compatible-with-honor-x9d-camera-lens-05c9f2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-golden-mask-compatible-with-honor-x9d-camera-lens-ff1c10.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/honor-x9d-5g-256-8gb-midnight-black-g-f632c3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-golden-mask-compatible-with-honor-x9d-camera-lens-c136ca.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/infinix-note-60-pro-ai-dual-sim-torino-black-07bdb1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/infinix-note-edge-ai-dual-sim-lunar-titanium-16gb-ccae00.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-oraimo-silkline-1m-3a-type-c-data-cable-4ca7e9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/one-minute-elevate-your-infinix-note-edge-privacy-protection-bc2807.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-note-50-s-dual-sim-burgundy-red-8gb-b21a35.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-4-in-1-cable-supports-fast-data-transfer-b77639.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-ai-dual-sim-dive-blue-16gb-cbef84.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-ai-dual-sim-thermo-orange-16gb-6f22f3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-infinix-hot-50i-dual-sim-256gb-8-8gb-e59ed6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-hot-60-128-gb-6-5g-dual-sim-aeaea2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-hot-60-128-gb-6-5g-dual-sim-b306c5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-hot-60i-128-gb-6-4g-dual-sim-7ae04d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-6-128-dive-blue-f69696.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-vinmooog-stylus-pen-for-tablet-compatible-with-samsung-cbb5f0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-gen-tablet-128-gb-6-40a19e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-gen-tablet-256-gb-8-b852f4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-gen-tablet-256-gb-8-d0bb81.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-plus-moonstone-gray-12gb-256gb-63e557.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-11-inch-ipad-a16-model-liquid-retina-display-8e3b02.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-generation-a16-11-inch-wi-20e770.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/anker-541-usb-c-hub-6-in-1-for-adc749.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-11th-generation-a16-wi-fi-10-9-9ff194.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-pro-m5-local-warranty-11-inch-wi-5a8cef.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-pencil-pro-wireless-for-ipad-a2538-local-warranty-b2e50b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-pencil-usb-c-for-ipad-a3085-local-warranty-387bc7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-pro-m4-or-m5-9e0f02.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-air-13-inch-white-52cfdd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-air-11-inch-white-4481a5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-wi-fi-256gb-silver-a16-b43b53.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-air-13-inch-m3-387562.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-pro-13-inch-m4-70ee59.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-air-11-2024-chalk-d71a12.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-pro-11-inch-m4-9168b6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-moven-for-ipad-air-13-2024-blush-pink-fa9a1e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-camden-click-for-ipad-air-13-2024-rhino-f4b1c5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-pro-13-2024-midnight-44963c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-camden-click-for-ipad-pro-13-2024-rhino-0e878b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-moven-for-ipad-pro-11-2024-charcoal-grey-1f688b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-air-11-2024-lichen-f681eb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/incase-a-r-c-crossbody-bag-for-ipad-navy-314b80.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-pro-11-2024-midnight-f478f3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/8bitdo-pro-2-bluetooth-controller-for-switch-pc-android-54a6e4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-folio-for-ipad-10th-generation-arabic-b70eb5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-moven-for-ipad-11-a16-2025-10-9-4c31b9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-air-2026-8th-gen-m4-11-inch-94dde5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-pencil-2nd-generation-wireless-for-ipad-a2051-local-cfc2e4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-ipad-pro-m5-13-inch-wi-fi-12gb-be2350.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/acefast-v2-pen-usb-c-for-ipad-4225b6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/uniq-camden-click-for-ipad-air-11-2024-stone-889e97.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-silver-12gb-ram-fd25e9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-4g-silver-4gb-ram-64gb-07bb1b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a9-plus-tablet-128-gb-8-089f1d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-gray-12gb-ram-06ecab.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-tablet-256-gb-12-5g-29076f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-tab-a11-plus-5g-sim-card-11-inch-5f0d89.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-z-fold-8-5g-12gb-ram-256gb-734755.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-z-fold-8-5g-12gb-ram-512gb-b48ee4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-gray-8gb-ram-e252b9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-silver-8gb-ram-c5769f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-5g-8gb-ram-256gb-98e7c3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-focus-stylus-pen-for-pad-6-max-14-941166.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fekra-premium-18-pcs-kit-for-xiaomi-x20-e09b12.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-pad-8-tablet-256-gb-wi-fi-blue-32ab53.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-samsung-24-inch-essential-monitor-s3-ips-full-9c3e5a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-pro-tablet-256-gb-8-fe83ba.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-single-sim-4g-mint-green-fa6e03.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-pad-8-pro-keyboard-pc-level-typing-35186e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-focus-pen-pro-compatible-with-pad-6s-12-378686.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-mijia-lcd-writing-tablet-with-pen-20inch-cb9d3b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-tablet-256-gb-8-4g-7f867f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-samsung-27-inch-odyssey-g5-ips-2k-qhd-9fab3c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-samsung-odyssey-g5-2k-qhd-hdr10-va-panel-c5b2d4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-monitor-odyssey-g5-g55c-qhd-27-inch-165hz-7ba9c2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-27-inch-fhd-monitor-75-hertz-5-millisecond-3ac33b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-24-inch-fhd-monitor-75-hertz-5-millisecond-e34c25.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-32-inch-qhd-flat-gaming-monitor-180-hertz-62924c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g9-g91sd-49-inch-qhd-curved-gaming-2c7620.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-viewfinity-s6-34-ls34c650vamxue-uwqhd-curved-monitor-100hz-26182c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-27-odyssey-oled-g6-g60sd-qhd-360hz-0-dd93df.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-neo-g9-49-dqhd-curved-monitor-240hz-4db0c4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g5-g50f-ls32fg502emxue-32-qhd-gaming-monitor-2183bf.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-essential-s3-s32gf-24-fhd-ips-120hz-monitor-3d2d81.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-1-meter-2-pin-euro-plug-c7-to-be4299.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-usb-c-to-hdmi-type-a-adapter-3in1-ee2973.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/cyjjzq-19v-ac-dc-adapter-charger-power-cord-fit-4ccc2d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -739,26 +882,35 @@
   <url><loc>https://bkam-eg.github.io/p/canpol-anti-colic-baby-bottle-240-ml-blue-30d4d8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/baby-romper-long-sleeves-3-36-month-white-8762df.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/baby-romper-short-sleeves-3-36-month-white-9cc13b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-6gb-dual-sim-930718.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-y11d-6-74-inch-128gb-6gb-dual-sim-2d9392.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-lenovo-ideapad-slim-3-15iru8-laptop-core-i3-bf4d1b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-sharp-air-conditioner-2-25-hp-cool-super-eae318.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-gaming-laptop-intel-core-i7-13620h-00b7fa.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdhh4-13-inch-display-bec252.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdh74-13-inch-display-7c51f6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdha4-13-inch-display-71fb48.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-carrier-optimax-air-conditioner-2-25-hp-hot-e565bd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/carrier-split-air-conditioner-5-horsepower-cooling-and-heating-b72bda.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-digital-2023-international-version-8b5454.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-ai-dual-sim-titanium-grey-fb860e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a34-256-gb-8-5g-dual-sim-9d6af3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-zolo-power-bank-45w-max-fast-b77eb2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-anker-zolo-power-bank-2025-upgraded-version-45w-818fa0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/majentik-usb-c-wall-charger-25w-gan-fast-charging-d9f4ff.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-voice-controlled-remote-compatible-with-tcl-smart-tvs-825586.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-20v-6-75a-135w-slim-tip-ac-adapter-b5b1f5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-lenovo-ideapad-gaming-modern-backpack-white-16-inch-8869ee.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa2035ne-gaming-laptop-intel-core-49b412.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa1036ne-laptop-intel-core-i5-13500h-5d7e00.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-230w-charger-fit-for-asus-rog-zephyrus-s-48a73a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdvq4-15-inch-display-ea7b22.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/fresh-duetto-washing-machine-fwt500na-multicolour-3a9c3f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-fresh-washing-machine-star-7-kg-white-08c925.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bkam-eg.github.io/p/generic-fresh-3-kg-children-s-washing-machine-single-ab07eb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fresh-baby-fws300na-washing-machine-3kg-white-5d048c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/bosch-series-2-front-load-washing-machine-8kg-wlz2421seg-9d16a4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-air-conditioner-cooling-and-heating-digital-with-plasmacluster-c0fc31.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15f-256-gb-8-5g-dual-sim-6f7ea3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-y21-6-74-inch-128gb-4gb-dual-sim-db086b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a17-6-7-inch-128gb-6gb-dual-1358de.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a27-5g-8gb-ram-128gb-black-81b900.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-27-inch-fhd-essential-s30gd-led-100hz-monitor-d657b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-washing-machine-4-kg-swm400-multicolour-36acee.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-semi-automatic-washing-machine-10-kg-single-tub-4f790c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-8gb-dual-sim-b33872.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a08-4gb-128gb-dark-blue-87a4dc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a07-4gb-64gb-black-5a690a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-fe-5g-8gb-ram-256gb-blueberry-8df7a8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a27-5g-8gb-ram-256gb-black-bcbd77.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-fe-5g-8gb-ram-512gb-blueberry-ba139f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g5-g50d-ls27dg502euxen-27-inch-qhd-fast-59e012.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/lg-55-inch-nano-nu850-4k-uhd-smart-tv-0f2a76.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa1082wm-laptop-intel-core-i5-13420h-019b99.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-new-2026-macbook-air-mdhe4-13-inch-display-e8c1b3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fresh-4kg-kids-washing-machine-with-spin-drum-23105f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -771,42 +923,21 @@
   <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-3-hp-cool-heat-inverter-03c136.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-xcool-split-air-conditioner-3-hp-cool-only-80b80b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-1-5-hp-optimax-pro-split-air-conditioner-0054a1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15-256-gb-12-5g-dual-sim-7e9dff.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-v70-fe-6-83-inch-256gb-12gb-dual-ed123d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a37-6-7-inch-256gb-8gb-dual-40bd94.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a18-4g-128gb-4gb-ram-black-53f352.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a37-5g-12gb-ram-256gb-graygreen-2b7ea1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-15-pro-plus-256-gb-12-b794b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-slim-3-15irh8-upgraded-version-laptop-with-d2e308.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-refrigerator-side-by-640-liters-dispenser-inverter-water-6bf012.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-nofrost-top-freezer-refrigerator-341-liter-inox-rb34t632fs9-3dae6e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fresh-top-load-washing-machine-15kg-panorama-black-2b4f48.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/fresh-washing-machine-8-kgs-inverter-front-loading-full-aba72e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/ariston-inverter-front-load-washing-machine-8-kg-wfst8gwhr-7479cf.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-shabah-top-load-washing-machine-7-kg-white-bdfa2f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-fresh-10-kg-top-loading-panoramic-washing-machine-6c0e48.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-1-5-hp-cool-heat-864327.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/midea-xtreme-pro-split-air-conditioner-3-horsepower-cooling-990977.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tornado-split-air-conditioner-3-hp-cool-only-digital-e00f73.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tornado-split-air-conditioner-2-25-hp-cool-heat-21832e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-carrier-2-25-hp-cool-heat-x-inverter-fe9067.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-optimax-pro-4hp-split-air-conditioner-cooling-heating-6afdd6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/midea-xtream-pro-1-5hp-air-conditioner-cool-only-ebe537.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-carrier-3-hp-split-air-conditioner-x-cool-ddd82b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-split-air-conditioner-3-horsepower-cooling-and-heating-e984d1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-oppo-reno15-f-dual-sim-256gb-12gb-ram-be761d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-13-5g-12gb-ram-256gb-moon-light-f843a4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/honor-pad-x9a-wi-fi-gray-128gb-8gb-2aecfd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-note-50s-256-gb-8-5g-dual-sim-561244.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-4g-dual-sim-8gb-ram-256gb-cce607.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-8gb-dual-sim-401084.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-air-m4-wi-fi-local-warranty-13-e1a70b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-5g-128-6gb-silver-62a926.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s9-ultra-5g-256-12gb-beige-c590a6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g5-g50f-ls27fg502emxeg-27-inch-qhd-fast-3a749c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-monitor-24-inch-ls24f320gauxen-black-inches-c0ec58.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-zolo-wired-power-bank-with-built-in-cable-730231.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-lenovo-ideapad-slim3-15irh10-laptop-core-i5-13420h-c6518b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sharp-top-freezer-refrigerator-538-liter-red-sj-gv69g-187c09.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-fresh-4kg-washing-machine-top-load-white-f533b7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/fresh-washing-machine-9-kgs-front-loading-full-automatic-f158a2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -831,33 +962,8 @@
   <url><loc>https://bkam-eg.github.io/p/sharp-split-air-conditioner-2-25-hp-cool-heat-c44409.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-carrier-1-5-hp-xcool-cooling-only-digital-33e7ab.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-x-cool-split-air-conditioner-2-25-horsepower-c17d67.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-256-12gb-5g-dream-purple-g-634481.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/realme-16-pro-plus-256-gb-12-5g-dual-188b97.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/vivo-y500-6-83-inch-256gb-6gb-dual-sim-5bd861.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-generation-a16-11-inch-5g-9e3713.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-air-tablet-128-gb-8-blue-1c22a1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-wi-fi-128gb-silver-a16-887fad.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-wifi-gray-6gb-ram-3b572d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-5g-6gb-ram-128gb-aa980f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-ultra-ai-tablet-silver-wifi-d9ed94.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-light-blue-12gb-ram-fda35c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-silver-8gb-ram-128gb-421a40.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-5g-12gb-ram-256gb-black-3ed485.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-5g-8gb-ram-256gb-71279a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-middle-east-version-tablet-128-39a561.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-32-uhd-monitor-with-intelligent-eye-care-60hz-1bd632.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-monitor-24-inch-75hz-qhd-ls24a600ucmxeg-black-e02351.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-console-disc-version-with-additional-39d788.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-pro-console-2tb-official-ksa-version-f88ed1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-pro-digital-console-dualsense-wireless-controller-106abb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-digital-dualsense-wireless-controller-double-b6e17c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a35-128-gb-8-5g-dual-sim-116124.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-zolo-power-bank-20-000mah-30w-1cd89d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/monster-u3501-travel-35w-fast-charger-dual-port-supports-eff262.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-replacement-remote-control-for-tcl-android-smart-tvs-521b7f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/lap-tech-compatible-laptop-battery-for-lenovo-z41-70-0b9cb7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa2025nia-gaming-laptop-intel-core-5859e7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-gaming-laptop-intel-core-i5-cc4b20.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mc7c4-15-inch-display-799da8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-nofrost-bottom-freezer-refrigerator-344-liter-inverter-motor-765493.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-nofrost-bottom-freezer-refrigerator-340-liter-inverter-motor-81804a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -912,77 +1018,6 @@
   <url><loc>https://bkam-eg.github.io/p/carrier-x-cool-split-air-conditioner-3-horsepower-cooling-ef616e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-classicool-split-air-conditioner-2-25-horsepower-cooling-b01e5f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/carrier-optimax-split-air-conditioner-cooling-heating-3-hp-326afc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-oppo-reno15-dual-sim-256gb-12gb-ram-5g-6207a1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15-512-gb-12-5g-dual-sim-e304a4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-mobile-reno-15-512gb-12gb-ram-5g-twilight-32fa19.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-pro-5g-12gb-512gb-starlight-black-b7b1cc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-5g-dual-sim-esim-local-warranty-abc18c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16-pro-5g-dual-sim-esim-local-3a69b4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-14f-256-gb-12-5g-dual-sim-e499c0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-16f-256-8gb-5g-twillight-violet-g-981224.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/oppo-reno-15-pro-5g-dual-sim-esim-local-fa889c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/realme-15-pro-5g-game-of-thrones-edition-12gb-995444.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/honor-x9d-5g-256-8gb-midnight-black-g-f632c3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-golden-mask-compatible-with-honor-x9d-camera-lens-c136ca.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-note-60-pro-5g-x6878-12gb-256gb-solar-1e012d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-note-50-s-dual-sim-burgundy-red-8gb-b21a35.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-4-in-1-cable-supports-fast-data-transfer-b77639.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-note-50s-256-gb-8-5g-dual-sim-8a084f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/infinix-hot-70-6-128-dive-blue-f69696.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-vinmooog-stylus-pen-for-tablet-compatible-with-samsung-cbb5f0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-11-inch-ipad-a16-model-liquid-retina-display-8e3b02.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-2025-11th-generation-a16-11-inch-wi-20e770.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/anker-541-usb-c-hub-6-in-1-for-adc749.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-11th-generation-a16-wi-fi-10-9-9ff194.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-pro-m5-local-warranty-11-inch-wi-5a8cef.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-pencil-pro-wireless-for-ipad-a2538-local-warranty-b2e50b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-pencil-usb-c-for-ipad-a3085-local-warranty-387bc7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-pro-m4-or-m5-9e0f02.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-air-13-inch-white-52cfdd.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-air-11-inch-white-4481a5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-wi-fi-256gb-silver-a16-b43b53.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-air-13-inch-m3-387562.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-pro-13-inch-m4-70ee59.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-air-11-2024-chalk-d71a12.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-for-ipad-pro-11-inch-m4-9168b6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-moven-for-ipad-air-13-2024-blush-pink-fa9a1e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-camden-click-for-ipad-air-13-2024-rhino-f4b1c5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-pro-13-2024-midnight-44963c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-camden-click-for-ipad-pro-13-2024-rhino-0e878b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-moven-for-ipad-pro-11-2024-charcoal-grey-1f688b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-air-11-2024-lichen-f681eb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/incase-a-r-c-crossbody-bag-for-ipad-navy-314b80.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-ryze-360-for-ipad-pro-11-2024-midnight-f478f3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/8bitdo-pro-2-bluetooth-controller-for-switch-pc-android-54a6e4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-magic-keyboard-folio-for-ipad-10th-generation-arabic-b70eb5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-moven-for-ipad-11-a16-2025-10-9-4c31b9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-air-2026-8th-gen-m4-11-inch-94dde5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-pencil-2nd-generation-wireless-for-ipad-a2051-local-cfc2e4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-ipad-pro-m5-13-inch-wi-fi-12gb-be2350.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/acefast-v2-pen-usb-c-for-ipad-4225b6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-camden-click-for-ipad-air-11-2024-stone-889e97.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-gray-12gb-ram-06ecab.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s11-tablet-256-gb-12-5g-29076f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-tab-a11-plus-5g-sim-card-11-inch-5f0d89.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-z-fold-8-5g-12gb-ram-256gb-734755.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-z-fold-8-5g-12gb-ram-512gb-b48ee4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-gray-8gb-ram-e252b9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-s10-fe-plus-silver-8gb-ram-c5769f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-tab-a11-plus-5g-8gb-ram-256gb-98e7c3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-pro-tablet-256-gb-8-fe83ba.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-single-sim-4g-mint-green-fa6e03.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-pad-8-pro-keyboard-pc-level-typing-35186e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-focus-pen-pro-compatible-with-pad-6s-12-378686.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/generic-xiaomi-mijia-lcd-writing-tablet-with-pen-20inch-cb9d3b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-pad-2-tablet-256-gb-8-4g-7f867f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g9-g91sd-49-inch-qhd-curved-gaming-2c7620.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-viewfinity-s6-34-ls34c650vamxue-uwqhd-curved-monitor-100hz-26182c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-27-odyssey-oled-g6-g60sd-qhd-360hz-0-dd93df.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-neo-g9-49-dqhd-curved-monitor-240hz-4db0c4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-odyssey-g5-g50f-ls32fg502emxue-32-qhd-gaming-monitor-2183bf.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-essential-s3-s32gf-24-fhd-ips-120hz-monitor-3d2d81.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-17-256-gb-8-4g-dual-41ef47.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a18-128-gb-4-4g-dual-sim-1a8e79.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-smart-tv-4k-uhd-oled-built-57c94f.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-power-bank-20-000mah-portable-charger-9c658d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-wired-power-bank-20000-mah-2-ports-galaxy-c2a391.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -996,22 +1031,17 @@
   <url><loc>https://bkam-eg.github.io/p/lg-55-inch-smart-tv-4k-uhd-qned-built-f0feb8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-smartedge-remote-control-for-tcl-led-lcd-hd-d4f8f9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-macbook-air-2025-mw0w3-laptop-m4-chip-with-1405fe.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-6-9-inch-256gb-12gb-d31fa6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/jbl-tune-530bt-wireless-on-ear-headphones-purple-5be63a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-17-4g-6gb-256gb-black-fc67db.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-15c-6-9-inch-256gb-8gb-dual-04b5c8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/dobe-dual-charge-station-for-ps5-controllers-and-edge-52fd94.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-storage-1tb-with-cd-slim-standard-4d0227.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sandisk-extreme-pro-external-ssd-2-tb-black-sdssde81-bac740.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/anker-20000-mah-power-bank-20-000-87w-total-4e83ec.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tcl-55-inch-smart-tv-4k-uhd-led-built-302086.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-ultra-hd-blu-ray-disc-d9755b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-standard-edition-2-year-warranty-502d1d.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/sony-playstation-5-slim-standard-edition-1-year-warranty-bbad0e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/play-station-5-fifa-26-cd-gaming-for-ps5-4aca79.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-256-gb-12-5g-dual-759242.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s26-ultra-5g-16gb-ram-1tb-storage-3d1988.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-z-fold-8-ultra-12gb-ram-256gb-e93e35.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-14-pro-256-gb-8-4g-bcc915.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-airpods-pro-3-earbuds-with-active-noise-cancellation-d13f31.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/majentik-buds-pro-2-wireless-earbuds-white-b0c03e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -1148,7 +1178,6 @@
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-buds-4-pro-active-noise-cancellation-ai-00d757.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-buds-4-active-noise-cancellation-ai-supported-8239f9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-smarttag2-1-pack-black-24a141.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-s25-ultra-5g-12gb-1tb-titanium-black-9df0ac.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a26-dual-sim-5g-6gb-128gb-graphite-779882.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-maggo-wired-and-wireless-power-bank-10000-mah-939988.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/anker-zolo-power-bank-20000mah-45w-built-in-dual-2cfde1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -1186,7 +1215,6 @@
   <url><loc>https://bkam-eg.github.io/p/samsung-55-inch-4k-uhd-mini-led-ai-smart-636e12.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-qn70h-neo-qled-4k-smart-tv-with-built-0a79d3.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-remote-for-xiaomi-tv-with-voice-control-bluetooth-48353e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-slim-3-15irh10-laptop-intel-core-i5-323941.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa1103ne-gaming-laptop-intel-core-i5-60eed7.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/hp-victus-15-fa2031ne-gaming-laptop-core-i7-14650hx-e2b30a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/asus-laptop-tuf-gaming-a14-fa401km-rg014w-ryzen-ai-cfed36.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -1224,7 +1252,6 @@
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-14-pro-plus-256-gb-12-c1c7f9.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-14-pro-512-gb-12-4g-6b88d4.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lg-55-inch-4k-qned-ai-mini-led-smart-067551.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mw123-13-inch-display-ef987c.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a17-256-gb-8-5g-dual-sim-dfddcb.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-hp-victus-15-fa1035ne-gaming-laptop-intel-core-a22587.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-14-pro-256-gb-8-4g-16b9c0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -1246,7 +1273,6 @@
   <url><loc>https://bkam-eg.github.io/p/hp-victus-16-gaming-laptop-intel-core-i7-14700hx-88c16b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/generic-anker-20000mah-power-bank-with-dual-built-in-89e2b6.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-5-laptop-with-14-inch-wuxga-intel-cb3f7e.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/hp-victus-16-gaming-laptop-intel-core-i7-13700h-7a831b.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/apple-new-2025-macbook-air-mc6t4-13-inch-display-ed4b89.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lg-55-inch-4k-qned-ai-mini-led-smart-70aec8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/tcl-55-inch-smart-tv-4k-uhd-mini-led-91a9b1.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -1268,15 +1294,4 @@
   <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-a26-5g-6gb-128gb-black-7f4602.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/xiaomi-17t-dual-sim-5g-12gb-256gb-opal-white-b14008.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://bkam-eg.github.io/p/lenovo-ideapad-5-laptop-with-14-inch-wuxga-intel-4aedcc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/xiaomi-redmi-note-15-dual-sim-purple-8gb-ram-eeddc8.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/cmf-by-nothing-buds-pro-2-bluetooth-earbuds-chatgpt-c9da93.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-galaxy-buds-4-pro-white-8806097985075-52f8b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/jbl-tune-730-bt-white-7926c0.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-ep-p3400-power-bank-10000mah-25w-super-fast-ff2a0a.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-tv-65-inch-4k-uhd-mini-led-vision-1dc919.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/samsung-tv-75-inch-neo-qled-4k-vision-ai-397efe.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/syinix-55-inch-frameless-qled-4k-uhd-smart-google-4b4eb5.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/uniq-claro-macbook-air-13-m2-m4-smoke-matte-38e2a2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-15-inch-macbook-air-m5-chip-with-10-36e0b2.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://bkam-eg.github.io/p/apple-15-inch-macbook-air-m5-chip-with-10-6f95dc.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
 </urlset>
