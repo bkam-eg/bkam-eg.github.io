@@ -1240,35 +1240,6 @@
    "https://btech.com/en/p/7247d0a2-ed56-4eb5-91ff-0e598fb5df93"
   ]
  },
- "btech-BB8E03628EC0DF5E739E": {
-  "t": "2026-11-16T08:17+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Dimensions",
-    "160 × 70 × 212 mm"
-   ],
-   [
-    "Model Name",
-    "H101"
-   ],
-   [
-    "Power Source",
-    "Electricity"
-   ],
-   [
-    "Speed Settings",
-    "2"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/d74157ba-17d8-46fb-ab4d-a99afc8087b2"
-  ]
- },
  "btech-195384034615F0A59454": {
   "t": "2026-11-16T08:17+00:00",
   "source": "btech",
@@ -5122,43 +5093,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/apple-ipad-air-11-inch-128gb-8gb-ram-wifi-blue?offering_id=965f16ed-1ee9-4d6c-9db6-b4984a0e573e"
-  ]
- },
- "btech-7F7C46D2BF570067EEF3": {
-  "t": "2026-11-23T09:26+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Philips"
-   ],
-   [
-    "Material",
-    "Stainless steel"
-   ],
-   [
-    "Dimensions",
-    "444 x 383 x 355 mm"
-   ],
-   [
-    "Model Number",
-    "NA555/09"
-   ],
-   [
-    "Model Name",
-    "5000 Series"
-   ],
-   [
-    "Wattage",
-    "2750 Watt"
-   ],
-   [
-    "Capacity",
-    "9 Liter"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/8482cd61-d17c-4f96-a52f-d2bf5f83905f?offering_id=96a125c2-2176-436d-8379-a6a5d80047fd"
   ]
  },
  "2b-philips-steam-air-fryer-9-liter-2750-watt-series-5000-dual-basket-black-na555-09": {
@@ -9080,143 +9014,6 @@
    "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-optimax-pro-air-conditioner-4-hp-cooling-heating-ionization-technology-tropical-compressor-quiet-operation-timer-smart-wi-fi-control-white/p/6221047005016?offer=offer_1061618304&sid=DEFAULT&sellerId=18304"
   ]
  },
- "xprs-46043794342106": {
-  "t": "2026-12-09T13:14+00:00",
-  "source": "2b",
-  "specs": [
-   [
-    "Brand",
-    "Sony"
-   ],
-   [
-    "MPN",
-    "GM655"
-   ],
-   [
-    "Device Type",
-    "Gaming Consoles"
-   ],
-   [
-    "Color",
-    "White"
-   ],
-   [
-    "GPU",
-    "The custom integration of the PS5® console's systems lets creators pull data from the SSD so quickly that they can design games in ways never before possible."
-   ],
-   [
-    "Hard Disk Capacity",
-    "1 Tera"
-   ],
-   [
-    "Resolution",
-    "4K UHD"
-   ],
-   [
-    "Game Controller",
-    "DUALSHOCK®4 wireless controller"
-   ],
-   [
-    "I/O Ports",
-    "Up to 120fps with 120Hz output , Enjoy smooth and fluid high frame rate gameplay at up to 120fps for compatible games, with support for 120Hz output on 4K displays."
-   ],
-   [
-    "Connectivity",
-    "Bluetooth Bluetooth® 4.0 + LE LAN Integrated 10/100 M Ethernet LAN WiFi Yes,IEEE 802.11 b/g/n"
-   ],
-   [
-    "Package Contents",
-    "PlayStation®5 console, DualSense™ Wireless Controller, 1TB SSD, 2 Horizontal stand feet, HDMI® cable, AC power cord, USB cable, Printed materials, ASTRO's PLAYROOM (Pre-installed game)"
-   ],
-   [
-    "warranty",
-    "1 Year"
-   ]
-  ],
-  "tried": [
-   "https://2b.com.eg/en/sony-playstation-5-standard-slim.html"
-  ]
- },
- "noon-N40633049A": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/sony-dualsense-wireless-controller-for-playstation-5-ps5-white/p/711719541080?offer=offer_1087916985&sid=DEFAULT&sellerId=16985"
-  ]
- },
- "noon-N53429223A": {
-  "t": "2026-12-10T04:51+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sony"
-   ],
-   [
-    "Model Name",
-    "DualSense"
-   ],
-   [
-    "Model Number",
-    "CFI-ZCT1J06"
-   ],
-   [
-    "Connection Type",
-    "Wireless"
-   ],
-   [
-    "Connectivity",
-    "Wireless"
-   ],
-   [
-    "Compatibility",
-    "PlayStation 5"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/sony-controller-ps5-gy-camouflage-cfi-zct1j06?offering_id=b0be3ebf-afc6-47b5-8836-03db5ff13509",
-   "https://www.carrefouregypt.com/mafegy/en/gaming-leasure/sony-dualsense-wireless-ps5-controller-official-version-grey-camouflage/p/1836147000737?offer=offer_1074918361&sid=DEFAULT&sellerId=18361"
-  ]
- },
- "noon-N70020106V": {
-  "t": "2026-12-10T04:51+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sony"
-   ],
-   [
-    "Model Name",
-    "DualSense"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth 5.1, USB-C, Audio jack"
-   ],
-   [
-    "Compatibility",
-    "PlayStation 5"
-   ],
-   [
-    "Connection Type",
-    "Wireless"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/sony-dualsense-wireless-controller-ps5-wh?offering_id=e83857b2-efb4-4b82-aa01-186804ccdb8e",
-   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/playstation-5-dualsense-wireless-controller-volcanic-red/p/2314367000241?offer=offer_1041523143&sid=DEFAULT&sellerId=23143"
-  ]
- },
- "noon-N47557169A": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/sony-dualsense-wireless-controller-for-playstation-5-midnight-black/p/1836147000723?offer=offer_1013418361&sid=DEFAULT&sellerId=18361"
-  ]
- },
  "noon-N70125692V": {
   "t": "2026-12-10T04:51+00:00",
   "source": "btech",
@@ -9241,14 +9038,6 @@
   "tried": [
    "https://btech.com/en/p/black-decker-digital-air-fryer-8l-1700w-saf80-b5?offering_id=89cf5d6d-9131-4422-b66b-01661d62c381",
    "https://2b.com.eg/en/black-decker-air-fryer-digital-8-liter-1700-watt-black-saf80w-b5.html"
-  ]
- },
- "noon-N50649559A": {
-  "t": "2026-12-24T07:54+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/powera-twin-charging-station-for-2-x-dualsense-wireless-controllers-double-charger-for-sony-playstation-5-gamepads-grey-black-/p/2314367000083?offer=offer_1014023143&sid=DEFAULT&sellerId=23143"
   ]
  },
  "btech-17C4E0100A283B7B7560": {
@@ -10035,91 +9824,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/philips-air-fryer-hd9270-90-1635765899?offering_id=862584fb-1d73-45e5-8ad2-6c8ac35cc7f6"
-  ]
- },
- "xprs-67523156279514": {
-  "t": "2026-12-12T11:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "4G LTE"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "PLS LCD"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Display Resolution",
-    "720x1600"
-   ],
-   [
-    "Operating System Type",
-    "Android 16"
-   ],
-   [
-    "Dimensions",
-    "(HxWxD): 167.4 x 77.4 x 7.6 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A07s"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi (802.11a/b/g/n/ac 2.4GHz+5GHz), Wi-Fi Direct, USB Type-C 2, Bluetooth 5.3, 3.5mm Stereo jack, GPS, Glonass, Beidou, Galileo, QZSS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Mediatek G99+"
-   ],
-   [
-    "Video Capture Format",
-    "FHD (1920 x 1080) @30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Mediatek G99+"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "8 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-a07s-64-gb-4-gb-4g-lte-dual-sim-light-violet"
   ]
  },
  "xprs-48317633528026": {
@@ -11758,91 +11462,6 @@
    "https://btech.com/en/p/xiaomi-robot-vacuum-s40-pro-robotic-vacuum-cleaner-white-ov71gl"
   ]
  },
- "dream2000-47061300314251": {
-  "t": "2026-12-15T15:41+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Dynamic AMOLED 2X"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Display Resolution",
-    "3120x1440"
-   ],
-   [
-    "Operating System Type",
-    "Android 16"
-   ],
-   [
-    "Gift",
-    "with Samsung Wall Charger, 1 Port Type C, 25 Watt - Black"
-   ],
-   [
-    "Dimensions",
-    "163.6 x 78.1 x 7.9 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy S26 Ultra"
-   ],
-   [
-    "Connectivity",
-    "USB Type-C 3.2 Gen 1 -GPS -Wifi -Bluetooth 6"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Snapdragon 8 Elite"
-   ],
-   [
-    "Video Capture Format",
-    "UHD 8K (7680 x 4320)@30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Snapdragon 8 Elite Gen 5-Octa-Core"
-   ],
-   [
-    "Screen Size",
-    "6.9 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-s26-ultra-512-gb-12-gb-5g-dual-sim-white"
-  ]
- },
  "noon-N53363474A": {
   "t": "2026-12-15T15:41+00:00",
   "source": "btech",
@@ -11870,39 +11489,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/06ebaeb4-35dc-4b93-af6c-c69f994c7000?offering_id=0e17fcc6-dc0d-4ecb-ba3c-88721c051302"
-  ]
- },
- "noon-N70098969V": {
-  "t": "2026-12-15T15:41+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Port Type",
-    "Dual Ports Type C and A"
-   ],
-   [
-    "Voltage",
-    "5 Volt"
-   ],
-   [
-    "Wattage",
-    "22 Watt"
-   ],
-   [
-    "Connectivity",
-    "1 USB Type-A port,1 Type-C Cable, 1 USB-C port"
-   ],
-   [
-    "Connection Type",
-    "Wired"
-   ],
-   [
-    "Number of Charging Ports",
-    "2"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/699f1262-0e03-482b-a1d9-d09fd08de401?offering_id=128f06fd-c478-4e12-9414-8aa0594625cc"
   ]
  },
  "xprs-48557698908378": {
@@ -12163,176 +11749,6 @@
    "https://btech.com/en/p/philips-3000-air-fryer-4-1l-hd9200-91?offering_id=62d2c5c0-36e9-4313-a4d3-1706541d6454"
   ]
  },
- "dream2000-47061300379787": {
-  "t": "2026-12-15T15:41+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Dynamic AMOLED 2X"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Display Resolution",
-    "3120x1440"
-   ],
-   [
-    "Operating System Type",
-    "Android 16"
-   ],
-   [
-    "Gift",
-    "with Samsung Wall Charger, 1 Port Type C, 25 Watt - Black"
-   ],
-   [
-    "Dimensions",
-    "163.6 x 78.1 x 7.9 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy S26 Ultra"
-   ],
-   [
-    "Connectivity",
-    "USB Type-C 3.2 Gen 1 -GPS -Wifi -Bluetooth 6"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Snapdragon 8 Elite"
-   ],
-   [
-    "Video Capture Format",
-    "UHD 8K (7680 x 4320)@30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Snapdragon 8 Elite Gen 5-Octa-Core"
-   ],
-   [
-    "Screen Size",
-    "6.9 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-s26-ultra-512-gb-12-gb-5g-dual-sim-black"
-  ]
- },
- "dream2000-47061300281483": {
-  "t": "2026-12-15T15:41+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Dynamic AMOLED 2X"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Display Resolution",
-    "3120x1440"
-   ],
-   [
-    "Operating System Type",
-    "Android 16"
-   ],
-   [
-    "Gift",
-    "with Samsung Wall Charger, 1 Port Type C, 25 Watt - Black"
-   ],
-   [
-    "Dimensions",
-    "163.6 x 78.1 x 7.9 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy S26 Ultra"
-   ],
-   [
-    "Connectivity",
-    "USB Type-C 3.2 Gen 1 -GPS -Wifi -Bluetooth 6"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Snapdragon 8 Elite"
-   ],
-   [
-    "Video Capture Format",
-    "UHD 8K (7680 x 4320)@30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Snapdragon 8 Elite Gen 5-Octa-Core"
-   ],
-   [
-    "Screen Size",
-    "6.9 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-s26-ultra-512-gb-12-gb-5g-dual-sim-sky-blue"
-  ]
- },
  "noon-N70114948V": {
   "t": "2026-12-16T10:17+00:00",
   "source": "btech",
@@ -12449,27 +11865,6 @@
    "https://btech.com/en/p/2573c0a0-5aee-4e6f-a2bd-d1e145fa7499?offering_id=86ac7f0b-ee26-4e5c-92d8-8d9e24b1a876"
   ]
  },
- "noon-N71638633V": {
-  "t": "2026-12-16T10:17+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sony"
-   ],
-   [
-    "Model Name",
-    "Slim Digital Edition"
-   ],
-   [
-    "Number of Controllers",
-    "1"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/ae4544fb-98e6-4a48-9936-81d93d9297d8?offering_id=8dc21134-1253-4bb8-a082-269d9f34e115"
-  ]
- },
  "noon-N28863701A": {
   "t": "2026-12-23T15:20+00:00",
   "source": null,
@@ -12484,39 +11879,6 @@
   "specs": [],
   "tried": [
    "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g102-light-sync-gaming-mouse-with-customizable-rgb-lighting-6-programmable-buttons-gaming-grade-sensor-8-k-dpi-tracking-16-8mn-color-light-weight-white-/p/2275058000022?offer=offer_1079022750&sid=DEFAULT&sellerId=22750"
-  ]
- },
- "alsheikh-53212863889689": {
-  "t": "2026-12-16T10:17+00:00",
-  "source": "2b",
-  "specs": [
-   [
-    "Device Type",
-    "Smart Watches"
-   ],
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Display Size",
-    "1.3 inches"
-   ],
-   [
-    "Battery Time",
-    "Up to 40 Hours"
-   ],
-   [
-    "Color",
-    "Silver"
-   ],
-   [
-    "Support",
-    "Workout, BT Calls"
-   ]
-  ],
-  "tried": [
-   "https://2b.com.eg/en/samsung-watch-8-40-mm-silver.html"
   ]
  },
  "btech-F173A57AD3BDCC4523E3": {
@@ -15146,14 +14508,6 @@
    "https://btech.com/en/p/sony-dualsense-wireless-controller-ps5-cobalt-blue?offering_id=77616ab8-e3cf-4ddd-90e4-9c758d773d1d"
   ]
  },
- "alsheikh-52547298820377": {
-  "t": "2026-12-19T07:07+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/wireless-earbuds/apple-airpods-4-white/p/1827747000022?offer=offer_1023022512&sid=DEFAULT&sellerId=22512"
-  ]
- },
  "btech-396E16636E2F3DC26E0A": {
   "t": "2026-12-19T07:07+00:00",
   "source": "btech",
@@ -15674,83 +15028,6 @@
    "https://www.carrefouregypt.com/mafegy/en/tablets/ipad-2025-11th-generation-a16-11-inch-wi-fi-256gb-blue-international-version/p/1737043000774?offer=offer_1026822512&sid=DEFAULT&sellerId=22512"
   ]
  },
- "noon-N70211580V": {
-  "t": "2026-12-20T23:27+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Apple"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "e-SIM"
-   ],
-   [
-    "Display Type",
-    "Super Retina XDR OLED"
-   ],
-   [
-    "Charging Type",
-    "Wired / Wireless"
-   ],
-   [
-    "Number of Sim",
-    "eSIM"
-   ],
-   [
-    "Operating System Type",
-    "iOS 26"
-   ],
-   [
-    "Dimensions",
-    "163.4 x 78 x 8.8 mm"
-   ],
-   [
-    "Model Name",
-    "iPhone 17 Pro Max"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth 6, USB Type-C 3.2 Gen 2 with DisplayPort, GPS , Wi-Fi"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Apple A19 Pro"
-   ],
-   [
-    "Video Capture Format",
-    "4K@24/25/30/60/100/120fps, 1080p@25/30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 120fps), ProRes, ProRes RAW (up to 120fps), Apple Log 2, 3D (spatial) video/audio, stereo"
-   ],
-   [
-    "Processor Manufacturer",
-    "Apple A19 Pro"
-   ],
-   [
-    "Screen Size",
-    "6.9 Inch"
-   ],
-   [
-    "Front Camera",
-    "18 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "48 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5088 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/ca6aacce-5b39-4a3e-91bf-fb4407dc1b19?offering_id=4b4b2615-ec6d-478f-b6a3-d0be57810432"
-  ]
- },
  "btech-9E43DB646BE17F2DBD75": {
   "t": "2026-12-21T07:35+00:00",
   "source": "btech",
@@ -16252,34 +15529,6 @@
    "https://www.carrefouregypt.com/mafegy/en/smartphones/oppo-reno16f-5g-8-256-white/p/686361?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
   ]
  },
- "btech-E95C1B4445B426CF12EF": {
-  "t": "2026-12-21T16:57+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Logitech"
-   ],
-   [
-    "Dimensions",
-    "125 x 63.5 x 40 mm"
-   ],
-   [
-    "Model Name",
-    "Pro X Superlight 2"
-   ],
-   [
-    "Connectivity",
-    "Wireless"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/9393e2fc-24d5-4c15-b374-aa4fa3585cdf?offering_id=1fc3c927-446b-4f1e-903a-840625a86c87",
-   "https://2b.com.eg/en/logitech-g-pro-x-superlight-2-wireless-gaming-mouse-910-007532-black.html",
-   "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g-pro-x-superlight-2-lightspeed-gaming-mouse-black-2-4ghz/p/2275058000340?offer=offer_1002322750&sid=DEFAULT&sellerId=22750",
-   "https://www.compumarts.com/products/logitech-g-pro-x-superlight-2-dex-black-910-007358-egypt.js"
-  ]
- },
  "xprs-50484535066842": {
   "t": "2026-12-21T16:57+00:00",
   "source": "btech",
@@ -16363,107 +15612,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/xiaomi-redmi-17-256-gb-6-gb-5g-dual-sim-black"
-  ]
- },
- "dream2000-47060741357707": {
-  "t": "2026-12-21T16:57+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Dynamic LTPO AMOLED 2X"
-   ],
-   [
-    "Charging Type",
-    "Wired / Wireless"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Audio Jack Type",
-    "Type-C"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Memory Card Slot",
-    "No"
-   ],
-   [
-    "Display Resolution",
-    "3120x1440"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Dimensions",
-    "162.8 x 77.6 x 8.2 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy S25 Ultra"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, dBluetooth 5.4, A2DP, LEPositioning GPS, GLONASS, BDS, GALILEO, QZSSUSB Type-C 3.2, DisplayPort 1.2, OTG"
-   ],
-   [
-    "Zoom Capability",
-    "3x optical zoom, 5x optical zoom"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm), Octa Core"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon"
-   ],
-   [
-    "Screen Size",
-    "6.9 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "200 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ],
-   [
-    "Water Resistance Level",
-    "1.5 Meter"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-s25-ultra-256gb-12gb-5g-dual-sim-titanium-grey1"
   ]
  },
  "2b-apple-iphone-17-512gb-black-official-warranty.html": {
@@ -16818,103 +15966,6 @@
    "https://www.compumarts.com/products/lenovo-ideapad-slim-3-15iph11-intel-core-ultra-7-355-16gb-512gb-ssd-15-3-wuxga-laptop.js"
   ]
  },
- "noon-N53385405A": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Logitech"
-   ],
-   [
-    "Model Name",
-    "HERO"
-   ],
-   [
-    "Connectivity",
-    "Wired (USB Connector)"
-   ],
-   [
-    "Model Number",
-    "G502"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/6d3a9c41-cc88-49f6-84d7-10a3ad67ed52?offering_id=02f69ed3-2f84-4e22-aaf9-149a6f9c5d5d"
-  ]
- },
- "noon-N70370908V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Display Type",
-    "LED"
-   ],
-   [
-    "Resolution Type",
-    "4K UHD"
-   ],
-   [
-    "Built-In Receiver",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2160x3840"
-   ],
-   [
-    "Remote Control Included",
-    "Yes"
-   ],
-   [
-    "Series",
-    "U8000F"
-   ],
-   [
-    "Connection Type",
-    "Wired and Wireless"
-   ],
-   [
-    "Number of HDMI Ports",
-    "3"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/be1bb017-d4c8-4df5-a4a4-e3c539745b8c?offering_id=a4245deb-751c-4edb-b6f9-2238b6b22f37",
-   "https://www.carrefouregypt.com/mafegy/en/uhd-tv/samsung-ledtvua50u8000huxeg/p/676581?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
-  ]
- },
- "noon-N70187245V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Voltage",
-    "240 Volt"
-   ],
-   [
-    "Model Number",
-    "EP-T2510NBEGWW"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-wall-charger-25w-usb-c-port-black-ep-t2510nbegww?offering_id=3e282fce-40a7-4513-8942-3a1b5fbf38af",
-   "https://www.carrefouregypt.com/mafegy/en/chargers-cables-convertors/smart-gate-charger-25w-gan-c-pd-b/p/691074?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
-  ]
- },
  "noon-N72921792V": {
   "t": "2026-12-22T02:23+00:00",
   "source": "btech",
@@ -16966,32 +16017,6 @@
    "https://www.compumarts.com/products/lenovo-ideapad-slim-3-15iru8-82x700bvps-egypt.js"
   ]
  },
- "noon-N53385407A": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Logitech"
-   ],
-   [
-    "Connectivity",
-    "Wireless"
-   ],
-   [
-    "Model Number",
-    "910-006163"
-   ],
-   [
-    "Model Name",
-    "G502 X Plus"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/285cd5b3-f551-41ba-b547-53cbbff8662c?offering_id=5991e996-193d-42a5-8950-b54922459cca",
-   "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g502-x-plus-lightspeed-wireless-rgb-gaming-mouse-optical-mouse-with-lightforce-hybrid-switches-lightsync-rgb-hero-25k-gaming-sensor-compatible-with-pc-macos-windows-black/p/2275058001145?offer=offer_1046422750&sid=DEFAULT&sellerId=22750"
-  ]
- },
  "noon-N70154046V": {
   "t": "2026-12-22T02:23+00:00",
   "source": "btech",
@@ -17015,188 +16040,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/anker-312-wall-charger-25-watt-1-usb-c-port-white-a2642g21?offering_id=9588761b-f6ec-4c51-8d3b-ab782ce17646"
-  ]
- },
- "noon-N53351026A": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Logitech"
-   ],
-   [
-    "Connectivity",
-    "Wired"
-   ],
-   [
-    "Dimensions",
-    "131.4 x 79.2 x 41.1 mm"
-   ],
-   [
-    "Model Name",
-    "G502 X"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/4279a571-9358-436e-9871-6ba61edc8b8e?offering_id=4ee12ad1-273c-4a10-a04c-866dfb18e5fc",
-   "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g502-x-wired-gaming-mouse-lightforce-hybrid-optical-mechanical-primary-switches-hero-25k-gaming-sensor-compatible-with-pc-macos-windows-white/p/2275058000776?offer=offer_1046322750&sid=DEFAULT&sellerId=22750"
-  ]
- },
- "noon-N70158922V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Display Type",
-    "Super AMOLED"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2340x1080"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Dimensions",
-    "162.9 x 78.2 x 7.4 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A36"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi, Bluetooth 5.4, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 2, OTG, Fingerprint"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon"
-   ],
-   [
-    "Video Capture Format",
-    "4K@30fps, 1080p@30/60fps, gyro-EIS"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/12b6233a-dc49-4455-974b-da9c37588beb?offering_id=9f97d6c4-1d83-4538-8626-c7c80abd8dd8"
-  ]
- },
- "noon-N70212301V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Apple"
-   ],
-   [
-    "Noise Cancellation",
-    "Yes"
-   ],
-   [
-    "Model Name",
-    "AirPods Pro 3"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth"
-   ],
-   [
-    "Super Features",
-    "with Active Noise Cancellation"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/12755eca-af66-4d1f-ab5c-dc1b6e046855?offering_id=008f0a2d-a1b4-4bf1-ba78-d6949c11deaf",
-   "https://www.carrefouregypt.com/mafegy/en/wireless-earbuds/apple-airpods-pro-3-wireless-earbuds-bluetooth-headphones-active-noise-cancellation-hearing-test-hearing-aid-hearing-protection-features-high-fidelity-sound-h2-chip-usb-c-charging-white/p/1827747000702?offer=offer_1024022512&sid=DEFAULT&sellerId=22512"
-  ]
- },
- "noon-N70213175V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Noise Cancellation",
-    "Yes"
-   ],
-   [
-    "Model Name",
-    "Galaxy Buds3 FE"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth"
-   ],
-   [
-    "Model Number",
-    "SM-R420NZAAEUA"
-   ],
-   [
-    "Super Features",
-    "Active Noise Cancellation"
-   ],
-   [
-    "Battery Capacity",
-    "515 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/9f5f09df-0023-475c-885f-614d329ec9d7?offering_id=1091f79f-9a36-4046-81e8-ef3c7dbda2ce"
   ]
  },
  "noon-N70184860V": {
@@ -17223,165 +16066,6 @@
   "tried": [
    "https://btech.com/en/p/xiaomi-s-3rd-gen-tv-box-4k-uhd-32gb-2gb-ram-black-pfj4191eu?offering_id=426a3192-f74d-4421-bce4-0eb0dacecbc0",
    "https://www.carrefouregypt.com/mafegy/en/digital-receiver/xiaomi-tv-box-s-3rd-gen-4k-uhd-google-tv-2gb-ram-32gb-storage-memory-dolby-vision-and-atmos-wifi-6-hdmi-2-1-fast-streaming-compact-and-powerful-tv-box-s-3rd-gen-mdz-32-aa-black/p/1827747001130?offer=offer_1031418277&sid=DEFAULT&sellerId=18277"
-  ]
- },
- "noon-N70278531V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "compumarts",
-  "specs": [
-   [
-    "CPU",
-    "HERO 25K Optical Sensor"
-   ],
-   [
-    "SPEED",
-    "100 – 25,600 DPI"
-   ],
-   [
-    "CONNECTIVITY",
-    "LIGHTSPEED Wireless, USB-C Charging"
-   ],
-   [
-    "CAPACITY",
-    "13 Programmable Buttons"
-   ],
-   [
-    "COLOR",
-    "Black"
-   ],
-   [
-    "WEIGHT",
-    "102 g"
-   ]
-  ],
-  "tried": [
-   "https://www.compumarts.com/products/logitech-g502-x-lightspeed-wireless-gaming-mouse.js"
-  ]
- },
- "noon-N70158921V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Display Type",
-    "Super AMOLED"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2340x1080"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Dimensions",
-    "162.9 x 78.2 x 7.4 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A36"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi, Bluetooth 5.4, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 2, OTG, Fingerprint"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon"
-   ],
-   [
-    "Video Capture Format",
-    "4K@30fps, 1080p@30/60fps, gyro-EIS"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/12b6233a-dc49-4455-974b-da9c37588beb?offering_id=ec4bb0ab-fcc8-4340-bf06-9e4843d2e79e"
-  ]
- },
- "noon-N70213174V": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Noise Cancellation",
-    "Yes"
-   ],
-   [
-    "Model Name",
-    "Galaxy Buds3 FE"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth"
-   ],
-   [
-    "Model Number",
-    "SM-R420NZAAEUA"
-   ],
-   [
-    "Super Features",
-    "Active Noise Cancellation"
-   ],
-   [
-    "Battery Capacity",
-    "515 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/9f5f09df-0023-475c-885f-614d329ec9d7?offering_id=2e100aee-4807-4231-9f7b-6ec0d38030be"
   ]
  },
  "btech-1335550F123CA3ECA27C": {
@@ -17474,14 +16158,6 @@
   "tried": [
    "https://btech.com/en/p/lg-55-inch-4k-smart-qned-tv-receiver-55qned80t6b?offering_id=c31026a5-2504-4980-8a7a-8d17745b8f43",
    "https://2b.com.eg/en/lg-tv-55-inch-qned-4k-uhd-smart-with-ai-magic-remote-webos24-55qned80t6b.html"
-  ]
- },
- "noon-N52600818A": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/wireless-earbuds/generic-pro-air-pods-compatible-with-android-iphone-white/p/2251257000097?offer=offer_1010322512&sid=DEFAULT&sellerId=22512"
   ]
  },
  "noon-N72642765V": {
@@ -17624,60 +16300,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/apple-new-2026-macbook-air-international-version-mdhe4-laptop-apple-m5-air-chip-with-8-core-cpu-and-10-core-cpu-13-inch-512-gb-ssd-16-gb-apple-10-core-gpu-macos-midnight?offering_id=b286dc87-ffee-4649-a197-3e7f107c7645"
-  ]
- },
- "noon-Z3CB15AF5BCF1010F13DFZ": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Fresh"
-   ],
-   [
-    "Dimensions",
-    "480 × 520 × 880 mm"
-   ],
-   [
-    "Model Number",
-    "FTM-6S"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/fresh-top-load-washing-machine-6-liter-silver-ftm-6s?offering_id=6ffc2826-63cb-46c5-a7d0-1b228008c678"
-  ]
- },
- "noon-ZBA4C8F6C3698B6BA2520Z": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Armadillo"
-   ],
-   [
-    "Child Lock",
-    "Yes"
-   ],
-   [
-    "Energy Efficiency Class",
-    "A+++"
-   ],
-   [
-    "Dimensions",
-    "845x597x497mm"
-   ],
-   [
-    "Model Number",
-    "ARM-FL6K1000DS01-001"
-   ],
-   [
-    "RPM",
-    "1000"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/armadillo-front-load-washing-machine-6kg-dark-silver-arm-fl6k1000ds01-001"
   ]
  },
  "2b-samsung-home-charger-25w-pd-3pin-black.html": {
@@ -18096,71 +16718,6 @@
    "https://btech.com/en/p/apple-macbook-air-laptop-m4-10-cpu-8-gpu-256gb-ssd-16g-13-6in-macos-blue?offering_id=8f25f723-b30d-4c4c-b95b-9a084282e036"
   ]
  },
- "btech-1BAPTBVGIPA16SILL008": {
-  "t": "2026-12-22T02:23+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Apple"
-   ],
-   [
-    "Operating System Type",
-    "iPadOS 18"
-   ],
-   [
-    "Network",
-    "Without Sim"
-   ],
-   [
-    "Sim Type",
-    "Without Sim"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Liquid Retina"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Dimensions",
-    "248.6 x 179.5 x 7 mm"
-   ],
-   [
-    "Model Name",
-    "iPad 2025 11th Gen"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi, Bluetooth, USB-C"
-   ],
-   [
-    "Number Of Cores",
-    "5"
-   ],
-   [
-    "Screen Size",
-    "11 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "12 megapixels"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/99048945-e9fd-438f-9468-a0f63ca708a5?offering_id=165fc49e-e774-4e76-b013-f584b95d148d"
-  ]
- },
  "btech-AC6E045EB9F704604E0C": {
   "t": "2026-12-22T02:23+00:00",
   "source": "btech",
@@ -18310,27 +16867,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/fcbc091a-3e82-448b-b5c9-d3e861451b95?offering_id=c908708e-4b2f-4d01-b914-65bb8a54ccf7"
-  ]
- },
- "noon-N70150917V": {
-  "t": "2026-12-22T15:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sony"
-   ],
-   [
-    "Connection Type",
-    "Wireless"
-   ],
-   [
-    "Compatibility",
-    "PlayStation 5 (PS5)"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/sony-wireless-controller-chroma-teal"
   ]
  },
  "dream2000-48869845598347": {
@@ -18879,87 +17415,6 @@
   "specs": [],
   "tried": [
    "https://btech.com/en/p/1898977f-8d59-45e5-8c7b-620c5d858642?offering_id=5a69b68a-2090-4570-8864-0e502b6d3a47"
-  ]
- },
- "btech-1E347BD1C7F70A6626FD": {
-  "t": "2026-12-22T15:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Infinix"
-   ],
-   [
-    "Network",
-    "4G"
-   ],
-   [
-    "Display Type",
-    "IPS LCD"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Operating System Type",
-    "XOS 15.1"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Model Name",
-    "Hot 60i"
-   ],
-   [
-    "Dimensions",
-    "166 x 76.6 x 7.7 mm"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11 a/b/g/n/ac, dual-band -Bluetooth 5.3, A2DP, LE -Positioning GPS -Infrared port -FM radio -USB Type-C 2, OTG"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Mediatek Helio G81"
-   ],
-   [
-    "Video Capture Format",
-    "1440p@30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Mediatek Helio G81"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "8 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5160 mAh"
-   ],
-   [
-    "Water Resistance Level",
-    "1.5 Meter"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/815de0d9-ce3b-42ab-9434-cd8a2d389318?offering_id=9bf3c8be-71f2-4375-90d6-6e6605e8d683"
   ]
  },
  "compumarts-monitor-samsung-24-inch-f24t350fhm-75hz-5ms-full-hd-ips": {
@@ -19608,59 +18063,6 @@
    "https://www.carrefouregypt.com/mafegy/en/oled-tv/lg-oled55b66la-4k-sm-rc/p/679634?offer=offer_1074918304&sid=DEFAULT&sellerId=18304"
   ]
  },
- "carrefour-656990": {
-  "t": "2026-12-22T15:53+00:00",
-  "source": "carrefour",
-  "specs": [
-   [
-    "Power consumption - standby",
-    "0.5"
-   ],
-   [
-    "Display diagonal",
-    "55"
-   ],
-   [
-    "Response time",
-    "120"
-   ],
-   [
-    "Display resolution",
-    "3840 x 2160"
-   ],
-   [
-    "OLED technology",
-    "Yes"
-   ],
-   [
-    "HD type",
-    "4K Ultra HD"
-   ],
-   [
-    "Wi-Fi",
-    "Yes"
-   ],
-   [
-    "Built-in speaker",
-    "Yes"
-   ],
-   [
-    "USB 2.0 ports quantity",
-    "2"
-   ],
-   [
-    "HDMI ports quantity",
-    "4"
-   ],
-   [
-    "Smart TV",
-    "Yes"
-   ]
-  ],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/oled-tv/lg-oled-tv-oled55b56la-4k-sm-rc/p/656990?offer=offer_1075218304&sid=DEFAULT&sellerId=18304"
-  ]
- },
  "btech-F6FE06D29764E3D7E828": {
   "t": "2026-12-22T15:53+00:00",
   "source": "btech",
@@ -20141,10 +18543,24 @@
   ]
  },
  "carrefour-2289659000250": {
-  "t": "2026-12-22T15:53+00:00",
-  "source": null,
-  "specs": [],
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Fresh"
+   ],
+   [
+    "RPM",
+    "600"
+   ],
+   [
+    "Model Name",
+    "SWM400"
+   ]
+  ],
   "tried": [
+   "https://btech.com/en/p/fresh-top-load-manual-wash-machine-4kg-swm400",
    "https://www.carrefouregypt.com/mafegy/en/washing-machine/fresh-washing-machine-4-kg-swm400-multicolour/p/2289659000250?offer=offer_1021822896&sid=DEFAULT&sellerId=22896"
   ]
  },
@@ -20167,52 +18583,6 @@
   ],
   "tried": [
    "https://www.carrefouregypt.com/mafegy/en/washing-machine/fresh-wm-one-tip-7-k-swm700/p/492692?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
-  ]
- },
- "noon-N70373636V": {
-  "t": "2026-12-23T00:52+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Display Type",
-    "Mini LED"
-   ],
-   [
-    "Resolution Type",
-    "4K"
-   ],
-   [
-    "Built-In Receiver",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2160x3840"
-   ],
-   [
-    "Remote Control Included",
-    "Yes"
-   ],
-   [
-    "Series",
-    "M70H"
-   ],
-   [
-    "Connection Type",
-    "Wired, Wireless"
-   ],
-   [
-    "Number of HDMI Ports",
-    "3"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/1a8b0185-7605-4d7d-9b71-e168736bf5c5?offering_id=e68d7183-ba7a-4c71-b348-6c62a7689fa0",
-   "https://www.carrefouregypt.com/mafegy/en/qled-qned-tv/samsung-ledtvua55m70hauxeg/p/676578?offer=offer_1070922896&sid=DEFAULT&sellerId=22896"
   ]
  },
  "noon-Z1B654C7A2A0C1A2BB91FZ": {
@@ -20255,194 +18625,6 @@
   "tried": [
    "https://btech.com/en/p/hyundai-55-4k-uhd-smart-led-tv-with-built-in-receiver-l55hynda650?offering_id=3cb54712-283f-48dd-ad9f-af9a1f3b80f2",
    "https://www.carrefouregypt.com/mafegy/en/uhd-tv/hyundai-led-tv-l55hynda650-uhd-sm/p/665564?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
-  ]
- },
- "noon-N71493238V": {
-  "t": "2026-12-23T00:52+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2772 x 1280"
-   ],
-   [
-    "Operating System Type",
-    "Xiaomi HyperOS 3"
-   ],
-   [
-    "Gift",
-    "with Xiaomi Redmi Buds 8 Active and Xiaomi Redmi Watch 5 Active Gifts"
-   ],
-   [
-    "Dimensions",
-    "163.44 × 78.27 × 8.65mm/ 8.57mm"
-   ],
-   [
-    "Model Name",
-    "Redmi Note 17 Pro Max"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 2.4GHz / 5GHz, Wi-Fi 6 - Bluetooth 6 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6 Gen 5, 4nm, Octa-Core up to 2.6GHz"
-   ],
-   [
-    "Video Capture Format",
-    "4K Video Recording at 30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6 Gen 5, 4nm, Octa-Core up to 2.6GHz"
-   ],
-   [
-    "Screen Size",
-    "6.83 Inch"
-   ],
-   [
-    "Front Camera",
-    "32 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "10000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-max-256-gb-12-gb-5g-dual-sim-black?offering_id=980cb9fd-01fb-4892-83fc-8b55d616c49a",
-   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-max-5g-12gb-ram-256gb-black.html"
-  ]
- },
- "noon-N72908373V": {
-  "t": "2026-12-23T00:52+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2772 x 1280"
-   ],
-   [
-    "Operating System Type",
-    "Xiaomi HyperOS 3"
-   ],
-   [
-    "Gift",
-    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
-   ],
-   [
-    "Dimensions",
-    "163.45 × 78.27 × 8.6mm"
-   ],
-   [
-    "Model Name",
-    "Redmi Note 17 Pro"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Video Capture Format",
-    "1080p Video Recording at 30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Screen Size",
-    "6.83 Inch"
-   ],
-   [
-    "Front Camera",
-    "16 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "8340 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=28e53b5d-3474-4f0c-8bdf-b0ffbe6c011a",
-   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-5g-8gb-ram-256gb-black.html"
   ]
  },
  "noon-N70267274V": {
@@ -21112,51 +19294,6 @@
    "https://www.carrefouregypt.com/mafegy/en/chargers-cables-convertors/samsung-45w-type-c-to-type-c-charger-black/p/1698542000061?offer=offer_1264016985&sid=DEFAULT&sellerId=16985"
   ]
  },
- "noon-N72138535V": {
-  "t": "2026-12-23T07:47+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "LG"
-   ],
-   [
-    "Display Type",
-    "LED"
-   ],
-   [
-    "Resolution Type",
-    "Nano 4K UHD"
-   ],
-   [
-    "Built-In Receiver",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2160x3840"
-   ],
-   [
-    "Remote Control Included",
-    "Yes"
-   ],
-   [
-    "Series",
-    "NU85"
-   ],
-   [
-    "Connection Type",
-    "Wired, Wireless"
-   ],
-   [
-    "Number of HDMI Ports",
-    "3"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/289f9590-50e2-4f0c-8cee-ccc2844f4fce?offering_id=2da9edd1-359c-420e-ac5b-da29e22facec"
-  ]
- },
  "btech-35E0C57E4F28628A7AA1": {
   "t": "2026-12-23T07:47+00:00",
   "source": "btech",
@@ -21624,99 +19761,6 @@
    "https://2b.com.eg/en/xiaomi-redmi-note-15-pro-5g-12gb-ram-512gb-black.html"
   ]
  },
- "dream2000-50922802806923": {
-  "t": "2026-12-23T15:20+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "4G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Super AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Audio Jack Type",
-    "Type-C"
-   ],
-   [
-    "Display Resolution",
-    "2340x1080"
-   ],
-   [
-    "Operating System Type",
-    "Android 17"
-   ],
-   [
-    "Dimensions",
-    "164.4 x 77.9 x 7.7 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A18"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11a/b/g/n/ac, Wi-Fi Direct - Bluetooth 5.3 - USB Type-C 2 - Type-C Earphone Jack - GPS, Glonass, Beidou, Galileo, QZSS"
-   ],
-   [
-    "Zoom Capability",
-    "Digital Zoom up to 10x"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Exynos 1610"
-   ],
-   [
-    "Video Capture Format",
-    "FHD (1920 x 1080)@30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Exynos 1610, Octa-Core"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "13 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-a18-256-gb-8-gb-4g-dual-sim-black"
-  ]
- },
  "xprs-48163115008218": {
   "t": "2026-12-23T15:20+00:00",
   "source": "btech",
@@ -22088,163 +20132,12 @@
    "https://2b.com.eg/en/apple-iphone-16-plus-256gb-white-official-warranty.html"
   ]
  },
- "2b-infinix-note-60-pro-12gb-ram-256gb-black.html": {
-  "t": "2026-12-23T15:20+00:00",
-  "source": "2b",
-  "specs": [
-   [
-    "Brand",
-    "Infinix"
-   ],
-   [
-    "Color",
-    "Black"
-   ],
-   [
-    "MPN",
-    "X6878/B"
-   ],
-   [
-    "Network 2G",
-    "GSM 850 / 900 / 1800 / 1900"
-   ],
-   [
-    "Network 3G",
-    "HSDPA 850 / 900 / 2100"
-   ],
-   [
-    "4G Network",
-    "HSPA, LTE, 5G"
-   ],
-   [
-    "SIM Card",
-    "Dual SIM"
-   ],
-   [
-    "Chipset",
-    "Qualcomm SM7635-AC Snapdragon 7s Gen 4 (4 nm)"
-   ],
-   [
-    "CPU (Processor)",
-    "Octa Core"
-   ],
-   [
-    "CPU Speed (GHz)",
-    "Octa-core (1x2.7 GHz Cortex-A720 & 3x2.4 GHz Cortex-A720 & 4x1.8 GHz Cortex-A520)"
-   ],
-   [
-    "GPU",
-    "Adreno 810"
-   ],
-   [
-    "RAM",
-    "12 GB"
-   ],
-   [
-    "Display Size",
-    "6.7 inches"
-   ],
-   [
-    "Display Type",
-    "6.78 inches, 1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density) AMOLED, 144Hz, 2304Hz PWM, 700 nits (typ), 1600 nits (HBM), 4500 nits (peak)"
-   ],
-   [
-    "Internal Storage",
-    "256 GB"
-   ],
-   [
-    "Operating System",
-    "Android"
-   ],
-   [
-    "OS version",
-    "Android 16, up to 3 major Android upgrades, XOS 16"
-   ],
-   [
-    "Primary Camera",
-    "Dual: 50 MP, f/1.6, 27mm (wide), 1/1.95\", 0.8µm, PDAF (9cm - ∞), OIS + 8 MP, f/2.2, 15mm, 112˚ (ultrawide), 1/4.0\", 1.12µm"
-   ],
-   [
-    "Secondary Camera",
-    "13 MP, f/2.2, 24mm (wide), 1/3.1\", 1.12µm"
-   ],
-   [
-    "Video Resolutions",
-    "4K@30fps, 1080p@30/60/120fps"
-   ],
-   [
-    "Connectivity",
-    "WLAN : Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth : 5.4, A2DP, LE GPS : Yes Infrared port: Yes Radio: FM radio USB : USB Type-C 2.0, OTG"
-   ],
-   [
-    "Sensors",
-    "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass, heart rate, SpO2"
-   ],
-   [
-    "Battery",
-    "6000 mAh 90W wired, 50% in 14 min, 100% in 35 min 30W wireless 7.5W reverse wired 5W reverse wireless"
-   ],
-   [
-    "warranty",
-    "2 Years"
-   ]
-  ],
-  "tried": [
-   "https://2b.com.eg/en/infinix-note-60-pro-12gb-ram-256gb-black.html",
-   "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-mobile-note-60-pro-256gb-12gb-ram-5g-torino-black/p/1698542000251?offer=offer_1485116985&sid=DEFAULT&sellerId=16985"
-  ]
- },
  "carrefour-1698542000513": {
   "t": "2026-12-23T15:20+00:00",
   "source": null,
   "specs": [],
   "tried": [
    "https://www.carrefouregypt.com/mafegy/en/monitors/xiaomi-27-inch-monitor-full-hd-ips-a27i/p/1698542000513?offer=offer_1253216985&sid=DEFAULT&sellerId=16985"
-  ]
- },
- "2b-philips-3000-series-digital-air-fryer-9-liters-2750-watt-quick-air-technology-bl": {
-  "t": "2026-12-23T15:20+00:00",
-  "source": "2b",
-  "specs": [
-   [
-    "Country of Manufacture",
-    "China"
-   ],
-   [
-    "MPN",
-    "NA350"
-   ],
-   [
-    "Model",
-    "NA350"
-   ],
-   [
-    "Brand",
-    "Philips"
-   ],
-   [
-    "Device Type",
-    "Fryer and Rice Cooker"
-   ],
-   [
-    "Color",
-    "Black-Silver"
-   ],
-   [
-    "Capacity",
-    "9 Liter"
-   ],
-   [
-    "Power",
-    "2750 Watt"
-   ],
-   [
-    "warranty",
-    "1 Year"
-   ]
-  ],
-  "tried": [
-   "https://2b.com.eg/en/philips-3000-series-digital-air-fryer-9-liters-2750-watt-quick-air-technology-black-silver-na350-00.html"
   ]
  },
  "carrefour-691614": {
@@ -22656,186 +20549,6 @@
    "https://btech.com/en/p/324f5d14-44bf-4ea9-afe0-3cc96655faae?offering_id=3b7aea9e-9535-48bc-9e2a-830727fa7e03"
   ]
  },
- "noon-N70375691V": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Infinix"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "1208 × 2644"
-   ],
-   [
-    "Operating System Type",
-    "XOS 16"
-   ],
-   [
-    "Dimensions",
-    "162.37 x 77.17 x 7.45mm"
-   ],
-   [
-    "Model Name",
-    "Note 60"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi -Bluetooth 5.4 -USB Type-C, OTG -GPS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "MediaTek"
-   ],
-   [
-    "Video Capture Format",
-    "Video 4K 30FPS/1080P 60FPS/1080P 30FPS/720P 30FPS Slow Motion: 1080P 120FPS"
-   ],
-   [
-    "Processor Manufacturer",
-    "MediaTek Dimensity 7400 Ultimate-Octa-core"
-   ],
-   [
-    "Screen Size",
-    "6.78 Inch"
-   ],
-   [
-    "Front Camera",
-    "13 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "6150 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/d458c7db-2819-4011-9460-844341efbadf?offering_id=dde6d9cd-0778-4799-ac72-43fd5ef99f7b"
-  ]
- },
- "btech-1BFNMOBINOTE60MTL009": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Infinix"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "1208 × 2644"
-   ],
-   [
-    "Operating System Type",
-    "XOS 16"
-   ],
-   [
-    "Dimensions",
-    "162.37 x 77.17 x 7.45mm"
-   ],
-   [
-    "Model Name",
-    "Note 60"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi -Bluetooth 5.4 -USB Type-C, OTG -GPS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "MediaTek"
-   ],
-   [
-    "Video Capture Format",
-    "Video 4K 30FPS/1080P 60FPS/1080P 30FPS/720P 30FPS Slow Motion: 1080P 120FPS"
-   ],
-   [
-    "Processor Manufacturer",
-    "MediaTek Dimensity 7400 Ultimate-Octa-core"
-   ],
-   [
-    "Screen Size",
-    "6.78 Inch"
-   ],
-   [
-    "Front Camera",
-    "13 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "6150 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/958dfc51-02a5-455c-ae91-06b417face41?offering_id=cb7b02ec-d363-4f88-b52e-a0099fe5ba4b",
-   "https://2b.com.eg/en/infinix-note-60-8gb-ram-256gb-mist-titanium.html",
-   "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-mobile-note-60-x6879-256gb-8gb-ram-5g-midnight-black/p/1698542000308?offer=offer_1514916985&sid=DEFAULT&sellerId=16985"
-  ]
- },
  "btech-AAF291BE8830E472BF3C": {
   "t": "2026-12-24T00:45+00:00",
   "source": "btech",
@@ -23084,22 +20797,6 @@
    "https://btech.com/en/p/9d9192ee-6e10-4712-b9c5-06f138172770?offering_id=2c01d334-a7ed-4742-a736-011a389f94a8"
   ]
  },
- "noon-N70285887V": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/air-fryer/xiaomi-air-fryer-6-5l-1700w-large-capacity-air-fryer-360-hot-air-circulation-low-oil-healthy-cooking-7-preset-programs-easy-clean-6-5-l-1700-w-maf-w6051-black/p/2275058001045?offer=offer_1094022750&sid=DEFAULT&sellerId=22750"
-  ]
- },
- "noon-N70056592V": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/air-fryer/xiaomi-air-fryer-6l-xxl-hot-1500w-40-200-adjustable-360-hot-air-circulation-6-programmes-frying-without-oil-6-l-1500-w-maf08-black/p/2275058000920?offer=offer_1070222750&sid=DEFAULT&sellerId=22750"
-  ]
- },
  "noon-N72917787V": {
   "t": "2026-12-24T00:45+00:00",
   "source": "btech",
@@ -23163,39 +20860,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/a9fc1418-58e6-4fde-a993-6511f086242e?offering_id=bc9053d0-c12c-4950-9c85-ca15d0ccdd3a"
-  ]
- },
- "noon-N53401779A": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/wireless-headphone/jbl-tune-520bt-wireless-on-ear-headphones-pure-bass-sound-57h-battery-hands-free-call-plus-voice-aware-multi-point-connection-lightweight-and-foldable-white/p/1827747000296?offer=offer_1024222512&sid=DEFAULT&sellerId=22512"
-  ]
- },
- "noon-N53412263A": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Jbl"
-   ],
-   [
-    "Dimensions",
-    "8.75 x 10.25 x 10.5 inches"
-   ],
-   [
-    "Model Name",
-    "Tune 520BT"
-   ],
-   [
-    "Connectivity",
-    "Wireless via Bluetooth 5.3"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/jbl-tune-520bt-wireless-headphone-black?offering_id=bb63514c-f5ab-4886-a12b-4f6e013d899f"
   ]
  },
  "noon-N74940481V": {
@@ -23332,14 +20996,6 @@
   "tried": [
    "https://btech.com/en/p/23c90d6e-2fbc-41a0-941d-e5eca1b1caf1?offering_id=5b92e084-d36b-4c87-9743-4aed28f2ef94",
    "https://www.carrefouregypt.com/mafegy/en/air-fryer/philips-air-fryerna230-00-1700w/p/643386?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
-  ]
- },
- "noon-N53435391A": {
-  "t": "2026-12-24T00:45+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/coffee-machine-capsules/nespresso-coffe-mach-f121-eu-bk-ne/p/588834?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
   ]
  },
  "btech-8CFB3E21C8C233784E52": {
@@ -24198,28 +21854,6 @@
    "https://2b.com.eg/en/samsung-galaxy-a16-4gb-ram-128gb-grey.html"
   ]
  },
- "btech-6897AE6F8B6DEC2B48AB": {
-  "t": "2026-12-24T07:54+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Number of Ports",
-    "1"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-wall-charger-type-c?offering_id=6cafb1af-baf9-4b7f-87d9-8cda60089c47",
-   "https://www.carrefouregypt.com/mafegy/en/chargers-cables-convertors/samsung-wall-charger-45w-black/p/1840247004009?offer=offer_1376818402&sid=DEFAULT&sellerId=18402"
-  ]
- },
  "btech-46EC691FEBDF780F60C5": {
   "t": "2026-12-24T07:54+00:00",
   "source": "btech",
@@ -24678,194 +22312,6 @@
    "https://btech.com/en/p/0e07c58c-e190-4d90-b3f1-57e09ac69051?offering_id=c93d731e-679b-4163-ab41-11d3c1973205"
   ]
  },
- "dream2000-50580561985675": {
-  "t": "2026-12-24T15:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "4G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "PLS LCD"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Audio Jack Type",
-    "3.5 mm"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "720x1600"
-   ],
-   [
-    "Operating System Type",
-    "Android 17"
-   ],
-   [
-    "Dimensions",
-    "167.4 × 77.4 × 8 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A08"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11 a/b/g/n/ac, dual-band - Bluetooth 5.3 - GPS, GLONASS, GALILEO, BDS - USB Type-C 2 - 3.5mm headphone jack"
-   ],
-   [
-    "Model Number",
-    "SM-A085FDBHEGY"
-   ],
-   [
-    "Chipset Manufacturer",
-    "MediaTek Helio G99"
-   ],
-   [
-    "Processor Manufacturer",
-    "MediaTek Helio G99"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "8 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "6000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-a08-128-gb-4-gb-4g-dual-sim-dark-blue?offering_id=24a56cdf-0186-4fa6-ab8f-b611b0d4e565",
-   "https://2b.com.eg/en/samsung-galaxy-a08-4gb-ram-128gb-green.html"
-  ]
- },
- "dream2000-50580562018443": {
-  "t": "2026-12-24T15:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "4G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "PLS LCD"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Audio Jack Type",
-    "3.5 mm"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "720x1600"
-   ],
-   [
-    "Operating System Type",
-    "Android 17"
-   ],
-   [
-    "Dimensions",
-    "167.4 × 77.4 × 8 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A08"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11 a/b/g/n/ac, dual-band - Bluetooth 5.3 - GPS, GLONASS, GALILEO, BDS - USB Type-C 2 - 3.5mm headphone jack"
-   ],
-   [
-    "Model Number",
-    "SM-A085FDBHEGY"
-   ],
-   [
-    "Chipset Manufacturer",
-    "MediaTek Helio G99"
-   ],
-   [
-    "Processor Manufacturer",
-    "MediaTek Helio G99"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "8 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "6000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-a08-128-gb-4-gb-4g-dual-sim-silver?offering_id=0d03c7ce-aca2-4e1b-b24a-01705e55bc98",
-   "https://2b.com.eg/en/samsung-galaxy-a08-4gb-ram-128gb-silver.html"
-  ]
- },
  "btech-49AA3BB1855EDA9F7E3C": {
   "t": "2026-12-24T15:45+00:00",
   "source": "btech",
@@ -24942,103 +22388,6 @@
   "tried": [
    "https://btech.com/en/p/f9df391d-eddf-4e61-b015-5b902d6157a2?offering_id=6a29fe1e-fdf2-485c-b3ec-092780e379f0",
    "https://2b.com.eg/en/asus-tuf-gaming-f16-fx608jhi-tu657w-laptop-intelr-coretm-i7-14650hx-16gb-512gb-ssd-nvidiar-geforce-rtxtm-5050-8gb-16-fhd-144hz-win11-jaeger-gray.html"
-  ]
- },
- "btech-A44EF6D970C0D76EA99B": {
-  "t": "2026-12-24T15:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Honor"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Display Resolution",
-    "2640x1200"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Audio Jack Type",
-    "Type-C"
-   ],
-   [
-    "Dimensions",
-    "Height: 161.9mm, Width: 76.1mm, Depth: 7.76mm"
-   ],
-   [
-    "Model Name",
-    "X9d"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 6 (802.11 ax) and 802.11 a/b/g/n/ac, 2.4GHz and 5GHz Wi-Fi Direct & Wi-Fi Hotspot, BT5.2, Type-C, USB 2, GPS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
-   ],
-   [
-    "Video Capture Format",
-    "3840*2160 pixels"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
-   ],
-   [
-    "Zoom Capability",
-    "10X Digital zoom"
-   ],
-   [
-    "Screen Size",
-    "6.79 Inch"
-   ],
-   [
-    "Front Camera",
-    "16 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "108 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "8300 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/29220253-5fac-4df7-9f56-8a0ec7965438?offering_id=23e03401-6c72-4d0c-9f76-5b595c5c4fe8"
   ]
  },
  "btech-1SPHBLFSHR204116L001": {
@@ -25220,14 +22569,6 @@
   "tried": [
    "https://btech.com/en/p/f4d33b05-9b04-4113-854c-fc92871569d8?offering_id=b827daf1-ce02-4772-9296-80efa34a4e54",
    "https://2b.com.eg/en/realme-15-pro-5g-12gb-ram-256gb-flowing-silver.html"
-  ]
- },
- "noon-N70243915V": {
-  "t": "2026-12-24T15:45+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/air-fryer/xiaomi-dual-zone-air-fryer-10l-2-baskets-3-5l-6-5l-2700w-6-in-1-functions-air-fry-roast-bake-grill-reheat-dehydrate-smart-sync-cooking-101-recipes-dishwasher-safe-black-10-l-2700/p/2275058001181?offer=offer_1053522750&sid=DEFAULT&sellerId=22750"
   ]
  },
  "dream2000-51862952444043": {
@@ -25745,43 +23086,6 @@
   ],
   "tried": [
    "https://www.compumarts.com/products/asus-tuf-a15-fa506ncq-ryzen-7-rtx-3050-16gb-512gb-gaming-laptop.js"
-  ]
- },
- "btech-AA7B332264549E0B9500": {
-  "t": "2026-12-24T15:45+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sharp"
-   ],
-   [
-    "Filter Type",
-    "Dust Filter"
-   ],
-   [
-    "Cooling Type",
-    "Only Cooling"
-   ],
-   [
-    "Cooling Capacity",
-    "24000 BTU"
-   ],
-   [
-    "Horsepower",
-    "3 horsepower"
-   ],
-   [
-    "Model Number",
-    "AH-A24ZSE"
-   ],
-   [
-    "Dimensions",
-    "Indoor Unit: (Width x Height x Depth): 1052 x 316 x 249 mm, Outdoor Unit: (Width x Height x Depth): 890 x 800 x 325 mm"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/fee6c0c5-c77a-44ec-846d-29987ba48ad2?offering_id=1c36a34f-bb25-45f0-bf82-5ff0e0152a3b"
   ]
  },
  "btech-4823F6F0184146C9B97B": {
@@ -26399,175 +23703,6 @@
    "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-mobile-galaxy-a57-512gb-12gb-ram-5g-awesome-grey/p/1698542000358?offer=offer_1005422475&sid=DEFAULT&sellerId=22475"
   ]
  },
- "noon-N72920716V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Asus"
-   ],
-   [
-    "Color",
-    "Jaeger Gray"
-   ],
-   [
-    "Display Type",
-    "IPS"
-   ],
-   [
-    "Keyboard Type",
-    "Gaming"
-   ],
-   [
-    "Hard Drive Type",
-    "SSD"
-   ],
-   [
-    "Resolution Type",
-    "FHD Plus"
-   ],
-   [
-    "Headphones Output",
-    "Yes"
-   ],
-   [
-    "Keyboard Language",
-    "English & Arabic"
-   ],
-   [
-    "Dimensions",
-    "35.4 x 25.1 x 2.21 ~ 2.67 cm"
-   ],
-   [
-    "Model Name",
-    "TUF Gaming F16"
-   ],
-   [
-    "Model Number",
-    "FX607VJR-TU855W"
-   ],
-   [
-    "Refresh Rate",
-    "144 Hertz"
-   ],
-   [
-    "Screen Size",
-    "16 Inch"
-   ],
-   [
-    "Number of USB Ports",
-    "3"
-   ],
-   [
-    "Number of HDMI Ports",
-    "1"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/asus-tuf-gaming-f16-fx607vjr-tu855w-gaming-laptop-intel-core-5-205h-512-gb-ssd-8-gb-nvidia-geforce-rtx-3050-windows-11-jaeger-gray?offering_id=9559eb97-8de6-4249-9798-4e035a16e748",
-   "https://2b.com.eg/en/asus-tuf-gaming-f16-fx607vjr-tu855w-laptop-intelr-coretm-5-205h-8gb-512gb-ssd-nvidiar-geforce-rtxtm-3050-6gb-16-fhd-144hz-win11-jaeger-gray.html",
-   "https://www.compumarts.com/products/asus-tuf-f16-fx607vjr-tu855w-core-5-205h-rtx-3050-8gb-512gb-144hz.js"
-  ]
- },
- "btech-63B208C2E4749D05FCAA": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Honor"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Display Resolution",
-    "2640x1200"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Audio Jack Type",
-    "Type-C"
-   ],
-   [
-    "Dimensions",
-    "Height: 161.9mm, Width: 76.1mm, Depth: 7.76mm"
-   ],
-   [
-    "Model Name",
-    "X9d"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 6 (802.11 ax) and 802.11 a/b/g/n/ac, 2.4GHz and 5GHz Wi-Fi Direct & Wi-Fi Hotspot, BT5.2, Type-C, USB 2, GPS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
-   ],
-   [
-    "Video Capture Format",
-    "3840*2160 pixels"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
-   ],
-   [
-    "Zoom Capability",
-    "10X Digital zoom"
-   ],
-   [
-    "Screen Size",
-    "6.79 Inch"
-   ],
-   [
-    "Front Camera",
-    "16 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "108 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "8300 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/29220253-5fac-4df7-9f56-8a0ec7965438?offering_id=3670af18-2a3c-4ad0-80a4-b955baecb4be",
-   "https://www.carrefouregypt.com/mafegy/en/smartphones/honor-mobile-x9d-256gb-12gb-ram-5g-midnight-black/p/1698542000265?offer=offer_1489416985&sid=DEFAULT&sellerId=16985"
-  ]
- },
  "noon-N70027754V": {
   "t": "2026-12-25T07:53+00:00",
   "source": null,
@@ -26661,85 +23796,6 @@
   "tried": [
    "https://btech.com/en/p/samsung-galaxy-a17-128gb-6gb-ram-4g-dual-sim-light-blue?offering_id=cb82a093-a4f0-491f-a61d-b45c539c7be3",
    "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-a17-5g-8gb-256gb-black/p/671251?offer=offer_1009018094&sid=DEFAULT&sellerId=18094"
-  ]
- },
- "noon-N70384391V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Asus"
-   ],
-   [
-    "Color",
-    "Jaeger Gray"
-   ],
-   [
-    "Display Type",
-    "IPS"
-   ],
-   [
-    "Keyboard Type",
-    "Gaming"
-   ],
-   [
-    "Hard Drive Type",
-    "SSD"
-   ],
-   [
-    "Resolution Type",
-    "WUXGA"
-   ],
-   [
-    "Headphones Output",
-    "Yes"
-   ],
-   [
-    "Keyboard Language",
-    "English & Arabic"
-   ],
-   [
-    "Display Resolution",
-    "1920x1200"
-   ],
-   [
-    "Dimensions",
-    "35.4 x 26.9 x 1.79 ~ 2.73 cm"
-   ],
-   [
-    "Model Name",
-    "TUF Gaming F16"
-   ],
-   [
-    "Model Number",
-    "FX608JMI-TU657W"
-   ],
-   [
-    "Refresh Rate",
-    "144 Hertz"
-   ],
-   [
-    "Battery Capacity",
-    "70 WHr"
-   ],
-   [
-    "Screen Size",
-    "16 Inch"
-   ],
-   [
-    "Number of USB Ports",
-    "4"
-   ],
-   [
-    "Number of HDMI Ports",
-    "1"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/b033a470-d68f-4429-b3d8-ee230db355e8?offering_id=39cf4bac-72f4-49c2-b3ed-e50d3582dc22",
-   "https://2b.com.eg/en/asus-tuf-gaming-f16-fx608jhr-rv057w-laptop-intelr-coretm-i7-14650hx-16gb-512gb-ssd-nvidiar-geforcer-rtx-5050-8gb-16-fhd-win11-gray.html",
-   "https://www.compumarts.com/products/asus-tuf-gaming-f16-fx608jmi-rtx-5060-egypt.js"
   ]
  },
  "btech-8F15BEB85036AA25AEFC": {
@@ -27224,114 +24280,6 @@
    "https://www.compumarts.com/products/lenovo-ideapad-slim3-15irh10-83k100qped-i5-13420h-16gb-512gb-blue-egypt.js"
   ]
  },
- "noon-N70247913V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Asus"
-   ],
-   [
-    "Color",
-    "Mecha Grey"
-   ],
-   [
-    "Display Type",
-    "IPS"
-   ],
-   [
-    "Hard Drive Type",
-    "SSD"
-   ],
-   [
-    "Resolution Type",
-    "FHD Plus WUXGA"
-   ],
-   [
-    "Keyboard Language",
-    "English & Arabic"
-   ],
-   [
-    "Display Resolution",
-    "1920x1200"
-   ],
-   [
-    "Dimensions",
-    "354 x 251 x 22.1 ~ 26.7 mm"
-   ],
-   [
-    "Model Name",
-    "TUF Gaming F16"
-   ],
-   [
-    "Model Number",
-    "FX607VU-RL165W"
-   ],
-   [
-    "Refresh Rate",
-    "144 Hertz"
-   ],
-   [
-    "Battery Capacity",
-    "56 WHr"
-   ],
-   [
-    "Screen Size",
-    "16 Inch"
-   ],
-   [
-    "Number of USB Ports",
-    "3"
-   ],
-   [
-    "Number of HDMI Ports",
-    "1"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/c2a748dd-cae8-4f2e-8506-1cf69153692f?offering_id=7bf0a4f7-4bb6-43b9-a88b-6d8fdf394f2f",
-   "https://www.compumarts.com/products/asus-tuf-gaming-f16-fx607vjb-core-5-210h-rtx-3050-egypt.js"
-  ]
- },
- "noon-N70097547V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sharp"
-   ],
-   [
-    "Filter Type",
-    "Anti-Dust Filter"
-   ],
-   [
-    "Cooling Type",
-    "Only Cooling"
-   ],
-   [
-    "Cooling Capacity",
-    "18000 BTU"
-   ],
-   [
-    "Dimensions",
-    "(DxHxW): 259x327x1122 mm"
-   ],
-   [
-    "Model Number",
-    "AH-A18ZSE"
-   ],
-   [
-    "Horsepower",
-    "2.25 horsepower"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/sharp-split-air-conditioner-2-25hp-cooling-white-ah-a18zse?offering_id=fd2edf91-c0f0-410d-a0dc-a064806522a5",
-   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/sharp-air-conditioner-2-25-hp-cool-super-fast-cooling-new-ah-a18zse-white/p/2316078000015?offer=offer_1001223160&sid=DEFAULT&sellerId=23160"
-  ]
- },
  "noon-N70211576V": {
   "t": "2026-12-25T00:38+00:00",
   "source": "btech",
@@ -27573,100 +24521,6 @@
    "https://2b.com.eg/en/apple-iphone-16-128gb-teal-official-warranty.html"
   ]
  },
- "noon-N72908374V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2772 x 1280"
-   ],
-   [
-    "Operating System Type",
-    "Xiaomi HyperOS 3"
-   ],
-   [
-    "Gift",
-    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
-   ],
-   [
-    "Dimensions",
-    "163.45 × 78.27 × 8.6mm"
-   ],
-   [
-    "Model Name",
-    "Redmi Note 17 Pro"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Video Capture Format",
-    "1080p Video Recording at 30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Screen Size",
-    "6.83 Inch"
-   ],
-   [
-    "Front Camera",
-    "16 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "8340 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=c12a6472-2877-4ea5-9bbd-b61761eea32f",
-   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-5g-12gb-ram-256gb-black.html"
-  ]
- },
  "noon-Z6716756B699B3BB7A4F6Z": {
   "t": "2026-12-25T00:38+00:00",
   "source": "btech",
@@ -27850,221 +24704,6 @@
    "https://btech.com/en/p/891d2c41-bbf6-4d54-85a1-fc9344d37528?offering_id=a6daaf3a-8ef2-43e5-9d77-b904fc2fef91"
   ]
  },
- "noon-N70060959V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Child Lock",
-    "Yes"
-   ],
-   [
-    "Dimensions",
-    "60 x 85 x 55 cm"
-   ],
-   [
-    "Model Number",
-    "WW90CGC0EDABAS"
-   ],
-   [
-    "RPM",
-    "1400"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-washing-machine-9kg-black-ww90cgc0edabas"
-  ]
- },
- "noon-N71493231V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2772 x 1280"
-   ],
-   [
-    "Operating System Type",
-    "Xiaomi HyperOS 3"
-   ],
-   [
-    "Gift",
-    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
-   ],
-   [
-    "Dimensions",
-    "163.45 × 78.27 × 8.6mm"
-   ],
-   [
-    "Model Name",
-    "Redmi Note 17 Pro"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Video Capture Format",
-    "1080p Video Recording at 30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Screen Size",
-    "6.83 Inch"
-   ],
-   [
-    "Front Camera",
-    "16 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "8340 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=35c507a8-92cd-4311-9e36-4b5b90ccf48c"
-  ]
- },
- "noon-N72908696V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2772 x 1280"
-   ],
-   [
-    "Operating System Type",
-    "Xiaomi HyperOS 3"
-   ],
-   [
-    "Gift",
-    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
-   ],
-   [
-    "Dimensions",
-    "163.45 × 78.27 × 8.6mm"
-   ],
-   [
-    "Model Name",
-    "Redmi Note 17 Pro"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Video Capture Format",
-    "1080p Video Recording at 30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
-   ],
-   [
-    "Screen Size",
-    "6.83 Inch"
-   ],
-   [
-    "Front Camera",
-    "16 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "8340 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=6dabe744-f8dc-4326-86cf-96d456428e61"
-  ]
- },
  "noon-N70262010V": {
   "t": "2026-12-25T00:38+00:00",
   "source": "btech",
@@ -28175,52 +24814,6 @@
   "tried": [
    "https://btech.com/en/p/sharp-split-air-conditioner-1-5-hp-cooling-white-ahap12zhe?offering_id=15bcb960-13dd-4449-869e-9af4d6351363",
    "https://www.carrefouregypt.com/mafegy/en/air-conditioners/sharp-split-air-conditioner-1-5-hp-cool-digital-plasmacluster-white-ah-ap12zhe/p/2291359000036?offer=offer_1003622913&sid=DEFAULT&sellerId=22913"
-  ]
- },
- "noon-ZB4591DD1DE661E43EC8EZ": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Carrier"
-   ],
-   [
-    "Filter Type",
-    "Plasma"
-   ],
-   [
-    "Cooling Type",
-    "Only Cooling"
-   ],
-   [
-    "Turbo Function",
-    "Yes"
-   ],
-   [
-    "Cooling Capacity",
-    "12000 BTU"
-   ],
-   [
-    "Dimensions",
-    "Indoor Unit: 805 x 285 x 194 mm - Outdoor Unit: 720 x 495 x 270 mm"
-   ],
-   [
-    "Model Number",
-    "KHEFT12N"
-   ],
-   [
-    "Model Name",
-    "X Cool"
-   ],
-   [
-    "Horsepower",
-    "1.5 horsepower"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/a0abee78-c9c3-4e6b-981c-0a5c9c0eb49a?offering_id=d7e9d4eb-2ccd-4198-9578-b5c4522f8929",
-   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-x-cool-split-air-conditioner-1-5-hp-cooling-only-white-53kheft12n8-708f/p/2283159000048?offer=offer_1005322907&sid=DEFAULT&sellerId=22907"
   ]
  },
  "noon-N70159237V": {
@@ -28466,43 +25059,6 @@
    "https://btech.com/en/p/apple-new-2026-macbook-air-international-version-mdh74-laptop-apple-m5-air-chip-with-8-core-cpu-and-10-core-cpu-13-inch-512-gb-ssd-16-gb-apple-10-core-gpu-macos-silver?offering_id=4c85ece0-5527-4e7e-b305-26a9db1dfcf2"
   ]
  },
- "noon-ZE8B3D2505AEB24436AB9Z": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://btech.com/en/p/fresh-top-load-washing-machine-10kg-fwt1000na?offering_id=ddae820c-341e-46da-8f34-d11b1531fed0"
-  ]
- },
- "noon-N53227998A": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Sharp"
-   ],
-   [
-    "Cooling Type",
-    "Only Cooling"
-   ],
-   [
-    "Cooling Capacity",
-    "12000 BTU"
-   ],
-   [
-    "Model Number",
-    "AH-A12YSE"
-   ],
-   [
-    "Horsepower",
-    "1.5 horsepower"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/sharp-split-ac-1-5hp-ah-a12yse?offering_id=d76f0a0e-6612-473e-96da-e4dafb20c8ca"
-  ]
- },
  "noon-N70159393V": {
   "t": "2026-12-25T00:38+00:00",
   "source": null,
@@ -28554,14 +25110,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/2757b166-050e-484a-af82-ec305a36c1c6?offering_id=6c2c8720-5918-49e3-b7b3-8f05b3278eed"
-  ]
- },
- "noon-N72965247V": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": null,
-  "specs": [],
-  "tried": [
-   "https://www.carrefouregypt.com/mafegy/en/air-fryer/tefal-af-ey2418e2-easy-fry-max-5l/p/664945?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
   ]
  },
  "btech-A2194A694E4A1371ED39": {
@@ -28660,27 +25208,6 @@
   "specs": [],
   "tried": [
    "https://btech.com/en/p/dell-pre-owned-flat-monitor-19-5-inch-grade-a-black?offering_id=f4bdb858-ef32-40b7-9c4a-b8cb28f6184e"
-  ]
- },
- "btech-343DF293277FD070E14F": {
-  "t": "2026-12-25T00:38+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Philips"
-   ],
-   [
-    "Capacity",
-    "6.2 Liter"
-   ],
-   [
-    "Model Number",
-    "NA23000"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/philips-digital-air-fryer-6-2liters-1700watt-black-na23000?offering_id=549c6fe4-1fc0-441f-a1a8-cec83bf77cfb"
   ]
  },
  "btech-B14AD15CD8AA15119FEA": {
@@ -28818,133 +25345,6 @@
    "https://2b.com.eg/en/samsung-galaxy-s25-ultra-12gb-ram-1tb-titanium-silver-blue.html"
   ]
  },
- "btech-1TSATVSM55LS03H0L007": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Display Type",
-    "OLED"
-   ],
-   [
-    "Resolution Type",
-    "4K UHD"
-   ],
-   [
-    "Display Resolution",
-    "2160x3840"
-   ],
-   [
-    "Remote Control Included",
-    "Yes"
-   ],
-   [
-    "Series",
-    "LS03H"
-   ],
-   [
-    "Connection Type",
-    "Wired - Wireless"
-   ],
-   [
-    "Number of HDMI Ports",
-    "4"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/4e24bf14-5dcd-4e8f-b367-8220db693c58?offering_id=3f5617d7-420f-4b56-b451-2f3d0960d322",
-   "https://www.carrefouregypt.com/mafegy/en/lifestyle-tv/samsung-the-frame-tv-55ls03h-uhd/p/686340?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
-  ]
- },
- "dream2000-47061098037387": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "4G LTE"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Super AMOLED"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Memory Card Slot",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "2340x1080"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Dimensions",
-    "164.4 x 77.9 x 7.5 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy A17"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, Bluetooth 5.3, A2DP, LE, Positioning GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 2"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Samsung Exynos"
-   ],
-   [
-    "Video Capture Format",
-    "1080p @ 30fps, gyro-EIS"
-   ],
-   [
-    "Processor Manufacturer",
-    "Samsung Exynos 1330 (5 nm), Octa Core"
-   ],
-   [
-    "Screen Size",
-    "6.7 Inch"
-   ],
-   [
-    "Front Camera",
-    "13 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-a17-256gb-8gb-ram-4g-dual-sim-black"
-  ]
- },
  "btech-546D0CC5091185140127": {
   "t": "2026-12-25T07:53+00:00",
   "source": "btech",
@@ -29019,107 +25419,6 @@
   "tried": [
    "https://btech.com/en/p/80a178dc-abe9-46ee-96dd-70ac65a69177?offering_id=ce779266-e9a5-4bab-b4b2-c62a1b12f0f6",
    "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-x-cool-split-air-conditioner-2-25-hp-cooling-only-inverter-white-53kheft18dn8-708f/p/2283159100434?offer=offer_1013322907&sid=DEFAULT&sellerId=22907"
-  ]
- },
- "btech-16F353421449603A3316": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Oppo"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM and Nano-USIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Charging Type",
-    "Wired"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Audio Jack Type",
-    "Type-C"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Display Resolution",
-    "1256x2760"
-   ],
-   [
-    "Operating System Type",
-    "ColorOS 16"
-   ],
-   [
-    "Dimensions",
-    "Height: about 158.00mm, Width: about 74.83mm"
-   ],
-   [
-    "Model Name",
-    "Reno 15"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 6 (802.11ax) 802.11a/b/g/n, Wi-Fi Display, WLAN Tethering, Bluetooth 5.4, Low Energy, USB Type-C, Earphone Jack: Type-C, GPS, GLONASS, Beidou, Galileo, QZSS"
-   ],
-   [
-    "Model Number",
-    "CPH2825"
-   ],
-   [
-    "Zoom Capability",
-    "up to 3.5× optical zoom and 18× digital zoom"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm Snapdragon 7 Gen 4 Mobile Platform, Octa Core"
-   ],
-   [
-    "Video Capture Format",
-    "4K video: 60fps, 30fps"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon 7 Gen 4 Mobile Platform, Octa Core"
-   ],
-   [
-    "Screen Size",
-    "6.59 Inch"
-   ],
-   [
-    "Front Camera",
-    "50 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "50 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "6500 mAh"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/64af2405-be40-498f-927f-3e4967bae307?offering_id=dc0ccd50-4a1c-43df-aedb-f85109e18dde"
   ]
  },
  "btech-1BRMOMSMREC85PPUL017": {
@@ -29550,52 +25849,6 @@
    "https://www.carrefouregypt.com/mafegy/en/smartphones/iphone-17-pro-max-512gb-silver/p/688907?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
   ]
  },
- "noon-Z1724566273C7A79E1728Z": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Carrier"
-   ],
-   [
-    "Filter Type",
-    "Anti-Dust Filter"
-   ],
-   [
-    "Cooling Type",
-    "Only Cooling"
-   ],
-   [
-    "Inverter Motor",
-    "Yes"
-   ],
-   [
-    "Cooling Capacity",
-    "12000 BTU"
-   ],
-   [
-    "Dimensions",
-    "(DxHxW): 214x270x815 mm"
-   ],
-   [
-    "Model Name",
-    "X Cool"
-   ],
-   [
-    "Model Number",
-    "KHEFT12DN"
-   ],
-   [
-    "Horsepower",
-    "1.5 horsepower"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/1be58ebe-7e37-44c2-8e7c-3ec3077138c2?offering_id=58fc843b-03a8-4ec6-8911-3fca7720177a",
-   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-x-cool-split-air-conditioner-1-5-hp-cooling-only-inverter-white-53kheft12dn8-708f/p/2283159100427?offer=offer_1010422907&sid=DEFAULT&sellerId=22907"
-  ]
- },
  "btech-D72033F77D892FA4C6E5": {
   "t": "2026-12-25T07:53+00:00",
   "source": "btech",
@@ -29640,107 +25893,6 @@
   "tried": [
    "https://btech.com/en/p/7d9c2398-e9a3-467f-b76c-264d62316b8c?offering_id=c3f38306-e1f1-4362-ad04-938fb17bbb48",
    "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-a-c-53kheft18n8-708f2-25h-c/p/677669?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
-  ]
- },
- "dream2000-47060741324939": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Samsung"
-   ],
-   [
-    "Network",
-    "5G"
-   ],
-   [
-    "Sim Type",
-    "Nano-SIM"
-   ],
-   [
-    "Port Type",
-    "Type C"
-   ],
-   [
-    "Display Type",
-    "Dynamic LTPO AMOLED 2X"
-   ],
-   [
-    "Charging Type",
-    "Wired / Wireless"
-   ],
-   [
-    "Number of Sim",
-    "Dual-SIM"
-   ],
-   [
-    "Audio Jack Type",
-    "Type-C"
-   ],
-   [
-    "Water Resistant",
-    "Yes"
-   ],
-   [
-    "Memory Card Slot",
-    "No"
-   ],
-   [
-    "Display Resolution",
-    "3120x1440"
-   ],
-   [
-    "Operating System Type",
-    "Android 15"
-   ],
-   [
-    "Dimensions",
-    "162.8 x 77.6 x 8.2 mm"
-   ],
-   [
-    "Model Name",
-    "Galaxy S25 Ultra"
-   ],
-   [
-    "Connectivity",
-    "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, Wi-Fi Direct, dBluetooth 5.4, A2DP, LEPositioning GPS, GLONASS, BDS, GALILEO, QZSSUSB Type-C 3.2, DisplayPort 1.2, OTG"
-   ],
-   [
-    "Zoom Capability",
-    "3x optical zoom, 5x optical zoom"
-   ],
-   [
-    "Chipset Manufacturer",
-    "Qualcomm SM8750-AB Snapdragon 8 Elite (3 nm), Octa Core"
-   ],
-   [
-    "Processor Manufacturer",
-    "Qualcomm Snapdragon"
-   ],
-   [
-    "Screen Size",
-    "6.9 Inch"
-   ],
-   [
-    "Front Camera",
-    "12 megapixels"
-   ],
-   [
-    "Primary Camera",
-    "200 megapixels"
-   ],
-   [
-    "Battery Capacity",
-    "5000 mAh"
-   ],
-   [
-    "Water Resistance Level",
-    "1.5 Meter"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/samsung-galaxy-s25-ultra-512gb-12gb-5g-dual-sim-titanium-grey-warranty-1"
   ]
  },
  "noon-N52080752A": {
@@ -29803,40 +25955,6 @@
   ],
   "tried": [
    "https://btech.com/en/p/tefal-easy-fry-max-air-fryer-5-liters-1600w-black?offering_id=12ad55f7-6403-4119-965b-bf93c5e34cbb"
-  ]
- },
- "noon-N70147369V": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Tefal"
-   ],
-   [
-    "Dimensions",
-    "37.5*27.5*32.5 cm"
-   ],
-   [
-    "Model Number",
-    "EY2458EG with Moulinex Genuine Countertop Blender, 400 Watt, 1.5 Liters - LM2421EG"
-   ],
-   [
-    "Model Name",
-    "Easy Fry Max"
-   ],
-   [
-    "Wattage",
-    "1500 Watt"
-   ],
-   [
-    "Capacity",
-    "5 Liter"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/dcc51b78-2dee-41b7-99cb-071aac1c8703?offering_id=b6888a25-df94-4d21-87a6-be019dab85cd",
-   "https://www.carrefouregypt.com/mafegy/en/air-fryer/tefal-air-fryer-ey2458eg-5l/p/677942?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
   ]
  },
  "btech-B8798B27657592CD6345": {
@@ -30058,101 +26176,6 @@
    "https://www.carrefouregypt.com/mafegy/en/tablets/apple-ipad-2025-11th-generation-a16-11-inch-wi-fi-256gb-pink-international-version/p/2251857001373?offer=offer_1025322512&sid=DEFAULT&sellerId=22512"
   ]
  },
- "noon-N70111079V": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Tefal"
-   ],
-   [
-    "Capacity",
-    "6.5 Liter"
-   ],
-   [
-    "Model Name",
-    "Easy Fry & Grill XXL"
-   ],
-   [
-    "Model Number",
-    "EY8018EG"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/tefal-easy-fry-grill-xxl-digital-air-fryer-6-5-liters-1800watt-black-ey8018eg?offering_id=9b078fd9-cec7-42f9-89a0-637a133729b4"
-  ]
- },
- "noon-N70173436V": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Model Name",
-    "Band 10"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth"
-   ],
-   [
-    "Model Number",
-    "BHR07PYGL"
-   ],
-   [
-    "Material",
-    "Aluminium Alloy"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/fc9a0462-b4af-4091-8cf8-5764b1753e49?offering_id=fccc4ba2-c85f-4626-968a-ca849eac942d"
-  ]
- },
- "noon-N70043162V": {
-  "t": "2026-12-25T07:53+00:00",
-  "source": "btech",
-  "specs": [
-   [
-    "Brand",
-    "Xiaomi"
-   ],
-   [
-    "Display Type",
-    "AMOLED"
-   ],
-   [
-    "Dimensions",
-    "46 x 33.35 x 9.99 mm"
-   ],
-   [
-    "Model Name",
-    "Band 8 Pro"
-   ],
-   [
-    "Connectivity",
-    "Bluetooth 5.3"
-   ],
-   [
-    "Battery Capacity",
-    "289 mAh"
-   ],
-   [
-    "Water Resistance Level",
-    "50 Meter"
-   ]
-  ],
-  "tried": [
-   "https://btech.com/en/p/841ecdba-d43d-4471-b27b-0cc1d6bb2c65?offering_id=f041c971-fc47-4716-9e7e-2cc8fffcf89b"
-  ]
- },
  "btech-D9490563CDC16A18366C": {
   "t": "2026-12-25T07:53+00:00",
   "source": "btech",
@@ -30352,6 +26375,4772 @@
   "specs": [],
   "tried": [
    "https://www.carrefouregypt.com/mafegy/en/smart-watches-wearables/samsung-galaxy-watch-ultra-lte-international-version-titanium-silver/p/2251857000576?offer=offer_1026522512&sid=DEFAULT&sellerId=22512"
+  ]
+ },
+ "amazon-B09NLJCVGB": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "Model Name",
+    "DualSense"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.1, USB-C, Audio jack"
+   ],
+   [
+    "Compatibility",
+    "PlayStation 5"
+   ],
+   [
+    "Connection Type",
+    "Wireless"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/8aaca763-8ba8-4cdc-8935-a805d473c58c?offering_id=34e44558-5904-4416-a667-c7d713c33b54",
+   "https://www.carrefouregypt.com/mafegy/en/gaming-leasure/sony-dualsense-wireless-ps5-controller-official-version-purple/p/1836147000747?offer=offer_1075118361&sid=DEFAULT&sellerId=18361"
+  ]
+ },
+ "amazon-B0CQKLS4RP": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "Model Name",
+    "DualSense"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.1, USB-C, Audio jack"
+   ],
+   [
+    "Compatibility",
+    "PlayStation 5"
+   ],
+   [
+    "Connection Type",
+    "Wireless"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/sony-dualsense-wireless-controller-ps5-wh?offering_id=a4623762-4e1e-4369-bf75-7fc14b858b83",
+   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/sony-dualsense-wireless-controller-for-playstation-5-white/p/1836147000713?offer=offer_1013118361&sid=DEFAULT&sellerId=18361"
+  ]
+ },
+ "2b-sony-playstation-5-slim-digital-edition-825gb-1-year-warranty.html": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "Model Name",
+    "Slim Digital Edition"
+   ],
+   [
+    "Number of Controllers",
+    "1"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/ae4544fb-98e6-4a48-9936-81d93d9297d8?offering_id=8dc21134-1253-4bb8-a082-269d9f34e115",
+   "https://2b.com.eg/en/sony-playstation-5-slim-digital-edition-825gb-1-year-warranty.html"
+  ]
+ },
+ "dream2000-51222861283467": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "Model Name",
+    "DualSense"
+   ],
+   [
+    "Model Number",
+    "CFIZCT1WZ9XALPINEGREEN"
+   ],
+   [
+    "Compatibility",
+    "PlayStation 5"
+   ],
+   [
+    "Connection Type",
+    "Wireless"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/sony-dualsense-wireless-wireless-controller-alpine-green-cfizct1wz9xalpinegreen?offering_id=15c95031-5433-4870-954b-3c85c948a17b"
+  ]
+ },
+ "btech-1BSAOMSMGS26FE8GL038": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Display Resolution",
+    "2340x1080"
+   ],
+   [
+    "Operating System Type",
+    "Android 17"
+   ],
+   [
+    "Dimensions",
+    "161.6 × 76.9 × 7.4 mm"
+   ],
+   [
+    "Model Name",
+    "Galaxy S26 FE"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 802.11 - Wi-Fi Direct - Bluetooth 5.4 - USB Type-C 2 - GPS, GLONASS, Beidou, Galileo, QZSS"
+   ],
+   [
+    "Model Number",
+    "SM-S741BLGVMEA"
+   ],
+   [
+    "Zoom Capability",
+    "3x optical zoom, 2x high-quality zoom, up to 30x digital zoom"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Exynos 2500"
+   ],
+   [
+    "Video Capture Format",
+    "Video: 8K@30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Exynos 2500"
+   ],
+   [
+    "Screen Size",
+    "6.7 Inch"
+   ],
+   [
+    "Front Camera",
+    "12 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "4900 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-galaxy-s26-fe-256-gb-8-gb-5g-dual-sim-blueberry?offering_id=8a07e131-5b16-461b-b9fd-5256944c7778",
+   "https://2b.com.eg/en/samsung-galaxy-s26-fe-8gb-ram-256gb-blueberry.html",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-s26-fe-5g-8gb-256g-graphite/p/689671?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
+  ]
+ },
+ "amazon-B0FY6Y9WZT": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/sony-dualsense-wireless-controller-for-playstation-5-midnight-black/p/1836147000723?offer=offer_1013418361&sid=DEFAULT&sellerId=18361"
+  ]
+ },
+ "btech-C7C73F1DEF9963F30400": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Network",
+    "4G"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "Super AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Screen Size",
+    "6.7 Inch"
+   ],
+   [
+    "Front Camera",
+    "12 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "5000 mAh"
+   ],
+   [
+    "Dimensions",
+    "162.9 x 78.2 x 7.4 mm"
+   ],
+   [
+    "Model Name",
+    "Galaxy A36"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi DirectBluetooth 5.4, A2DP, LEPositioning GPS, GALILEO, GLONASS, BDS, QZSSUSB Type-C 2, OTG"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon"
+   ],
+   [
+    "Video Capture Format",
+    "4K @ 30fps, 1080p@30/60fps, gyro-EIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-galaxy-a36-256gb-8gb-ram-4g-dual-sim-awesome-white?offering_id=18416f0d-04f2-436c-9270-74ee98dc948c"
+  ]
+ },
+ "btech-5BD043F8294E0A6EB1E1": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Display Type",
+    "Super AMOLED"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2340x1080"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Dimensions",
+    "162.9 x 78.2 x 7.4 mm"
+   ],
+   [
+    "Model Name",
+    "Galaxy A36"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi, Bluetooth 5.4, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 2, OTG, Fingerprint"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30fps, 1080p@30/60fps, gyro-EIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon"
+   ],
+   [
+    "Battery Capacity",
+    "5000 mAh"
+   ],
+   [
+    "Screen Size",
+    "6.7 Inch"
+   ],
+   [
+    "Front Camera",
+    "12 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/12b6233a-dc49-4455-974b-da9c37588beb?offering_id=4a549562-0b7d-4a48-8403-18d1ac4a0ea9"
+  ]
+ },
+ "btech-1BXIOMSMNO17P2OSL003": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Xiaomi"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2772 x 1280"
+   ],
+   [
+    "Operating System Type",
+    "Xiaomi HyperOS 3"
+   ],
+   [
+    "Gift",
+    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
+   ],
+   [
+    "Dimensions",
+    "163.45 × 78.27 × 8.6mm"
+   ],
+   [
+    "Model Name",
+    "Redmi Note 17 Pro"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Video Capture Format",
+    "1080p Video Recording at 30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Screen Size",
+    "6.83 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8340 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=6dabe744-f8dc-4326-86cf-96d456428e61",
+   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-5g-12gb-ram-256gb-satin-orange.html"
+  ]
+ },
+ "btech-1BJLHEAD53000000L001": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Jbl"
+   ],
+   [
+    "Model Name",
+    "Tune 530BT"
+   ],
+   [
+    "Connectivity",
+    "Wireless via Bluetooth 6"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/314ee851-b35c-4384-a840-4a5a1b0d50c4?offering_id=91c436dc-3dd0-47bb-8958-0672771c5f25",
+   "https://2b.com.eg/en/jbl-tune-530bt-wireless-on-ear-headphone-white.html",
+   "https://www.carrefouregypt.com/mafegy/en/pc-speakers/jbl-t530bt-wls-on-ear-hp-white/p/691090?offer=offer_1030822512&sid=DEFAULT&sellerId=22512"
+  ]
+ },
+ "btech-9F4AD4FC57A22EF211F4": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Jbl"
+   ],
+   [
+    "Model Name",
+    "Tune 530BT"
+   ],
+   [
+    "Connectivity",
+    "Wireless via Bluetooth 6"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/acf492fe-5a5c-4e24-832f-950c55fa58bf?offering_id=6c4dbae3-cb9e-4aa5-85a2-6151510537ea",
+   "https://2b.com.eg/en/jbl-tune-530bt-wireless-on-ear-headphone-black.html",
+   "https://www.carrefouregypt.com/mafegy/en/pc-speakers/jbl-t530bt-wls-on-ear-hp-blk/p/691087?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
+  ]
+ },
+ "btech-388A8590557BBAB7C944": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Anker"
+   ],
+   [
+    "Port Type",
+    "Multi Ports"
+   ],
+   [
+    "Wattage",
+    "87 Watt"
+   ],
+   [
+    "Model Number",
+    "A1383H11"
+   ],
+   [
+    "Model Name",
+    "Powercore 20k"
+   ],
+   [
+    "Dimensions",
+    "6.2x2.9x1 Inches"
+   ],
+   [
+    "Connection Type",
+    "Wired"
+   ],
+   [
+    "Number of Charging Ports",
+    "2"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/anker-powercore-20k-powerbank-20000mah-2ports-usb-c-cable-black-a1383h11?offering_id=8531e22b-0cde-4877-8eb8-9523a8c7b773",
+   "https://2b.com.eg/en/anker-power-bank-20000mah-87w-builtin-usbc-cable-a1383h11-black.html"
+  ]
+ },
+ "btech-1BSAASMOGA05GF00L000": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "EP-T2510NBEGWW"
+   ],
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Charger Type",
+    "Home Charger"
+   ],
+   [
+    "Color",
+    "Black"
+   ],
+   [
+    "warranty",
+    "1 Year"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-wall-charger-black-ep-ta800?offering_id=bb21c41f-790d-4d7a-85e3-26cea734667b",
+   "https://2b.com.eg/en/samsung-25w-pd-charger-2pin-usb-c-cable-1m-black.html",
+   "https://www.carrefouregypt.com/mafegy/en/chargers-cables-convertors/samsung-wall-charger-type-c-25-watt-black/p/1698542000060?offer=offer_1260416985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-642FDB9CA4A6D120EA74": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Logitech"
+   ],
+   [
+    "Model Name",
+    "HERO"
+   ],
+   [
+    "Connectivity",
+    "Wired (USB Connector)"
+   ],
+   [
+    "Model Number",
+    "G502"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/6d3a9c41-cc88-49f6-84d7-10a3ad67ed52?offering_id=4b20f610-f836-4f80-a57c-0c13dd1b6304",
+   "https://2b.com.eg/en/logitech-g502-hero-high-performance-gaming-mouse-usb-ewr2-910-005471-black.html",
+   "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g502-hero-high-performance-wired-gaming-mouse-hero-25k-sensor-25-600-dpi-rgb-adjustable-weights-11-programmable-buttons-on-board-memory-pc-and-mac/p/2275058001245?offer=offer_1064922750&sid=DEFAULT&sellerId=22750"
+  ]
+ },
+ "btech-1TSATVSM55U8000HL007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Display Type",
+    "LED"
+   ],
+   [
+    "Resolution Type",
+    "4K"
+   ],
+   [
+    "Built-In Receiver",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2160x3840"
+   ],
+   [
+    "Remote Control Included",
+    "Yes"
+   ],
+   [
+    "Series",
+    "U8000H"
+   ],
+   [
+    "Connection Type",
+    "Wired, Wireless"
+   ],
+   [
+    "Number of HDMI Ports",
+    "3"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/0c6fc0e2-b370-4a64-adaa-dbab4d758d2a?offering_id=3fef1b72-3f56-462c-a02c-fe598f28e1a4",
+   "https://2b.com.eg/en/samsung-tv-55-inch-4k-uhd-smart-led-tv-built-in-receiver-ua55u8000h.html",
+   "https://www.carrefouregypt.com/mafegy/en/uhd-tv/samsung-ledtvua55u8000huxeg/p/676577?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
+  ]
+ },
+ "btech-1BASLPMDFA608UHIL020": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Asus"
+   ],
+   [
+    "Color",
+    "Jaeger Gray"
+   ],
+   [
+    "Display Type",
+    "IPS"
+   ],
+   [
+    "Keyboard Type",
+    "Gaming"
+   ],
+   [
+    "Hard Drive Type",
+    "SSD"
+   ],
+   [
+    "Resolution Type",
+    "WUXGA"
+   ],
+   [
+    "Headphones Output",
+    "Yes"
+   ],
+   [
+    "Keyboard Language",
+    "English & Arabic"
+   ],
+   [
+    "Display Resolution",
+    "1920x1200"
+   ],
+   [
+    "Dimensions",
+    "35.4 × 26.9 × 1.79 ~ 2.57 cm"
+   ],
+   [
+    "Model Name",
+    "TUF Gaming A16"
+   ],
+   [
+    "Model Number",
+    "FA608UHI-TU657W"
+   ],
+   [
+    "Refresh Rate",
+    "144 Hertz"
+   ],
+   [
+    "Battery Capacity",
+    "70 WHr"
+   ],
+   [
+    "Screen Size",
+    "16 Inch"
+   ],
+   [
+    "Number of USB Ports",
+    "4"
+   ],
+   [
+    "Number of HDMI Ports",
+    "1"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/a7d63954-4d36-4600-b668-f4d7b0b25098?offering_id=d06cf31d-cb73-4f59-97da-12d9af580e2d",
+   "https://2b.com.eg/en/asus-tuf-gaming-f16-fx608jhr-rv057w-laptop-intelr-coretm-i7-14650hx-16gb-512gb-ssd-nvidiar-geforcer-rtx-5050-8gb-16-fhd-win11-gray.html",
+   "https://www.compumarts.com/products/asus-tuf-gaming-a16-fa608uhi-tu657w-laptop-egypt.js"
+  ]
+ },
+ "2b-asus-tuf-gaming-f16-fx607vjb-rl805w-laptop-intelr-coretm-5-210h-8gb-512gb-ssd-nv": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Asus"
+   ],
+   [
+    "Color",
+    "Mecha Grey"
+   ],
+   [
+    "Display Type",
+    "IPS"
+   ],
+   [
+    "Keyboard Type",
+    "Gaming"
+   ],
+   [
+    "Hard Drive Type",
+    "SSD"
+   ],
+   [
+    "Resolution Type",
+    "WUXGA"
+   ],
+   [
+    "Headphones Output",
+    "Yes"
+   ],
+   [
+    "Keyboard Language",
+    "English & Arabic"
+   ],
+   [
+    "Display Resolution",
+    "1920x1200"
+   ],
+   [
+    "Dimensions",
+    "35.4 × 25.1 × 2.21–2.67cm"
+   ],
+   [
+    "Model Name",
+    "TUF Gaming F16"
+   ],
+   [
+    "Model Number",
+    "FX607VJB-RL805W"
+   ],
+   [
+    "Refresh Rate",
+    "144 Hertz"
+   ],
+   [
+    "Battery Capacity",
+    "56 mAh"
+   ],
+   [
+    "Screen Size",
+    "16 Inch"
+   ],
+   [
+    "Number of USB Ports",
+    "3"
+   ],
+   [
+    "Number of HDMI Ports",
+    "1"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/62bcdd77-08ed-4f23-a76c-6f7cb8f23049?offering_id=c11add60-c16a-4533-998a-69011c1dc0d3",
+   "https://2b.com.eg/en/asus-tuf-gaming-f16-fx607vjb-rl805w-laptop-intelr-coretm-5-210h-8gb-512gb-ssd-nvidiar-geforce-rtxtm-3050-6gb-16-fhd-ips-144hz-win11-mecha-gray.html",
+   "https://www.compumarts.com/products/asus-tuf-gaming-f16-fx607vjb-core-5-210h-rtx-3050-egypt.js"
+  ]
+ },
+ "btech-400AA8163D66B8D633F4": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Oppo"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2640x1216"
+   ],
+   [
+    "Operating System Type",
+    "ColorOS 16"
+   ],
+   [
+    "Dimensions",
+    "151.2 x 72.4 x 8.2 mm"
+   ],
+   [
+    "Model Name",
+    "Reno 16"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi -Bluetooth 5.4 -GPS -Infrared Port -USB Type-C 2, OTG"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS, HDR, OIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm SM7750-AB Snapdragon 7 Gen 4 (4 nm) Octa-core"
+   ],
+   [
+    "Screen Size",
+    "6.32 Inch"
+   ],
+   [
+    "Front Camera",
+    "50 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "6700 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/b6b350d7-1aa7-444b-8ff8-d289b6e810b8?offering_id=e20c4af9-0246-4f48-b478-630a14f904f1",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/oppo-mobile-reno-16-256gb-12gb-ram-5g-pop-white/p/1698542000221?offer=offer_1506316985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "carrefour-1698542000226": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Oppo"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2372x1080"
+   ],
+   [
+    "Operating System Type",
+    "ColorOS 16"
+   ],
+   [
+    "Version",
+    "International Version"
+   ],
+   [
+    "Dimensions",
+    "158.2 x 74.5 x 8.4 mm"
+   ],
+   [
+    "Model Name",
+    "Reno 16F"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi -Bluetooth 5.4 -GPS -Infrared Port -USB Type-C 2, OTG"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Mediatek"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Mediatek Dimensity 7300 Energy (4 nm) Octa-core"
+   ],
+   [
+    "Screen Size",
+    "6.57 Inch"
+   ],
+   [
+    "Front Camera",
+    "50 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "7000 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/a9221219-8fed-4662-a57d-6b854052a4ee?offering_id=00348a75-121d-490e-88ab-d5efdadc097f",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/oppo-mobile-reno-16f-256gb-8gb-ram-5g-pop-white/p/1698542000226?offer=offer_1488216985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-675D1342324D82079C77": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Honor"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Display Resolution",
+    "2640x1200"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Dimensions",
+    "Height: 161.9mm, Width: 76.1mm, Depth: 7.76mm"
+   ],
+   [
+    "Model Name",
+    "X9d"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6 (802.11 ax) and 802.11 a/b/g/n/ac, 2.4GHz and 5GHz Wi-Fi Direct & Wi-Fi Hotspot, BT5.2, Type-C, USB 2, GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Video Capture Format",
+    "3840*2160 pixels"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Zoom Capability",
+    "10X Digital zoom"
+   ],
+   [
+    "Screen Size",
+    "6.79 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "108 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8300 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/29220253-5fac-4df7-9f56-8a0ec7965438?offering_id=50724590-2f3a-4a73-8b87-394d9e18a829",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/honor-x9d-12-256-g-5g-midnight-blac/p/692046?offer=offer_1007518094&sid=DEFAULT&sellerId=18094"
+  ]
+ },
+ "btech-1BINMOBINOTE60MBL007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Infinix"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "1208 × 2644"
+   ],
+   [
+    "Operating System Type",
+    "XOS 16"
+   ],
+   [
+    "Dimensions",
+    "162.37 x 77.17 x 7.45mm"
+   ],
+   [
+    "Model Name",
+    "Note 60"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi -Bluetooth 5.4 -USB Type-C, OTG -GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "MediaTek"
+   ],
+   [
+    "Video Capture Format",
+    "Video 4K 30FPS/1080P 60FPS/1080P 30FPS/720P 30FPS Slow Motion: 1080P 120FPS"
+   ],
+   [
+    "Processor Manufacturer",
+    "MediaTek Dimensity 7400 Ultimate-Octa-core"
+   ],
+   [
+    "Screen Size",
+    "6.78 Inch"
+   ],
+   [
+    "Front Camera",
+    "13 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "6150 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/d458c7db-2819-4011-9460-844341efbadf?offering_id=dde6d9cd-0778-4799-ac72-43fd5ef99f7b",
+   "https://2b.com.eg/en/infinix-note-60-8gb-ram-256gb-midnight-black.html",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-mobile-note-60-x6879-256gb-8gb-ram-5g-midnight-black/p/1698542000308?offer=offer_1514916985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-1BFNOMSMINNOTEDGL006": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Infinix"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "1208 × 2644"
+   ],
+   [
+    "Operating System Type",
+    "XOS 16"
+   ],
+   [
+    "Dimensions",
+    "163.1 x 77.4 x 7.2 mm"
+   ],
+   [
+    "Model Name",
+    "Note Edge"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.4, OTG, USB-C, GPS, FM Radio"
+   ],
+   [
+    "Chipset Manufacturer",
+    "MediaTek Dimensity 7100"
+   ],
+   [
+    "Video Capture Format",
+    "2K 30FPS/ 1080P 30FPS/ 1080P 60FPS/ 720P 30FPS"
+   ],
+   [
+    "Processor Manufacturer",
+    "MediaTek"
+   ],
+   [
+    "Screen Size",
+    "6.78 Inch"
+   ],
+   [
+    "Front Camera",
+    "13 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "6500 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/164c65ea-e516-4da6-8dfe-31bae11464ed?offering_id=abab9f5a-0f69-4314-9a54-0127c0f399a5",
+   "https://2b.com.eg/en/infinix-note-edge-8gb-ram-256gb-titanium.html",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-mobile-note-edge-x6887-256gb-8gb-ram-5g-lunar-titanium/p/1698542000270?offer=offer_1510916985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-1BFNOMSMINNOTEDGL007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Infinix"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "1208 × 2644"
+   ],
+   [
+    "Operating System Type",
+    "XOS 16"
+   ],
+   [
+    "Dimensions",
+    "163.1 x 77.4 x 7.2 mm"
+   ],
+   [
+    "Model Name",
+    "Note Edge"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.4, OTG, USB-C, GPS, FM Radio"
+   ],
+   [
+    "Chipset Manufacturer",
+    "MediaTek Dimensity 7100"
+   ],
+   [
+    "Video Capture Format",
+    "2K 30FPS/ 1080P 30FPS/ 1080P 60FPS/ 720P 30FPS"
+   ],
+   [
+    "Processor Manufacturer",
+    "MediaTek"
+   ],
+   [
+    "Screen Size",
+    "6.78 Inch"
+   ],
+   [
+    "Front Camera",
+    "13 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "6500 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/164c65ea-e516-4da6-8dfe-31bae11464ed?offering_id=16bf5cb0-2c72-491a-9700-4aa656c1096c",
+   "https://2b.com.eg/en/infinix-note-edge-8gb-ram-256gb-black.html",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-mobile-note-edge-x6887-256gb-8gb-ram-5g-shadow-black/p/1698542000212?offer=offer_1509716985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "2b-sony-playstation-5-standard-slim.html": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "MPN",
+    "GM655"
+   ],
+   [
+    "Device Type",
+    "Gaming Consoles"
+   ],
+   [
+    "Color",
+    "White"
+   ],
+   [
+    "GPU",
+    "The custom integration of the PS5® console's systems lets creators pull data from the SSD so quickly that they can design games in ways never before possible."
+   ],
+   [
+    "Hard Disk Capacity",
+    "1 Tera"
+   ],
+   [
+    "Resolution",
+    "4K UHD"
+   ],
+   [
+    "Game Controller",
+    "DUALSHOCK®4 wireless controller"
+   ],
+   [
+    "I/O Ports",
+    "Up to 120fps with 120Hz output , Enjoy smooth and fluid high frame rate gameplay at up to 120fps for compatible games, with support for 120Hz output on 4K displays."
+   ],
+   [
+    "Connectivity",
+    "Bluetooth Bluetooth® 4.0 + LE LAN Integrated 10/100 M Ethernet LAN WiFi Yes,IEEE 802.11 b/g/n"
+   ],
+   [
+    "Package Contents",
+    "PlayStation®5 console, DualSense™ Wireless Controller, 1TB SSD, 2 Horizontal stand feet, HDMI® cable, AC power cord, USB cable, Printed materials, ASTRO's PLAYROOM (Pre-installed game)"
+   ],
+   [
+    "warranty",
+    "1 Year"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/sony-playstation-5-standard-slim.html"
+  ]
+ },
+ "btech-5F8A7B80BFCFA487CB3F": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "Model Name",
+    "DualSense"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.1, USB-C, Audio jack"
+   ],
+   [
+    "Compatibility",
+    "PlayStation 5"
+   ],
+   [
+    "Connection Type",
+    "Wireless"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/8aaca763-8ba8-4cdc-8935-a805d473c58c?offering_id=e4ec3d56-a03b-4ec0-8722-b2f78aa594fb",
+   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/sony-playstation-5-dualsense-wireless-controller-grey-camouflage-international-version-/p/1836147000740?offer=offer_1014718361&sid=DEFAULT&sellerId=18361"
+  ]
+ },
+ "btech-ACC1FDDBC7413F3992D1": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Display Type",
+    "Super AMOLED"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2340x1080"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Dimensions",
+    "162.9 x 78.2 x 7.4 mm"
+   ],
+   [
+    "Model Name",
+    "Galaxy A36"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi, Bluetooth 5.4, GPS, GALILEO, GLONASS, BDS, QZSS, USB Type-C 2, OTG, Fingerprint"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30fps, 1080p@30/60fps, gyro-EIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon"
+   ],
+   [
+    "Battery Capacity",
+    "5000 mAh"
+   ],
+   [
+    "Screen Size",
+    "6.7 Inch"
+   ],
+   [
+    "Front Camera",
+    "12 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/12b6233a-dc49-4455-974b-da9c37588beb?offering_id=ec4bb0ab-fcc8-4340-bf06-9e4843d2e79e"
+  ]
+ },
+ "btech-1BXIOMSMNO17P2BKL007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Xiaomi"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2772 x 1280"
+   ],
+   [
+    "Operating System Type",
+    "Xiaomi HyperOS 3"
+   ],
+   [
+    "Gift",
+    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
+   ],
+   [
+    "Dimensions",
+    "163.45 × 78.27 × 8.6mm"
+   ],
+   [
+    "Model Name",
+    "Redmi Note 17 Pro"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Video Capture Format",
+    "1080p Video Recording at 30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Screen Size",
+    "6.83 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8340 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=c12a6472-2877-4ea5-9bbd-b61761eea32f",
+   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-5g-12gb-ram-256gb-black.html"
+  ]
+ },
+ "btech-1BXIOMSMNO17P8BKL007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Xiaomi"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2772 x 1280"
+   ],
+   [
+    "Operating System Type",
+    "Xiaomi HyperOS 3"
+   ],
+   [
+    "Gift",
+    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
+   ],
+   [
+    "Dimensions",
+    "163.45 × 78.27 × 8.6mm"
+   ],
+   [
+    "Model Name",
+    "Redmi Note 17 Pro"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Video Capture Format",
+    "1080p Video Recording at 30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Screen Size",
+    "6.83 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8340 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=28e53b5d-3474-4f0c-8bdf-b0ffbe6c011a",
+   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-5g-8gb-ram-256gb-black.html"
+  ]
+ },
+ "btech-1BXIOMSMNO17P2SBL006": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Xiaomi"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2772 x 1280"
+   ],
+   [
+    "Operating System Type",
+    "Xiaomi HyperOS 3"
+   ],
+   [
+    "Gift",
+    "with Xiaomi Redmi Buds 8 Active and Xiaomi Smart Band 11 Active Gifts"
+   ],
+   [
+    "Dimensions",
+    "163.45 × 78.27 × 8.6mm"
+   ],
+   [
+    "Model Name",
+    "Redmi Note 17 Pro"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 2.4GHz / 5GHz, 802.11a/b/g/n/ac - Bluetooth 5.1 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Video Capture Format",
+    "1080p Video Recording at 30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6s Gen 4, 4nm, Octa-Core up to 2.4GHz"
+   ],
+   [
+    "Screen Size",
+    "6.83 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8340 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-256-gb-12-gb-5g-dual-sim-sky-blue?offering_id=35c507a8-92cd-4311-9e36-4b5b90ccf48c"
+  ]
+ },
+ "btech-1BXIOMSM17PM2BKGL007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Xiaomi"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2772 x 1280"
+   ],
+   [
+    "Operating System Type",
+    "Xiaomi HyperOS 3"
+   ],
+   [
+    "Gift",
+    "with Xiaomi Redmi Buds 8 Active and Xiaomi Redmi Watch 5 Active Gifts"
+   ],
+   [
+    "Dimensions",
+    "163.44 × 78.27 × 8.65mm/ 8.57mm"
+   ],
+   [
+    "Model Name",
+    "Redmi Note 17 Pro Max"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 2.4GHz / 5GHz, Wi-Fi 6 - Bluetooth 6 - USB Type-C port - NFC - GPS, A-GPS, GLONASS, BDS, Galileo, QZSS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 5, 4nm, Octa-Core up to 2.6GHz"
+   ],
+   [
+    "Video Capture Format",
+    "4K Video Recording at 30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 5, 4nm, Octa-Core up to 2.6GHz"
+   ],
+   [
+    "Screen Size",
+    "6.83 Inch"
+   ],
+   [
+    "Front Camera",
+    "32 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "10000 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/xiaomi-redmi-note-17-pro-max-256-gb-12-gb-5g-dual-sim-black?offering_id=980cb9fd-01fb-4892-83fc-8b55d616c49a",
+   "https://2b.com.eg/en/xiaomi-redmi-note-17-pro-max-5g-12gb-ram-256gb-black.html"
+  ]
+ },
+ "btech-691EFCA75B263EE0589D": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Apple"
+   ],
+   [
+    "Noise Cancellation",
+    "Yes"
+   ],
+   [
+    "Model Name",
+    "AirPods Pro 3"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth"
+   ],
+   [
+    "Super Features",
+    "with Active Noise Cancellation"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/12755eca-af66-4d1f-ab5c-dc1b6e046855?offering_id=008f0a2d-a1b4-4bf1-ba78-d6949c11deaf",
+   "https://www.carrefouregypt.com/mafegy/en/wireless-earbuds/apple-airpods-pro-3-wireless-earbuds-bluetooth-headphones-active-noise-cancellation-hearing-test-hearing-aid-hearing-protection-features-high-fidelity-sound-h2-chip-usb-c-charging-white/p/1827747000702?offer=offer_1024022512&sid=DEFAULT&sellerId=22512"
+  ]
+ },
+ "btech-E64004D1C707499EDD3B": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Number of Ports",
+    "1"
+   ],
+   [
+    "Model Number",
+    "EP-TA845XBEGCN"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-wall-charger-45w-black-ep-ta845xbegcn?offering_id=0a367d85-7851-4d4b-8095-ff03b2081c8e",
+   "https://www.carrefouregypt.com/mafegy/en/chargers-cables-convertors/samsung-wall-charger-type-c-45w-black/p/1698542000062?offer=offer_1266716985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-9535A4A87DFCDF7F3384": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Logitech"
+   ],
+   [
+    "Connectivity",
+    "Wired"
+   ],
+   [
+    "Dimensions",
+    "131.4 x 79.2 x 41.1 mm"
+   ],
+   [
+    "Model Name",
+    "G502 X"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/4279a571-9358-436e-9871-6ba61edc8b8e?offering_id=4ee12ad1-273c-4a10-a04c-866dfb18e5fc",
+   "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g502-x-wired-gaming-mouse-lightforce-hybrid-optical-mechanical-primary-switches-hero-25k-gaming-sensor-compatible-with-pc-macos-windows-white/p/2275058000776?offer=offer_1046322750&sid=DEFAULT&sellerId=22750"
+  ]
+ },
+ "btech-1BLOASSBLOGG5020L007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Logitech"
+   ],
+   [
+    "Connectivity",
+    "Wireless"
+   ],
+   [
+    "Model Number",
+    "910-006163"
+   ],
+   [
+    "Model Name",
+    "G502 X Plus"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/285cd5b3-f551-41ba-b547-53cbbff8662c?offering_id=5991e996-193d-42a5-8950-b54922459cca",
+   "https://www.carrefouregypt.com/mafegy/en/gaming-mouse/logitech-g502-x-plus-lightspeed-wireless-rgb-gaming-mouse-optical-mouse-with-lightforce-hybrid-switches-lightsync-rgb-hero-25k-gaming-sensor-compatible-with-pc-macos-windows-black/p/2275058001145?offer=offer_1046422750&sid=DEFAULT&sellerId=22750"
+  ]
+ },
+ "2b-logitech-g502-x-wireless-gaming-mouse-ewr2-934-934-910-006139-black.html": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "910-006139"
+   ],
+   [
+    "Part Number",
+    "EWR2-934 -934 -910-006139"
+   ],
+   [
+    "Device Type",
+    "Mouse"
+   ],
+   [
+    "Resolution",
+    "25600 DPI"
+   ],
+   [
+    "Sensor",
+    "HERO"
+   ],
+   [
+    "Connectivity Type",
+    "USB"
+   ],
+   [
+    "Brand",
+    "Logitech"
+   ],
+   [
+    "Color",
+    "Black"
+   ],
+   [
+    "Connectivity",
+    "Wireless"
+   ],
+   [
+    "Function",
+    "Wireless"
+   ],
+   [
+    "Compatible with",
+    "Windows® 10 Or later"
+   ],
+   [
+    "Other",
+    "Brand Name : Logitech, Color : Black, Connectivity Technology : USB, Special Features Lightweight Rechargeable Wireless, Movement Detection: Optical, Button Quantity : 3, Hand Orientation : Right, Recommended Uses For Product Gaming, Compatible Devices"
+   ],
+   [
+    "warranty",
+    "2 Years"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/logitech-g502-x-wireless-gaming-mouse-ewr2-934-934-910-006139-black.html",
+   "https://www.compumarts.com/products/logitech-g502-x-lightspeed-wireless-gaming-mouse.js"
+  ]
+ },
+ "btech-1TSATVSM55M70H00L007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Display Type",
+    "Mini LED"
+   ],
+   [
+    "Resolution Type",
+    "4K"
+   ],
+   [
+    "Built-In Receiver",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2160x3840"
+   ],
+   [
+    "Remote Control Included",
+    "Yes"
+   ],
+   [
+    "Series",
+    "M70H"
+   ],
+   [
+    "Connection Type",
+    "Wired, Wireless"
+   ],
+   [
+    "Number of HDMI Ports",
+    "3"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/1a8b0185-7605-4d7d-9b71-e168736bf5c5?offering_id=e68d7183-ba7a-4c71-b348-6c62a7689fa0",
+   "https://www.carrefouregypt.com/mafegy/en/qled-qned-tv/samsung-ledtvua55m70hauxeg/p/676578?offer=offer_1070922896&sid=DEFAULT&sellerId=22896"
+  ]
+ },
+ "btech-BUTVTV55LS03HA55TKF": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Display Type",
+    "OLED"
+   ],
+   [
+    "Resolution Type",
+    "4K UHD"
+   ],
+   [
+    "Display Resolution",
+    "2160x3840"
+   ],
+   [
+    "Remote Control Included",
+    "Yes"
+   ],
+   [
+    "Series",
+    "LS03H"
+   ],
+   [
+    "Connection Type",
+    "Wired - Wireless"
+   ],
+   [
+    "Number of HDMI Ports",
+    "4"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/4e24bf14-5dcd-4e8f-b367-8220db693c58?offering_id=3f5617d7-420f-4b56-b451-2f3d0960d322",
+   "https://www.carrefouregypt.com/mafegy/en/lifestyle-tv/samsung-the-frame-tv-55ls03h-uhd/p/686340?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
+  ]
+ },
+ "noon-N70198915V": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Power consumption - standby",
+    "0.5"
+   ],
+   [
+    "Display diagonal",
+    "55"
+   ],
+   [
+    "Response time",
+    "120"
+   ],
+   [
+    "Display resolution",
+    "3840 x 2160"
+   ],
+   [
+    "OLED technology",
+    "Yes"
+   ],
+   [
+    "HD type",
+    "4K Ultra HD"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "Built-in speaker",
+    "Yes"
+   ],
+   [
+    "USB 2.0 ports quantity",
+    "2"
+   ],
+   [
+    "HDMI ports quantity",
+    "4"
+   ],
+   [
+    "Smart TV",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/oled-tv/lg-oled-tv-oled55b56la-4k-sm-rc/p/656990?offer=offer_1075218304&sid=DEFAULT&sellerId=18304"
+  ]
+ },
+ "noon-N53337062A": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "LG"
+   ],
+   [
+    "Resolution Type",
+    "Nano 4K UHD"
+   ],
+   [
+    "Built-In Receiver",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2160x3840"
+   ],
+   [
+    "Remote Control Included",
+    "Yes"
+   ],
+   [
+    "Series",
+    "NU830"
+   ],
+   [
+    "Connection Type",
+    "Wired, Wireless"
+   ],
+   [
+    "Number of HDMI Ports",
+    "3"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/lg-55-inch-smart-tv-nano-4k-uhd-55nu830b6la?offering_id=85ced936-7a6e-41c2-985b-ca3c817555f2"
+  ]
+ },
+ "noon-N53416380A": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "LG"
+   ],
+   [
+    "Display Type",
+    "OLED"
+   ],
+   [
+    "Resolution Type",
+    "4K UHD"
+   ],
+   [
+    "Built-In Receiver",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2160x3840"
+   ],
+   [
+    "Remote Control Included",
+    "Yes"
+   ],
+   [
+    "Series",
+    "B6"
+   ],
+   [
+    "Connection Type",
+    "Wired, Wireless"
+   ],
+   [
+    "Number of HDMI Ports",
+    "4"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/c37f9f1d-a40e-4333-9dda-cbba95b7cea7?offering_id=aec0ff77-91f2-49f0-b9b2-f396caf89178"
+  ]
+ },
+ "btech-1BASLPI7RL167W00L007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Asus"
+   ],
+   [
+    "Color",
+    "Mecha Grey"
+   ],
+   [
+    "Display Type",
+    "IPS"
+   ],
+   [
+    "Keyboard Type",
+    "Gaming"
+   ],
+   [
+    "Hard Drive Type",
+    "SSD"
+   ],
+   [
+    "Resolution Type",
+    "FHD Plus WUXGA"
+   ],
+   [
+    "Keyboard Language",
+    "English & Arabic"
+   ],
+   [
+    "Display Resolution",
+    "1920x1200"
+   ],
+   [
+    "Model Name",
+    "TUF Gaming F16"
+   ],
+   [
+    "Model Number",
+    "FX607VU-RL167W"
+   ],
+   [
+    "Refresh Rate",
+    "144 Hertz"
+   ],
+   [
+    "Screen Size",
+    "16 Inch"
+   ],
+   [
+    "Battery Capacity",
+    "56 WHr"
+   ],
+   [
+    "Number of USB Ports",
+    "3"
+   ],
+   [
+    "Number of HDMI Ports",
+    "1"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/b2ac96d1-16c2-4b21-b9e7-65f225622b80?offering_id=fdf5f2e9-355b-46a7-baaf-a5c7729354f8",
+   "https://www.compumarts.com/products/asus-tuf-f16-fx607vu-rl121-i7-rtx4050-16gb-1tb.js"
+  ]
+ },
+ "btech-1MFRWMHFFW1000NAL001": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Loading type",
+    "Top Load"
+   ],
+   [
+    "Built-in display",
+    "No"
+   ],
+   [
+    "Dimensions WxDxH",
+    "530 x 880 x 1065 mm"
+   ],
+   [
+    "Washing capacity",
+    "14"
+   ],
+   [
+    "Drying capacity",
+    "7"
+   ],
+   [
+    "Maximum spin speed",
+    "1350"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/fresh-top-load-washing-machine-10kg-fwt1000na?offering_id=ddae820c-341e-46da-8f34-d11b1531fed0",
+   "https://www.carrefouregypt.com/mafegy/en/washing-machine/fresh-w-m-fwt-14000nd-14-kg/p/540221?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
+  ]
+ },
+ "2b-sharp-air-conditioner-1-5-hp-cooling-only-split-powerful-jet-ah-a12zse.html": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "AH-A12ZSE"
+   ],
+   [
+    "Brand",
+    "Sharp"
+   ],
+   [
+    "Horsepower",
+    "1.5 hp"
+   ],
+   [
+    "Cooling Type",
+    "Cooling Only"
+   ],
+   [
+    "Color",
+    "White"
+   ],
+   [
+    "Air Conditioner Type",
+    "Split"
+   ],
+   [
+    "Power",
+    "Standard Power"
+   ],
+   [
+    "Features",
+    "SHARP Air Conditioner 1.5 HP Cool, Standard , Cooling capacity : 12000 ( BTU/H ), Air Conditioner color : White, Powerful jet mode, Country of origin : Egypt"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/sharp-air-conditioner-1-5-hp-cooling-only-split-powerful-jet-ah-a12zse.html",
+   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/sharp-ac-fan-ah-a12zse1-5-st-cold/p/633160?offer=offer_1159716985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-BUACKHEFT12N": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Carrier"
+   ],
+   [
+    "Filter Type",
+    "Plasma"
+   ],
+   [
+    "Cooling Type",
+    "Only Cooling"
+   ],
+   [
+    "Turbo Function",
+    "Yes"
+   ],
+   [
+    "Cooling Capacity",
+    "12000 BTU"
+   ],
+   [
+    "Dimensions",
+    "Indoor Unit: 805 x 285 x 194 mm - Outdoor Unit: 720 x 495 x 270 mm"
+   ],
+   [
+    "Model Number",
+    "KHEFT12N"
+   ],
+   [
+    "Model Name",
+    "X Cool"
+   ],
+   [
+    "Horsepower",
+    "1.5 horsepower"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/a0abee78-c9c3-4e6b-981c-0a5c9c0eb49a?offering_id=d7e9d4eb-2ccd-4198-9578-b5c4522f8929",
+   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-a-c-53kheft12n8-708f1-5hp-c/p/677668?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
+  ]
+ },
+ "2b-carrier-air-conditioner-1-5-hp-xcool-split-inverter-cooling-only-white-kheft12dn": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "KHEFT12DN"
+   ],
+   [
+    "Brand",
+    "Carrier"
+   ],
+   [
+    "Horsepower",
+    "1.5 hp"
+   ],
+   [
+    "Cooling Type",
+    "Cooling Only"
+   ],
+   [
+    "Air Conditioner Type",
+    "Split"
+   ],
+   [
+    "Power",
+    "Inverter"
+   ],
+   [
+    "warranty",
+    "5 Years"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/carrier-air-conditioner-1-5-hp-xcool-split-inverter-cooling-only-white-kheft12dn.html",
+   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/carrier-x-cool-inverter-air-conditioner-1-5-hp-cooling-53kheft12dn8-708f/p/2316078000011?offer=offer_1000823160&sid=DEFAULT&sellerId=23160"
+  ]
+ },
+ "btech-DE3F86B9841558E5DA0C": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Oppo"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM and Nano-USIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "1256x2760"
+   ],
+   [
+    "Operating System Type",
+    "ColorOS 16"
+   ],
+   [
+    "Dimensions",
+    "Height: about 158.00mm, Width: about 74.83mm"
+   ],
+   [
+    "Model Name",
+    "Reno 15"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6 (802.11ax) 802.11a/b/g/n, Wi-Fi Display, WLAN Tethering, Bluetooth 5.4, Low Energy, USB Type-C, Earphone Jack: Type-C, GPS, GLONASS, Beidou, Galileo, QZSS"
+   ],
+   [
+    "Model Number",
+    "CPH2825"
+   ],
+   [
+    "Zoom Capability",
+    "up to 3.5× optical zoom and 18× digital zoom"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 7 Gen 4 Mobile Platform, Octa Core"
+   ],
+   [
+    "Video Capture Format",
+    "4K video: 60fps, 30fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 7 Gen 4 Mobile Platform, Octa Core"
+   ],
+   [
+    "Screen Size",
+    "6.59 Inch"
+   ],
+   [
+    "Front Camera",
+    "50 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "6500 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/52ca3370-ec48-47f7-87f0-caaa6c296479?offering_id=e237d895-ca8d-4a1b-ad97-6421b9c8ea62",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/oppo-mobile-reno-15-256gb-12gb-ram-5g-twilight-blue/p/1698542000439?offer=offer_1487716985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "carrefour-1698542000220": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/oppo-mobile-reno-16f-256gb-12gb-ram-5g-pop-white/p/1698542000220?offer=offer_1484416985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-1BRMMOBIRP16PGD0L010": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Realme"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Version",
+    "Middle East Version"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Memory Card Slot",
+    "No"
+   ],
+   [
+    "Display Resolution",
+    "2772x1272"
+   ],
+   [
+    "Operating System Type",
+    "Android 16"
+   ],
+   [
+    "Model Name",
+    "16 Pro"
+   ],
+   [
+    "Dimensions",
+    "162.6 x 77.6 x 7.8 mm"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Bluetooth 5.4, USB Type-C 2, OTG, GPS, GLONASS, GALILEO, BDS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "MediaTek Dimensity"
+   ],
+   [
+    "Video Capture Format",
+    "Video 4K@30fps, 1080p@30/60/120fps"
+   ],
+   [
+    "Processor Manufacturer",
+    "Mediatek Dimensity 7300 Max (4 nm) - Octa-core"
+   ],
+   [
+    "Battery Capacity",
+    "7000 mAh"
+   ],
+   [
+    "Screen Size",
+    "6.78 Inch"
+   ],
+   [
+    "Front Camera",
+    "50 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "200 megapixels"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/334f2a80-b21d-4396-8a64-92073fc87bfa?offering_id=74e782b9-204b-4aa3-975f-dbf3ebb9b3bc",
+   "https://2b.com.eg/en/realme-16-pro-12gb-ram-256gb-gold.html"
+  ]
+ },
+ "2b-realme-15-pro-5g-12gb-ram-256gb-velvet-green.html": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Realme"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "OLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Memory Card Slot",
+    "No"
+   ],
+   [
+    "Display Resolution",
+    "1280x2800"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Dimensions",
+    "162.3 x 76.2 x 7.7 mm"
+   ],
+   [
+    "Model Name",
+    "15 Pro"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.4, USB Type-C 2, Infrared port, USB Type-C 2, Wifi, GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm SM7750-AB Snapdragon 7 Gen 4, Octa-core"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30/60fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+   ],
+   [
+    "Screen Size",
+    "6.8 Inch"
+   ],
+   [
+    "Front Camera",
+    "50 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "7000 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/f4d33b05-9b04-4113-854c-fc92871569d8?offering_id=f90a605a-8d33-4718-865d-ac5f41f187ce",
+   "https://2b.com.eg/en/realme-15-pro-5g-12gb-ram-256gb-velvet-green.html"
+  ]
+ },
+ "btech-BAB44CB7A5751FD01E98": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Honor"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Display Resolution",
+    "2640x1200"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Dimensions",
+    "Height: 161.9mm, Width: 76.1mm, Depth: 7.76mm"
+   ],
+   [
+    "Model Name",
+    "X9d"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6 (802.11 ax) and 802.11 a/b/g/n/ac, 2.4GHz and 5GHz Wi-Fi Direct & Wi-Fi Hotspot, BT5.2, Type-C, USB 2, GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Video Capture Format",
+    "3840*2160 pixels"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Zoom Capability",
+    "10X Digital zoom"
+   ],
+   [
+    "Screen Size",
+    "6.79 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "108 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8300 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/29220253-5fac-4df7-9f56-8a0ec7965438?offering_id=23e03401-6c72-4d0c-9f76-5b595c5c4fe8"
+  ]
+ },
+ "btech-E25050E816D0D6D05CC3": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Honor"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Display Resolution",
+    "2640x1200"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Dimensions",
+    "Height: 161.9mm, Width: 76.1mm, Depth: 7.76mm"
+   ],
+   [
+    "Model Name",
+    "X9d"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6 (802.11 ax) and 802.11 a/b/g/n/ac, 2.4GHz and 5GHz Wi-Fi Direct & Wi-Fi Hotspot, BT5.2, Type-C, USB 2, GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Video Capture Format",
+    "3840*2160 pixels"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Zoom Capability",
+    "10X Digital zoom"
+   ],
+   [
+    "Screen Size",
+    "6.79 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "108 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8300 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/29220253-5fac-4df7-9f56-8a0ec7965438?offering_id=e5458e1a-0ba5-4236-822d-4d467942bf49",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/honor-mobile-x9d-256gb-12gb-ram-5g-forest-green/p/1698542000178?offer=offer_1503116985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "btech-8D79C95293C7E8D578DC": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Honor"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Display Resolution",
+    "2640x1200"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Operating System Type",
+    "Android 15"
+   ],
+   [
+    "Audio Jack Type",
+    "Type-C"
+   ],
+   [
+    "Dimensions",
+    "Height: 161.9mm, Width: 76.1mm, Depth: 7.76mm"
+   ],
+   [
+    "Model Name",
+    "X9d"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi 6 (802.11 ax) and 802.11 a/b/g/n/ac, 2.4GHz and 5GHz Wi-Fi Direct & Wi-Fi Hotspot, BT5.2, Type-C, USB 2, GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Video Capture Format",
+    "3840*2160 pixels"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm Snapdragon 6 Gen 4, Octa-core"
+   ],
+   [
+    "Zoom Capability",
+    "10X Digital zoom"
+   ],
+   [
+    "Screen Size",
+    "6.79 Inch"
+   ],
+   [
+    "Front Camera",
+    "16 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "108 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "8300 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/29220253-5fac-4df7-9f56-8a0ec7965438?offering_id=67c1e9fb-939f-4e2d-ad52-b7af92092f6c",
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/honor-mobile-x9d-256gb-12gb-ram-5g-sunrise-gold/p/1698542000264?offer=offer_1500016985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "2b-honor-x9e-pro-5g-8gb-ram-256gb-pre-order-dark-purple.html": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "Brand",
+    "Honor"
+   ],
+   [
+    "Color",
+    "Purple"
+   ],
+   [
+    "MPN",
+    "BSN-NX1-DP"
+   ],
+   [
+    "Network 2G",
+    "GSM 850 / 900 / 1800 / 1900"
+   ],
+   [
+    "Network 3G",
+    "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100"
+   ],
+   [
+    "4G Network",
+    "HSPA, LTE, 5G"
+   ],
+   [
+    "SIM Card",
+    "Dual SIM"
+   ],
+   [
+    "Chipset",
+    "Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm)"
+   ],
+   [
+    "CPU (Processor)",
+    "Octa Core"
+   ],
+   [
+    "CPU Speed (GHz)",
+    "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)"
+   ],
+   [
+    "GPU",
+    "Adreno 812"
+   ],
+   [
+    "RAM",
+    "8 GB"
+   ],
+   [
+    "Display Size",
+    "6.8 inches"
+   ],
+   [
+    "Display Type",
+    "6.8 inches, 1280 x 2788 pixels, 19.5:9 ratio (~451 ppi density) AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 2000 nits (HBM), 10000 nits (peak)"
+   ],
+   [
+    "Internal Storage",
+    "256 GB"
+   ],
+   [
+    "Operating System",
+    "Android"
+   ],
+   [
+    "OS version",
+    "Android 16, MagicOS 10"
+   ],
+   [
+    "Primary Camera",
+    "108 MP, f/1.7, (wide), PDAF, OIS + 5 MP, f/2.2, (ultrawide) LED flash, panorama, HDR"
+   ],
+   [
+    "Secondary Camera",
+    "16 MP, f/2.5, (wide)"
+   ],
+   [
+    "Video Resolutions",
+    "4K, 1080p, gyro-EIS, OIS"
+   ],
+   [
+    "Connectivity",
+    "WLAN : Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band Bluetooth: 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning: GPS, GALILEO, GLONASS, BDS, QZSS Infrared port: Yes Radio: No USB: USB Type-C 2.0, OTG"
+   ],
+   [
+    "Sensors",
+    "Fingerprint (under display, optical), accelerometer, compass, gyro, proximity (ultrasound)"
+   ],
+   [
+    "Battery",
+    "Si/C Li-Po 11000 mAh 80W wired 27W reverse wired"
+   ],
+   [
+    "warranty",
+    "1 Year"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/honor-x9e-pro-5g-8gb-ram-256gb-pre-order-dark-purple.html"
+  ]
+ },
+ "btech-1BINMOBINOTE60RGL028": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Infinix"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "1208 × 2644"
+   ],
+   [
+    "Operating System Type",
+    "XOS 16"
+   ],
+   [
+    "Dimensions",
+    "162.37 x 77.17 x 7.45mm"
+   ],
+   [
+    "Model Name",
+    "Note 60"
+   ],
+   [
+    "Connectivity",
+    "Wi-Fi -Bluetooth 5.4 -USB Type-C, OTG -GPS"
+   ],
+   [
+    "Chipset Manufacturer",
+    "MediaTek"
+   ],
+   [
+    "Video Capture Format",
+    "Video 4K 30FPS/1080P 60FPS/1080P 30FPS/720P 30FPS Slow Motion: 1080P 120FPS"
+   ],
+   [
+    "Processor Manufacturer",
+    "MediaTek Dimensity 7400 Ultimate-Octa-core"
+   ],
+   [
+    "Screen Size",
+    "6.78 Inch"
+   ],
+   [
+    "Front Camera",
+    "13 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "6150 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/d458c7db-2819-4011-9460-844341efbadf?offering_id=f56a523c-0efc-440b-82f8-830f633e2151",
+   "https://2b.com.eg/en/infinix-note-60-8gb-ram-256gb-rose-gold.html"
+  ]
+ },
+ "btech-2CCD158DCEFFC7C0ACFD": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Philips"
+   ],
+   [
+    "Wattage",
+    "2750 Watt"
+   ],
+   [
+    "Capacity",
+    "9 Liter"
+   ],
+   [
+    "Material",
+    "Plastic & Metal"
+   ],
+   [
+    "Dimensions",
+    "382.5 x 443.9 x 314.2 mm"
+   ],
+   [
+    "Model Name",
+    "3000 Series"
+   ],
+   [
+    "Model Number",
+    "NA350/00"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/d6aeb2a2-53e1-45e7-a0c7-eea842743dad?offering_id=52e32548-215e-4780-beb5-fb30bfaddba0",
+   "https://2b.com.eg/en/philips-3000-series-digital-air-fryer-9-liters-2750-watt-quick-air-technology-black-silver-na350-00.html"
+  ]
+ },
+ "btech-9CF1F5E7A46C34F0D760": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Xiaomi"
+   ],
+   [
+    "Dimensions",
+    "160 × 70 × 212 mm"
+   ],
+   [
+    "Model Name",
+    "H101"
+   ],
+   [
+    "Power Source",
+    "Electricity"
+   ],
+   [
+    "Speed Settings",
+    "2"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/8c437bd7-1525-4f1d-9975-505b04567d33?offering_id=f0ce5d5b-7cf0-4b1c-9c77-aead41b0d19c",
+   "https://www.carrefouregypt.com/mafegy/en/hair-dryer/xiaomi-compact-hair-dryer-h101-white/p/2275058000550?offer=offer_1006522750&sid=DEFAULT&sellerId=22750"
+  ]
+ },
+ "btech-DDB4FEFA6C11C428AB7C": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sony"
+   ],
+   [
+    "Model Name",
+    "DualSense"
+   ],
+   [
+    "Compatibility",
+    "PlayStation 5, PC, Mac, Android and iOS"
+   ],
+   [
+    "Connection Type",
+    "Wireless"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/sony-dualsense-wireless-wireless-controller-gold?offering_id=c96e12c6-8528-4bfa-b067-54c9ce909a8b"
+  ]
+ },
+ "carrefour-2314367000083": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/sony-playstation-access/powera-twin-charging-station-for-2-x-dualsense-wireless-controllers-double-charger-for-sony-playstation-5-gamepads-grey-black-/p/2314367000083?offer=offer_1014023143&sid=DEFAULT&sellerId=23143"
+  ]
+ },
+ "carrefour-671251": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Processor model",
+    "Exynos 1330"
+   ],
+   [
+    "Processor frequency",
+    "2"
+   ],
+   [
+    "Battery capacity",
+    "5000"
+   ],
+   [
+    "Color",
+    "Black"
+   ],
+   [
+    "Internal storage capacity",
+    "256"
+   ],
+   [
+    "Internal RAM in GB",
+    "8"
+   ],
+   [
+    "Display diagonal",
+    "6.7"
+   ],
+   [
+    "Display resolution",
+    "1080 x 2340"
+   ],
+   [
+    "Touchscreen",
+    "Yes"
+   ],
+   [
+    "Built-in flash",
+    "Yes"
+   ],
+   [
+    "Second camera",
+    "Yes"
+   ],
+   [
+    "Main camera resolution - numeric",
+    "50"
+   ],
+   [
+    "Bluetooth",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "SIM card type",
+    "Nano-SIM"
+   ],
+   [
+    "4G",
+    "Yes"
+   ],
+   [
+    "SIM card capability",
+    "Dual SIM"
+   ],
+   [
+    "Operating system installed",
+    "Android 15"
+   ],
+   [
+    "USB port",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-a17-5g-8gb-256gb-black/p/671251?offer=offer_1009018094&sid=DEFAULT&sellerId=18094"
+  ]
+ },
+ "carrefour-677897": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Processor model",
+    "Exynos 1480"
+   ],
+   [
+    "Processor frequency",
+    "2"
+   ],
+   [
+    "Battery capacity",
+    "5000"
+   ],
+   [
+    "Color",
+    "Charcoal"
+   ],
+   [
+    "Internal storage capacity",
+    "256"
+   ],
+   [
+    "Internal RAM in GB",
+    "8"
+   ],
+   [
+    "Display diagonal",
+    "6.7"
+   ],
+   [
+    "Display resolution",
+    "1080 x 2340"
+   ],
+   [
+    "Touchscreen",
+    "Yes"
+   ],
+   [
+    "Built-in flash",
+    "Yes"
+   ],
+   [
+    "Second camera",
+    "Yes"
+   ],
+   [
+    "Main camera resolution - numeric",
+    "50"
+   ],
+   [
+    "Bluetooth",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "SIM card type",
+    "Nano-SIM"
+   ],
+   [
+    "4G",
+    "Yes"
+   ],
+   [
+    "SIM card capability",
+    "Dual SIM"
+   ],
+   [
+    "Operating system installed",
+    "Android 16"
+   ],
+   [
+    "USB port",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-a37-5g-8gb-256gb-charcoal/p/677897?offer=offer_1008418094&sid=DEFAULT&sellerId=18094"
+  ]
+ },
+ "carrefour-677901": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Processor model",
+    "Exynos 1480"
+   ],
+   [
+    "Processor frequency",
+    "2"
+   ],
+   [
+    "Battery capacity",
+    "5000"
+   ],
+   [
+    "Color",
+    "Charcoal"
+   ],
+   [
+    "Internal storage capacity",
+    "256"
+   ],
+   [
+    "Internal RAM in GB",
+    "12"
+   ],
+   [
+    "Display diagonal",
+    "6.7"
+   ],
+   [
+    "Display resolution",
+    "1080 x 2340"
+   ],
+   [
+    "Touchscreen",
+    "Yes"
+   ],
+   [
+    "Built-in flash",
+    "Yes"
+   ],
+   [
+    "Second camera",
+    "Yes"
+   ],
+   [
+    "Main camera resolution - numeric",
+    "50"
+   ],
+   [
+    "Bluetooth",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "SIM card type",
+    "Nano-SIM"
+   ],
+   [
+    "4G",
+    "Yes"
+   ],
+   [
+    "SIM card capability",
+    "Dual SIM"
+   ],
+   [
+    "Operating system installed",
+    "Android 16"
+   ],
+   [
+    "USB port",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-a37-5g-12gb-256gb-charcoal/p/677901?offer=offer_1009118094&sid=DEFAULT&sellerId=18094"
+  ]
+ },
+ "carrefour-678325": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Processor model",
+    "Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5"
+   ],
+   [
+    "Processor frequency",
+    "3.62"
+   ],
+   [
+    "Battery capacity",
+    "5000"
+   ],
+   [
+    "Color",
+    "Black"
+   ],
+   [
+    "Internal storage capacity",
+    "256"
+   ],
+   [
+    "Internal RAM in GB",
+    "12"
+   ],
+   [
+    "Display diagonal",
+    "6.9"
+   ],
+   [
+    "Display resolution",
+    "1440 x 3120"
+   ],
+   [
+    "Touchscreen",
+    "Yes"
+   ],
+   [
+    "Built-in flash",
+    "Yes"
+   ],
+   [
+    "Second camera",
+    "Yes"
+   ],
+   [
+    "Main camera resolution - numeric",
+    "200"
+   ],
+   [
+    "Bluetooth",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "SIM card type",
+    "Nano-SIM"
+   ],
+   [
+    "4G",
+    "Yes"
+   ],
+   [
+    "SIM card capability",
+    "Dual SIM"
+   ],
+   [
+    "Operating system installed",
+    "Android 16"
+   ],
+   [
+    "USB port",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/smartphones/samsung-s26-ultra5g-12-256gb-black/p/678325?offer=offer_1008318094&sid=DEFAULT&sellerId=18094"
+  ]
+ },
+ "btech-7E16A9A5F614BE3735F6": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://btech.com/en/p/cdf41ad8-6314-4301-b204-00493bbd76ee?offering_id=6e7e00e8-f227-47d1-a5c5-64175b9010ae"
+  ]
+ },
+ "carrefour-2251257000097": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/wireless-earbuds/generic-pro-air-pods-compatible-with-android-iphone-white/p/2251257000097?offer=offer_1010322512&sid=DEFAULT&sellerId=22512"
+  ]
+ },
+ "compumarts-logitech-g-pro-x-superlight-2-dex-black-910-007358-egypt": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "compumarts",
+  "specs": [
+   [
+    "Model",
+    "PRO X SUPERLIGHT 2 DEX"
+   ],
+   [
+    "Part number",
+    "910-007358"
+   ],
+   [
+    "Color",
+    "Black"
+   ],
+   [
+    "Sensor",
+    "HERO 2 — up to 44,000 DPI"
+   ],
+   [
+    "Wireless technology",
+    "LIGHTSPEED — up to 8,000Hz"
+   ],
+   [
+    "Switches",
+    "LIGHTFORCE hybrid optical-mechanical"
+   ],
+   [
+    "Weight",
+    "60g"
+   ],
+   [
+    "Battery life",
+    "Up to 95 hours; varies with settings and use"
+   ],
+   [
+    "Shape",
+    "Asymmetrical, right-handed"
+   ],
+   [
+    "Software",
+    "Logitech G HUB"
+   ]
+  ],
+  "tried": [
+   "https://www.compumarts.com/products/logitech-g-pro-x-superlight-2-dex-black-910-007358-egypt.js"
+  ]
+ },
+ "btech-46AEC5DB8EC915CA8690": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Noise Cancellation",
+    "Yes"
+   ],
+   [
+    "Model Name",
+    "Galaxy Buds3 FE"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth"
+   ],
+   [
+    "Model Number",
+    "SM-R420NZAAEUA"
+   ],
+   [
+    "Super Features",
+    "Active Noise Cancellation"
+   ],
+   [
+    "Battery Capacity",
+    "515 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/9f5f09df-0023-475c-885f-614d329ec9d7?offering_id=2e100aee-4807-4231-9f7b-6ec0d38030be"
+  ]
+ },
+ "btech-1BSAASMCBUDS3000L007": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Noise Cancellation",
+    "Yes"
+   ],
+   [
+    "Model Name",
+    "Galaxy Buds3 FE"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth"
+   ],
+   [
+    "Model Number",
+    "SM-R420NZAAEUA"
+   ],
+   [
+    "Super Features",
+    "Active Noise Cancellation"
+   ],
+   [
+    "Battery Capacity",
+    "515 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/9f5f09df-0023-475c-885f-614d329ec9d7?offering_id=1091f79f-9a36-4046-81e8-ef3c7dbda2ce"
+  ]
+ },
+ "btech-F0FDC53C467950FBBF28": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "Super AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2340x1080"
+   ],
+   [
+    "Operating System Type",
+    "Android 16"
+   ],
+   [
+    "Dimensions",
+    "162.4 x 78.2 x 7.8 mm"
+   ],
+   [
+    "Model Name",
+    "Galaxy A27"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.1 -Wi-Fi -GPS -USB Type-C 2, OTG"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30fps, 1080p@30fps, 720p@480fps, gyro-EIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm)-Octa Core"
+   ],
+   [
+    "Screen Size",
+    "6.7 Inch"
+   ],
+   [
+    "Front Camera",
+    "12 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "5000 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-galaxy-a27-128-gb-6-gb-5g-dual-sim-blue?offering_id=9ed56814-563b-44a5-b94b-8ebda16fcfe2"
+  ]
+ },
+ "btech-B865CB8BCF866BE6DB02": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Network",
+    "5G"
+   ],
+   [
+    "Sim Type",
+    "Nano-SIM"
+   ],
+   [
+    "Port Type",
+    "Type C"
+   ],
+   [
+    "Display Type",
+    "Super AMOLED"
+   ],
+   [
+    "Charging Type",
+    "Wired"
+   ],
+   [
+    "Number of Sim",
+    "Dual-SIM"
+   ],
+   [
+    "Water Resistant",
+    "Yes"
+   ],
+   [
+    "Display Resolution",
+    "2340x1080"
+   ],
+   [
+    "Operating System Type",
+    "Android 16"
+   ],
+   [
+    "Dimensions",
+    "162.4 x 78.2 x 7.8 mm"
+   ],
+   [
+    "Model Name",
+    "Galaxy A27"
+   ],
+   [
+    "Connectivity",
+    "Bluetooth 5.1 -Wi-Fi -GPS -USB Type-C 2, OTG"
+   ],
+   [
+    "Chipset Manufacturer",
+    "Qualcomm"
+   ],
+   [
+    "Video Capture Format",
+    "4K@30fps, 1080p@30fps, 720p@480fps, gyro-EIS"
+   ],
+   [
+    "Processor Manufacturer",
+    "Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm)-Octa Core"
+   ],
+   [
+    "Screen Size",
+    "6.7 Inch"
+   ],
+   [
+    "Front Camera",
+    "12 megapixels"
+   ],
+   [
+    "Primary Camera",
+    "50 megapixels"
+   ],
+   [
+    "Battery Capacity",
+    "5000 mAh"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-galaxy-a27-128-gb-6-gb-5g-dual-sim-blue?offering_id=ed9d8509-7b84-496e-b895-7d045cd326f7"
+  ]
+ },
+ "btech-23F56CBED46A027E6766": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Jbl"
+   ],
+   [
+    "Dimensions",
+    "8.75 x 10.25 x 10.5 inches"
+   ],
+   [
+    "Model Name",
+    "Tune 520BT"
+   ],
+   [
+    "Connectivity",
+    "Wireless via Bluetooth 5.3"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/jbl-tune-520bt-wireless-headphone-black?offering_id=bb63514c-f5ab-4886-a12b-4f6e013d899f"
+  ]
+ },
+ "carrefour-1827747000296": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/wireless-headphone/jbl-tune-520bt-wireless-on-ear-headphones-pure-bass-sound-57h-battery-hands-free-call-plus-voice-aware-multi-point-connection-lightweight-and-foldable-white/p/1827747000296?offer=offer_1024222512&sid=DEFAULT&sellerId=22512"
+  ]
+ },
+ "carrefour-691089": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/pc-speakers/jbl-t530bt-wls-on-ear-hp-purple/p/691089?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000"
+  ]
+ },
+ "btech-C7FAD6188E0343B2A2D9": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Port Type",
+    "Dual Ports Type C and A"
+   ],
+   [
+    "Voltage",
+    "5 Volt"
+   ],
+   [
+    "Wattage",
+    "22 Watt"
+   ],
+   [
+    "Connectivity",
+    "1 USB Type-A port,1 Type-C Cable, 1 USB-C port"
+   ],
+   [
+    "Connection Type",
+    "Wired"
+   ],
+   [
+    "Number of Charging Ports",
+    "2"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/8cabca87-1122-4f44-a48f-abe6119e0d58?offering_id=8df82dba-8393-4fbf-ab46-6d87cd12ea98"
+  ]
+ },
+ "btech-4A4F82EED879BBE2561F": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Anker"
+   ],
+   [
+    "Port Type",
+    "Multi Ports"
+   ],
+   [
+    "Model Name",
+    "Zolo"
+   ],
+   [
+    "Connectivity",
+    "USB-A, USB-C Ports, USB-C and Lightning Cables"
+   ],
+   [
+    "Model Number",
+    "A1681, A1681011, A1681H11, A110M013"
+   ],
+   [
+    "Connection Type",
+    "Wired"
+   ],
+   [
+    "Wattage",
+    "30 Watt"
+   ],
+   [
+    "Number of Charging Ports",
+    "2"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/020447cb-f745-402b-b83c-f1409c427692?offering_id=dc2c2351-50f5-4f98-9303-efe9a297301b"
+  ]
+ },
+ "2b-anker-zolo-power-bank-20000mah-45w-built-in-dual-usb-c-cables-a110mh22-white.htm": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "A110MH22"
+   ],
+   [
+    "Color",
+    "White"
+   ],
+   [
+    "Brand",
+    "Anker"
+   ],
+   [
+    "Connectivity",
+    "Wired"
+   ],
+   [
+    "Charging Speed",
+    "Fast (PD/QC)"
+   ],
+   [
+    "Power",
+    "45 Watt"
+   ],
+   [
+    "Power Bank Capacity",
+    "20000 mAh"
+   ],
+   [
+    "warranty",
+    "18 Months"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/anker-zolo-power-bank-20000mah-45w-built-in-dual-usb-c-cables-a110mh22-white.html"
+  ]
+ },
+ "2b-anker-zolo-power-bank-20000mah-45w-built-in-dual-usb-c-cables-a110mh12-black.htm": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "A110MH12"
+   ],
+   [
+    "Color",
+    "Black"
+   ],
+   [
+    "Brand",
+    "Anker"
+   ],
+   [
+    "Connectivity",
+    "Wired"
+   ],
+   [
+    "Charging Speed",
+    "Fast (PD/QC)"
+   ],
+   [
+    "Power",
+    "45 Watt"
+   ],
+   [
+    "Power Bank Capacity",
+    "20000 mAh"
+   ],
+   [
+    "warranty",
+    "18 Months"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/anker-zolo-power-bank-20000mah-45w-built-in-dual-usb-c-cables-a110mh12-black.html"
+  ]
+ },
+ "carrefour-2251257000157": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/power-banks/10000-mah-anker-nano-power-bank-portable-charger-with-2-3-ft-instacord-retractable-cable-45w-max-compact-battery-pack-smart-display-for-iphone-16-series-ipad-galaxy-pixel-and-more-black/p/2251257000157?offer=offer_1015722512&sid=DEFAULT&sellerId=22512"
+  ]
+ },
+ "btech-FE19404B9C9B0A04EE15": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://btech.com/en/p/samsung-super-fast-wall-charger-25-watt-black?offering_id=ff18debd-970a-4a37-84f9-255dced6df98"
+  ]
+ },
+ "carrefour-678963": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Display diagonal",
+    "55 Inch"
+   ],
+   [
+    "Display resolution",
+    "3840 x 2160"
+   ],
+   [
+    "HD type",
+    "Ultra HD"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "Smart TV",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/uhd-tv/samsung-led-tv-55m80h-sm-4k-rc/p/678963?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
+  ]
+ },
+ "carrefour-662730": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Display diagonal",
+    "55-inch"
+   ],
+   [
+    "Display resolution",
+    "3840 x 2160"
+   ],
+   [
+    "OLED technology",
+    "No"
+   ],
+   [
+    "HD type",
+    "UHD"
+   ],
+   [
+    "Ethernet LAN",
+    "Yes"
+   ],
+   [
+    "Wi-Fi",
+    "Yes"
+   ],
+   [
+    "Built-in speaker",
+    "Yes"
+   ],
+   [
+    "Number of loudspeakers",
+    "3"
+   ],
+   [
+    "Ethernet LAN - RJ-45 ports",
+    "1"
+   ],
+   [
+    "USB 3.0 - 3.1 Gen 1 Type-A ports quantity",
+    "1"
+   ],
+   [
+    "HDMI ports quantity",
+    "4"
+   ],
+   [
+    "Internet TV",
+    "Yes"
+   ],
+   [
+    "Smart TV",
+    "Yes"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/qled-qned-tv/tcl-qled-tv-55p8k-sm-rc-4k-frameles/p/662730?offer=offer_1169716985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "2b-asus-tuf-gaming-f16-fx607vjr-tu855w-laptop-intelr-coretm-5-205h-8gb-512gb-ssd-nv": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "Brand",
+    "Asus"
+   ],
+   [
+    "Color",
+    "Gray"
+   ],
+   [
+    "MPN",
+    "90NR0MZ6-M00M20"
+   ],
+   [
+    "Part Number",
+    "90NR0MZ6M00M20"
+   ],
+   [
+    "Model",
+    "ASUS TUF Gaming F16 FX607VJR-TU855W"
+   ],
+   [
+    "Processor",
+    "Intel® Core™ 5"
+   ],
+   [
+    "Processor Information",
+    "Intel® Core™ 5 205H, up to 4.8GHz, 8 Cores, 12 Threads, 12MB Cache"
+   ],
+   [
+    "RAM",
+    "8 GB"
+   ],
+   [
+    "RAM Information",
+    "DDR5"
+   ],
+   [
+    "Hard Disk Capacity",
+    "512 GB"
+   ],
+   [
+    "Hard Disk Type",
+    "512GB M.2 NVMe™ PCIe® SSD"
+   ],
+   [
+    "Graphics Card",
+    "NVIDIA® GeForce RTX 3050"
+   ],
+   [
+    "Graphics Card Details",
+    "NVIDIA® GeForce RTX™ 3050 6GB GDDR6"
+   ],
+   [
+    "Display Type",
+    "16\" FHD+ 144Hz"
+   ],
+   [
+    "Display Size",
+    "16 inches"
+   ],
+   [
+    "warranty",
+    "1 Year"
+   ],
+   [
+    "Speaker",
+    "Stereo Speakers"
+   ],
+   [
+    "I/O Ports",
+    "2 x USB 3.2 Gen 1 Type-A., 1 x USB 3.2 Gen 2 Type-C with DisplayPort., 1 x HDMI 2.1., 1 x RJ45 LAN Port., 1 x 3.5mm Combo Audio Jack., 1 x DC-in."
+   ],
+   [
+    "Operating System",
+    "Windows 11"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/asus-tuf-gaming-f16-fx607vjr-tu855w-laptop-intelr-coretm-5-205h-8gb-512gb-ssd-nvidiar-geforce-rtxtm-3050-6gb-16-fhd-144hz-win11-jaeger-gray.html"
+  ]
+ },
+ "btech-5102A1BE87727A3640E2": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Fresh"
+   ],
+   [
+    "Number of Programs",
+    "Multi Programs"
+   ],
+   [
+    "Dimensions",
+    "38.5 cm (depth) x 44.7 cm (width) x 63.5 cm (height)"
+   ],
+   [
+    "Model Number",
+    "FWS400ND"
+   ],
+   [
+    "RPM",
+    "500"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/04816292-7658-4159-845f-0af6740d57cd?offering_id=55fb8cc4-7786-411f-a67a-6c55aa05c581"
+  ]
+ },
+ "btech-1MFRWMTOFTM6S000L008": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Fresh"
+   ],
+   [
+    "Dimensions",
+    "480 × 520 × 880 mm"
+   ],
+   [
+    "Model Number",
+    "FTM-6S"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/fresh-top-load-washing-machine-6-liter-silver-ftm-6s?offering_id=6ffc2826-63cb-46c5-a7d0-1b228008c678"
+  ]
+ },
+ "btech-690C890B66967204E19A": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Samsung"
+   ],
+   [
+    "Child Lock",
+    "Yes"
+   ],
+   [
+    "Dimensions",
+    "60 x 85 x 55 cm"
+   ],
+   [
+    "Model Number",
+    "WW90CGC0EDABAS"
+   ],
+   [
+    "RPM",
+    "1400"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/samsung-washing-machine-9kg-black-ww90cgc0edabas?offering_id=89b24716-f7a3-4cef-9492-bedb5c74fbc7"
+  ]
+ },
+ "btech-4F62EBD9CC7581EE1203": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sharp"
+   ],
+   [
+    "Cooling Type",
+    "Only Cooling"
+   ],
+   [
+    "Cooling Capacity",
+    "12000 BTU"
+   ],
+   [
+    "Model Number",
+    "AH-A12YSE"
+   ],
+   [
+    "Horsepower",
+    "1.5 horsepower"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/sharp-split-ac-1-5hp-ah-a12yse?offering_id=d76f0a0e-6612-473e-96da-e4dafb20c8ca"
+  ]
+ },
+ "btech-A7622860CF8BF64EC429": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sharp"
+   ],
+   [
+    "Filter Type",
+    "Anti-Dust Filter"
+   ],
+   [
+    "Cooling Type",
+    "Only Cooling"
+   ],
+   [
+    "Cooling Capacity",
+    "24000 BTU"
+   ],
+   [
+    "Dimensions",
+    "(DxHxW): 249x316x1052 mm"
+   ],
+   [
+    "Model Number",
+    "AY-AP24ZHE"
+   ],
+   [
+    "Horsepower",
+    "3 horsepower"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/fd88948b-43a2-4e63-a634-c3c5d5aa1027?offering_id=f0b9c5ce-2c68-49c3-a52b-bdd329fb6cae"
+  ]
+ },
+ "btech-EEEEFA4CD4C0D0186DBE": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "btech",
+  "specs": [
+   [
+    "Brand",
+    "Sharp"
+   ],
+   [
+    "Filter Type",
+    "Dust Filter"
+   ],
+   [
+    "Cooling Type",
+    "Only Cooling"
+   ],
+   [
+    "Cooling Capacity",
+    "24000 BTU"
+   ],
+   [
+    "Horsepower",
+    "3 horsepower"
+   ],
+   [
+    "Model Number",
+    "AH-A24ZSE"
+   ],
+   [
+    "Dimensions",
+    "Indoor Unit: (Width x Height x Depth): 1052 x 316 x 249 mm, Outdoor Unit: (Width x Height x Depth): 890 x 800 x 325 mm"
+   ]
+  ],
+  "tried": [
+   "https://btech.com/en/p/fee6c0c5-c77a-44ec-846d-29987ba48ad2?offering_id=b37601b3-bf49-4351-8c21-4ba64e9f9ecf"
+  ]
+ },
+ "2b-sharp-air-conditioner-2-25-hp-cooling-only-inverter-split-digital-plasma-cluster": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "2b",
+  "specs": [
+   [
+    "MPN",
+    "AH-XP18BME"
+   ],
+   [
+    "Brand",
+    "Sharp"
+   ],
+   [
+    "Horsepower",
+    "2.25 hp"
+   ],
+   [
+    "Cooling Type",
+    "Cooling Only"
+   ],
+   [
+    "Color",
+    "White"
+   ],
+   [
+    "Air Conditioner Type",
+    "Split"
+   ],
+   [
+    "Power",
+    "Inverter"
+   ],
+   [
+    "warranty",
+    "5 Years"
+   ]
+  ],
+  "tried": [
+   "https://2b.com.eg/en/sharp-air-conditioner-2-25-hp-cooling-only-inverter-split-digital-plasma-cluster-white-ah-xp18bme.html"
+  ]
+ },
+ "carrefour-633159": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/sharp-ac-fan-ay-ap12zhe1-5-h-c-dig/p/633159?offer=offer_1161616985&sid=DEFAULT&sellerId=16985"
+  ]
+ },
+ "carrefour-2283159000016": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": null,
+  "specs": [],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/sharp-split-air-conditioner-2-25-hp-cooling-only-powerful-jet-tropical-white-ah-a18zse/p/2283159000016?offer=offer_1003222907&sid=DEFAULT&sellerId=22907"
+  ]
+ },
+ "carrefour-660477": {
+  "t": "2026-12-25T15:36+00:00",
+  "source": "carrefour",
+  "specs": [
+   [
+    "Capacity",
+    "3 HP"
+   ],
+   [
+    "Cooling capacity",
+    "22400"
+   ],
+   [
+    "Cooling energy efficiency - EER, W/W",
+    "11.5"
+   ],
+   [
+    "Air conditioner functions",
+    "Cooling and Heating"
+   ],
+   [
+    "Dimensions WxDxH",
+    "1052 x 316 x 249"
+   ]
+  ],
+  "tried": [
+   "https://www.carrefouregypt.com/mafegy/en/air-conditioners/sharp-ae-a24zhe-fa/p/660477?offer=offer_carrefour_&sid=DEFAULT&sellerId=0000"
   ]
  }
 }
